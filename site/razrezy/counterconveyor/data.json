@@ -1,0 +1,182 @@
+{
+  "slug": "razrezy/counterconveyor",
+  "title": "Плохая смена мошенника",
+  "description": "Перед ним четыре номера. Куда позвонить первым — решаете вы.",
+  "status": "published",
+  "section": "razrezy",
+  "format": "quiz",
+  "related": [
+    "razrezy/kitchen-map"
+  ],
+  "ogImage": "https://roskartnadzor.ru/razrezy/covers/og-counterconveyor.png",
+  "topic": "phone-scam-defense",
+  "contentType": "flagship",
+  "estimatedDurationMinutes": 4,
+  "taxonomy": {
+    "attackChannel": [
+      "phone"
+    ],
+    "targetAudience": [
+      "general"
+    ],
+    "psychologyType": [
+      "authority",
+      "fear",
+      "urgency"
+    ],
+    "riskType": [
+      "financial"
+    ],
+    "geo": [],
+    "sensitivityLevel": "low"
+  },
+  "sourcesCheckedAt": "2026-11-25",
+  "sourcesDisplay": "omit",
+  "sources": [
+    {
+      "title": "Билайн: результаты Киберсемьи с начала года, 6 октября 2026 года",
+      "url": "https://beelinenow.ru/articles/moshenniki-obshchalis-s-kibersemyey-bilayna-6-tys-dney/",
+      "type": "primary"
+    },
+    {
+      "title": "Т-Банк: результаты тестового запуска Фрод-рулетки, 27 ноября 2025 года",
+      "url": "https://www.tbank.ru/invest/social/profile/tbank_news/a3b4de01-35df-4b04-94f8-395e106f8eda/",
+      "type": "primary"
+    },
+    {
+      "title": "CommBank: выступление главы банка, 14 октября 2026 года",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/10/agm-ceo-address.html",
+      "type": "primary"
+    },
+    {
+      "title": "Муниципальный вестник Армавира: полиция и сотрудники банка помогли сохранить сбережения, 24 ноября 2026 года",
+      "url": "https://armvest.ru/news/moshenniki-dva-dnya-pytalis-vymanit-sberezheniya-u-zhitelnitsy-armavira/",
+      "type": "editorial"
+    },
+    {
+      "title": "Билайн: Кибербабушка",
+      "url": "https://beelinenow.ru/articles/kiberbabushka-beeline/",
+      "type": "primary"
+    },
+    {
+      "title": "Билайн: результаты киберсемьи летом 2026 года",
+      "url": "https://beelinenow.ru/articles/beeline-kibersemya-rezultaty-raboty-letom/",
+      "type": "primary"
+    },
+    {
+      "title": "Т-Банк: Фрод-рулетка",
+      "url": "https://roulette.tbank.ru/",
+      "type": "primary"
+    },
+    {
+      "title": "Т-Банк: как работает Фрод-рулетка и статистика проекта",
+      "url": "https://www.tbank.ru/finance/blog/fraud-roulette/",
+      "type": "primary"
+    },
+    {
+      "title": "Virgin Media O2: запуск Daisy",
+      "url": "https://news.virginmediao2.co.uk/o2-unveils-daisy-the-ai-granny-wasting-scammers-time/",
+      "type": "primary"
+    },
+    {
+      "title": "Virgin Media O2: результаты Daisy",
+      "url": "https://news.virginmediao2.co.uk/o2s-ai-granny-daisy-unveils-what-shes-learnt-from-her-time-on-the-phone-to-scammers-and-what-you-can-do-to-ruin-their-day/",
+      "type": "primary"
+    },
+    {
+      "title": "TechCrunch: как номера Daisy попали к мошенникам",
+      "url": "https://techcrunch.com/2024/11/15/ai-granny-scambaiter-wastes-telephone-fraudsters-time-with-boring-chat/",
+      "type": "editorial"
+    },
+    {
+      "title": "Билайн: разрыв звонка при получении СМС-кода",
+      "url": "https://beelinenow.ru/articles/beeline-prervyet-moshennicheskiy-zvonok/",
+      "type": "primary"
+    },
+    {
+      "title": "Apate: описание извлекаемых сигналов",
+      "url": "https://www.apate.ai/products",
+      "type": "primary"
+    },
+    {
+      "title": "CommBank: внедрение Apate",
+      "url": "https://www.commbank.com.au/articles/newsroom/2025/06/apate-ai.html",
+      "type": "primary"
+    },
+    {
+      "title": "Банк России: обзор операций за 2025 год",
+      "url": "https://www.cbr.ru/analytics/ib/operations_survey/2025/",
+      "type": "official"
+    },
+    {
+      "title": "Банк России: действия при подозрительном звонке",
+      "url": "https://cbr.ru/information_security/pmp/",
+      "type": "official"
+    },
+    {
+      "title": "ФНС России: телефон единого контакт-центра",
+      "url": "https://www.nalog.gov.ru/rn77/apply_fts/",
+      "type": "official"
+    },
+    {
+      "title": "Социальный фонд России: единый контакт-центр",
+      "url": "https://sfr.gov.ru/contacts/ed/",
+      "type": "official"
+    },
+    {
+      "title": "Банк России: телефоны контактного центра",
+      "url": "https://www.cbr.ru/contacts/",
+      "type": "official"
+    },
+    {
+      "title": "МВД России: официальный телефон поддержки Госуслуг",
+      "url": "https://mvdmedia.ru/news/ofitsialnyy-predstavitel/mvd-rossii-napominaet-o-neobkhodimosti-proveryat-podlinnost-soobshcheniy-ot-imeni-portala-gosuslug/",
+      "type": "official"
+    },
+    {
+      "title": "МВД России: как проверить звонок в дежурной части",
+      "url": "https://mvdmedia.ru/news/ofitsialnyy-predstavitel/mvd-rossii-informiruet-grazhdan-o-novoy-skheme-moshennichestva/",
+      "type": "official"
+    },
+    {
+      "title": "МВД России: подмена номера и обращение в полицию по телефону 102",
+      "url": "https://www.mvdmedia.ru/news/ofitsialnyy-predstavitel/mvd-rossii-preduprezhdaet-moshenniki-ispolzuyut-tekhnologiyu-podmeny-telefonnykh-nomerov/",
+      "type": "official"
+    }
+  ],
+  "distribution": {
+    "primaryHook": "Перед ним четыре номера. Куда позвонить первым — решаете вы.",
+    "telegramTeaser": "Плохая смена мошенника\n\nПеред ним четыре номера. Куда позвонить первым — решаете вы.",
+    "sharePhrase": "Плохая смена мошенника. Перед ним четыре номера. Куда позвонить первым — решаете вы.",
+    "searchIntent": "как работают Киберсемья, Fraud Roulette, Daisy, Apate и разрыв звонка после антифрод-проверки; что делать при подозрительном звонке"
+  },
+  "seo": {
+    "title": "Плохая смена мошенника — Роскартнадзор",
+    "description": "Плохая смена мошенника. Перед ним четыре номера. Куда позвонить первым — решаете вы.",
+    "keywords": [
+      "телефонное мошенничество",
+      "подозрительный звонок",
+      "Киберсемья",
+      "Фрод-рулетка",
+      "Daisy",
+      "Apate",
+      "антифрод",
+      "Банк России"
+    ]
+  },
+  "riskLevel": "medium",
+  "ctaType": "share",
+  "tags": [
+    "мошенничество",
+    "телефон",
+    "защита",
+    "антифрод",
+    "общество"
+  ],
+  "publishedAt": "2026-09-15",
+  "editorialReview": {
+    "status": "approve",
+    "approvedAt": "2026-09-15",
+    "policyVersion": "2026-09-04"
+  }
+}

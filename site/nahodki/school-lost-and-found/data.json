@@ -1,0 +1,157 @@
+{
+  "slug": "nahodki/school-lost-and-found",
+  "title": "Бюро школьных находок",
+  "description": "12 школьных вещей: записки, анкеты, дневники, Tamagotchi, кэпсы и флешки. У каждой — своя небольшая неприятность.",
+  "seo": {
+    "title": "Бюро школьных находок: 12 вещей из школы — Роскартнадзор",
+    "description": "12 школьных вещей: записки, анкеты, дневники, Tamagotchi, кэпсы и флешки. У каждой — своя небольшая неприятность."
+  },
+  "status": "published",
+  "section": "nahodki",
+  "format": "svg-map",
+  "related": [
+    "razrezy/counterconveyor"
+  ],
+  "topic": "school-nostalgia",
+  "contentType": "flagship",
+  "estimatedDurationMinutes": 4,
+  "ogImage": "https://roskartnadzor.ru/nahodki/covers/og-school-lost-and-found.png",
+  "taxonomy": {
+    "targetAudience": [
+      "general"
+    ],
+    "geo": [
+      "Russia"
+    ],
+    "sensitivityLevel": "low"
+  },
+  "sourcesCheckedAt": "2026-11-25",
+  "sourcesDisplay": "omit",
+  "sources": [
+    {
+      "title": "С. Б. Борисов: «Энциклопедический словарь русского детства», статья о записках на уроке",
+      "url": "https://www.ruthenia.ru/folklore/borisov9.pdf",
+      "type": "scientific"
+    },
+    {
+      "title": "А. В. Чеканова: девичьи рукописные альбомы и школьные анкеты",
+      "url": "https://www.ruthenia.ru/folklore/ls04_chekanova1.htm",
+      "type": "scientific"
+    },
+    {
+      "title": "Е. А. Дементьева. Печатные и рукописные анкеты, с. 138",
+      "url": "https://www.ssa-rss.ru/files/File/PublikaciiROS/PamyatiKryshtanovskogo/Qualitative%20Methods.pdf#page=10",
+      "type": "scientific"
+    },
+    {
+      "title": "«Моя школа». Гарик Сукаев о двух дневниках, 27 августа 2009 года",
+      "url": "https://photo.socium-a.ru/public/flippingbook/rus332009/20/assets/common/downloads/publication.pdf",
+      "type": "primary"
+    },
+    {
+      "title": "Департамент образования и науки Москвы об использовании электронного дневника в 2025/26 учебном году",
+      "url": "https://www.mos.ru/news/item/176808073/",
+      "type": "official"
+    },
+    {
+      "title": "ГБОУ школа № 536: положение о школьной библиотеке",
+      "url": "https://school536.ru/data/files/docs/polozhenie-o-biblioteke.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Faber-Castell: для чего нужна синяя сторона ластика",
+      "url": "https://www.faber-castell.de/produkte/allgemeines-schreiben/radierer",
+      "type": "primary"
+    },
+    {
+      "title": "Attache. Жидкий корректор с кисточкой",
+      "url": "https://attacher.ru/product/korrektiruyushhaya-zhidkost-87238",
+      "type": "primary"
+    },
+    {
+      "title": "Пермские правила игры в резиночку, 9 июля 2012 года",
+      "url": "https://59.ru/text/gorod/2012/07/09/25264128/",
+      "type": "editorial"
+    },
+    {
+      "title": "Музей-заповедник «Томская Писаница». Семейный праздник 31 мая 2026 года",
+      "url": "https://tomskayapisanitsa.ru/news1/detstvo-eto-my-v-tomskoj-pisanice-kak-roditeli-i-deti-pomenyalis-rolyami/",
+      "type": "primary"
+    },
+    {
+      "title": "РИА Новости: кэпсы и школьные игры на переменах",
+      "url": "https://ria.ru/20170416/1492239907.html",
+      "type": "editorial"
+    },
+    {
+      "title": "«Страна игр». Фишки с героями Mortal Kombat",
+      "url": "https://gameland.ru/31/igry/russkaya-narodnaya-smertelnaya-bitva/",
+      "type": "editorial"
+    },
+    {
+      "title": "Bandai: официальная история Tamagotchi",
+      "url": "https://tamagotchi-official.com/us/history/",
+      "type": "primary"
+    },
+    {
+      "title": "Bandai. Поставки Tamagotchi с начала выпуска на конец марта 2026 года",
+      "url": "https://www.bandai.co.jp/miraicreation/kodomo_kisha/001/report/",
+      "type": "primary"
+    },
+    {
+      "title": "WIRED. Владельцы Tamagotchi о приостановке игры, 20 августа 1997 года",
+      "url": "https://www.wired.com/1997/08/tama-hackers-play-god-catch-hell/",
+      "type": "editorial"
+    },
+    {
+      "title": "Bandai. Инструкция к переизданию Tamagotchi Original Gen 1",
+      "url": "https://www.bandai.com/amfile/file/download/file/170/product/1276691/",
+      "type": "primary"
+    },
+    {
+      "title": "The Strong National Museum of Play: Tamagotchi",
+      "url": "https://www.museumofplay.org/games/tamagotchi/",
+      "type": "expert"
+    },
+    {
+      "title": "Computer History Museum: переносные USB-накопители",
+      "url": "https://www.computerhistory.org/storageengine/portable-personal-storage-devices/",
+      "type": "expert"
+    },
+    {
+      "title": "Открытый урок. Задание по информатике «Создание презентации», 19 апреля 2012 года",
+      "url": "https://urok.1sept.ru/publication/118030",
+      "type": "primary"
+    },
+    {
+      "title": "COWON. Руководство iAUDIO U2, настройки отображения имени файла и языка",
+      "url": "https://archive.org/stream/manualsbase-id-218788/218788_djvu.txt",
+      "type": "primary"
+    },
+    {
+      "title": "Nokia. Руководство Nokia 6230, с. 117–118",
+      "url": "https://nds1.webapps.microsoft.com/phones/files/guides/Nokia_6230_UG_ru.pdf",
+      "type": "primary"
+    },
+    {
+      "title": "NASA: инфракрасное излучение",
+      "url": "https://science.nasa.gov/ems/07_infraredwaves/",
+      "type": "official"
+    }
+  ],
+  "riskLevel": "low",
+  "ctaType": "telegram",
+  "tags": [
+    "школа",
+    "ностальгия",
+    "1990-е",
+    "2000-е",
+    "повседневность"
+  ],
+  "publishedAt": "2026-09-15",
+  "editorialReview": {
+    "status": "approve",
+    "approvedAt": "2026-09-15",
+    "policyVersion": "2026-09-04"
+  }
+}

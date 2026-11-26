@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' https://mc.yandex.ru; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://mc.yandex.ru; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Анатомия фейковой онлайн-любви — Роскартнадзор</title>
+<meta name="description" content="Что делать, если знакомый из интернета просит денег, и куда обращаться после перевода.">
+
+<!-- OG -->
+<meta property="og:title" content="Анатомия фейковой онлайн-любви — Роскартнадзор">
+<meta property="og:description" content="Что делать, если знакомый из интернета просит денег, и куда обращаться после перевода.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://roskartnadzor.ru/razrezy/covers/og-dating-scam.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://roskartnadzor.ru/razrezy/dating-scam/">
+<link rel="canonical" href="https://roskartnadzor.ru/razrezy/dating-scam/">
+
+<!-- Favicon -->
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+<!-- Fonts -->
+<link rel="stylesheet" href="/shared/styles.css?v=4edc864acb64">
+
+<style>
+/* ======================== RESET ======================== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Tokens: base from shared/styles.css; page-specific overrides below */
+:root {
+  --rkn-section-color: #FFD400; /* override: Разрезы */
+  --accent: #FF85A1;  /* тематический: романтика/дейтинг — только внутри контента */
+  --danger: #FA6A6A;
+  --warning: #FFD400;
+}
+
+/* ======================== BASE ======================== */
+html { font-size: 16px; -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+body {
+  background: var(--rkn-void);
+  color: var(--rkn-text-primary);
+  font-family: var(--rkn-font);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Noise texture */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+/* ======================== LAYOUT ======================== */
+/* ======================== HEADER ======================== */
+.header {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--rkn-line);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--rkn-void);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rkn-text-primary);
+  text-decoration: none;
+}
+.logo:hover { text-decoration: none; }
+.section-tag {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rkn-section-razrezy);
+  border: 1px solid rgba(255,212,0,0.3);
+  padding: 4px 10px;
+  border-radius: 100px;
+}
+
+/* ======================== PROGRESS BAR ======================== */
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: var(--rkn-section-razrezy);
+  z-index: 200;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.1s linear;
+}
+
+/* ======================== HERO ======================== */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.52fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 48px);
+  padding: clamp(48px, 7vw, 88px) 0;
+  border-top: 0;
+}
+.case-phone {
+  width: 180px;
+  height: 320px;
+  border: 2px solid rgba(255,133,161,0.3);
+  border-radius: 24px;
+  background: var(--rkn-card-bg);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.case-phone-notch {
+  width: 60px;
+  height: 6px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 3px;
+  margin: 12px auto 0;
+}
+.case-phone-chat {
+  flex: 1;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.case-bubble {
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  max-width: 80%;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.case-bubble--in {
+  background: #ffd4df;
+  color: #321823;
+  align-self: flex-start;
+}
+.case-bubble--out {
+  background: rgba(255,255,255,0.08);
+  color: var(--rkn-text-secondary);
+  align-self: flex-end;
+}
+.case-bubble--alert {
+  align-self: flex-start;
+  color: var(--danger);
+  background: rgba(217,64,64,0.1);
+}
+.case-phone .chat-header { margin-bottom: 4px; }
+.hero h1 {
+  font-size: clamp(32px, 4.2vw, 52px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.hero-sub {
+  margin-top: 20px;
+  color: var(--rkn-text-primary);
+  font-size: 18px;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.hero-sub strong { color: var(--accent); font-weight: 700; }
+.hero-stat { border-inline-start: 1px solid var(--rkn-line); padding-inline-start: clamp(20px, 3vw, 32px); }
+.hero-stat strong {
+  display: block;
+  color: var(--accent);
+  font-size: clamp(32px, 3.6vw, 46px);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+  margin-bottom: 8px;
+}
+.hero-stat p, .hero-route { color: var(--rkn-text-secondary); line-height: 1.55; }
+.hero-route { grid-column: 1 / -1; max-width: 62ch; }
+.hero-route a, .smolensk-case a, .case-desc a { text-decoration: underline; text-underline-offset: .18em; }
+@media (max-width: 650px) {
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 32px 0 40px; }
+  .hero-stat { border-inline-start: 0; border-top: 1px solid var(--rkn-line); padding: 20px 0 0; }
+  .hero-sub { font-size: 17px; }
+}
+
+/* ======================== SECTION (shared) ======================== */
+section {
+  padding: 80px 0;
+  border-top: 1px solid var(--rkn-line);
+}
+#protect, #stage1, #smolensk, #after-transfer { scroll-margin-top: calc(var(--rkn-header-height) + 16px); }
+.section-number {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--rkn-section-razrezy);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+section h2 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+@media (min-width: 768px) {
+  section h2 { font-size: 36px; }
+}
+.section-desc {
+  font-size: 17px;
+  color: var(--rkn-text-secondary);
+  margin-bottom: 40px;
+  max-width: 560px;
+}
+
+/* ======================== STAGE CARD ======================== */
+.stage-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+.stage-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.stage-meta-label {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--rkn-text-tertiary);
+}
+.stage-meta-value {
+  font-size: 16px;
+  color: var(--rkn-text-primary);
+}
+
+/* ======================== CONTENT BLOCKS ======================== */
+.content-block {
+  background: var(--rkn-card-bg);
+  border-radius: var(--rkn-radius-lg);
+  padding: 24px;
+  margin-bottom: 20px;
+}
+.content-block h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--rkn-text-primary);
+}
+.content-block p, .content-block li {
+  font-size: 16px;
+  color: var(--rkn-text-secondary);
+  line-height: 1.7;
+}
+.content-block ul {
+  list-style: none;
+  padding: 0;
+}
+.content-block li {
+  padding-left: 16px;
+  position: relative;
+  margin-bottom: 8px;
+}
+.content-block li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+/* ======================== RED FLAGS ======================== */
+.red-flags {
+  background: rgba(217,64,64,0.06);
+  border: 1px solid rgba(217,64,64,0.2);
+  border-radius: var(--rkn-radius-lg);
+  margin: 24px 0;
+}
+.red-flags-title {
+  padding: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--danger);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+.red-flags-title::after {
+  content: '▸';
+  margin-left: auto;
+  transition: transform 0.3s;
+}
+.red-flags[open] .red-flags-title::after {
+  transform: rotate(90deg);
+}
+.red-flags-title {
+  list-style: none;
+}
+.red-flags-title::-webkit-details-marker { display: none; }
+.red-flags[open] ul { margin: 0 24px 24px; }
+.red-flags ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 12px;
+}
+.red-flags li {
+  font-size: 16px;
+  color: rgba(255,255,255,0.7);
+  padding: 8px 0 8px 28px;
+  position: relative;
+  border-bottom: 1px solid rgba(217,64,64,0.08);
+}
+.red-flags li:last-child { border-bottom: none; }
+.red-flags li::before {
+  content: '⚑';
+  position: absolute;
+  left: 0;
+  color: var(--danger);
+}
+
+/* ======================== VOICE (quote) ======================== */
+.voice {
+  border-left: 3px solid var(--accent);
+  padding: 16px 20px;
+  margin: 24px 0;
+  background: rgba(255,133,161,0.04);
+  border-radius: 0 var(--rkn-radius) var(--rkn-radius) 0;
+}
+.voice-quote {
+  font-size: 17px;
+  color: var(--rkn-text-primary);
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+.voice-source {
+  font-size: 14px;
+  color: var(--rkn-text-tertiary);
+}
+
+/* ======================== CHAT UI ======================== */
+.chat-header {
+  font-size: 13px;
+  text-align: center;
+  color: var(--rkn-text-tertiary);
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--rkn-line);
+}
+/* ======================== SCHEME CARDS ======================== */
+.scheme-grid {
+  display: grid;
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (min-width: 768px) {
+  .scheme-grid { grid-template-columns: 1fr 1fr; }
+}
+.scheme-card {
+  background: var(--rkn-card-bg);
+  border-radius: var(--rkn-radius-lg);
+  padding: 24px;
+  border: 1px solid var(--rkn-line);
+}
+.scheme-card h4 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--accent);
+}
+.scheme-card p {
+  font-size: 15px;
+  color: var(--rkn-text-secondary);
+  line-height: 1.6;
+}
+.scheme-steps {
+  list-style: none;
+  padding: 0;
+  margin-top: 12px;
+  counter-reset: step;
+}
+.scheme-steps li {
+  font-size: 15px;
+  color: var(--rkn-text-secondary);
+  padding: 6px 0 6px 28px;
+  position: relative;
+  counter-increment: step;
+}
+.scheme-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(255,133,161,0.12);
+  color: var(--accent);
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+/* ======================== УЧАСТНИКИ И ИНСТРУМЕНТЫ ======================== */
+.roles {
+  max-width: 560px;
+  margin-block: 24px 12px;
+}
+.roles > div {
+  display: grid;
+  grid-template-columns: minmax(104px, 0.65fr) 1fr;
+  gap: 16px;
+  align-items: baseline;
+  padding: 12px 0;
+  border-top: 1px solid var(--rkn-line);
+}
+.roles dt { font-weight: 600; }
+.roles dd { color: var(--rkn-text-primary); }
+
+/* ======================== CASES ======================== */
+.cases-scroll {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 4px 0 20px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rkn-text-tertiary) var(--rkn-card-bg);
+  -webkit-overflow-scrolling: touch;
+}
+.case-card {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: min(292px, 86%);
+  background: var(--rkn-card-bg);
+  border-radius: var(--rkn-radius-lg);
+  padding: 24px;
+  border: 1px solid var(--rkn-line);
+  scroll-snap-align: start;
+}
+.case-amount {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.case-who {
+  font-size: 14px;
+  color: var(--rkn-text-tertiary);
+  margin-bottom: 12px;
+}
+.case-desc {
+  font-size: 15px;
+  color: var(--rkn-text-secondary);
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+.case-verdict {
+  align-self: flex-start;
+  margin-top: auto;
+  max-width: 100%;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 100px;
+  display: inline-block;
+}
+.case-verdict--prison {
+  background: rgba(217,64,64,0.12);
+  color: var(--danger);
+}
+.case-verdict--investigation {
+  background: rgba(255,212,0,0.12);
+  color: var(--warning);
+}
+.case-verdict a {
+  display: inline-flex;
+  min-height: 44px;
+  padding: 6px 12px;
+  align-items: center;
+  color: inherit;
+}
+.cases-scroll:focus-visible,
+.contacts-table:focus-visible {
+  outline: 2px solid var(--rkn-section-color);
+  outline-offset: 4px;
+}
+
+/* ======================== CHECKLIST ======================== */
+.checklist {
+  list-style: none;
+  padding: 0;
+}
+.checklist li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rkn-line);
+  font-size: 16px;
+  color: var(--rkn-text-secondary);
+}
+.checklist li:last-child { border-bottom: none; }
+.checklist li::before { content: none; }
+.checklist label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+}
+.checklist input {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin: 1px 0 0;
+  appearance: none;
+  border: 2px solid var(--danger);
+  border-radius: 4px;
+  display: grid;
+  place-content: center;
+  transition: all 0.2s;
+}
+.checklist input:checked {
+  background: var(--danger);
+  border-color: var(--danger);
+}
+.checklist input::after {
+  content: '✓';
+  color: var(--rkn-void);
+  font-size: 12px;
+  font-weight: 700;
+  transform: scale(0);
+}
+.checklist input:checked::after {
+  transform: scale(1);
+}
+
+/* ======================== PHOTO SEARCH ======================== */
+.photo-search {
+  margin-top: 40px;
+  scroll-margin-top: calc(var(--rkn-header-height) + 16px);
+}
+.photo-search p {
+  max-width: 58ch;
+  margin: 8px 0;
+  color: var(--rkn-text-secondary);
+}
+.photo-search ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  list-style: none;
+}
+.photo-search a {
+  display: inline-block;
+  padding: 10px 0;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.photo-search a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+@media (max-width: 480px) {
+  .photo-search ul { flex-direction: column; }
+}
+
+/* ======================== CONTACTS TABLE ======================== */
+.contacts-heading { margin: 40px 0 16px; }
+.contacts-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  display: block;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.contacts-table th, .contacts-table td {
+  text-align: left;
+  padding: 12px;
+  font-size: 15px;
+  border-bottom: 1px solid var(--rkn-line);
+}
+.contacts-table thead th {
+  color: var(--rkn-text-tertiary);
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.contacts-table tbody th { color: var(--rkn-text-primary); }
+.contacts-table td a, .source-note a, .signal-note a, .data-note a,
+.content-block p a, .section-desc a, .scheme-card a, .scheme-steps a,
+.voice-source a { text-decoration: underline; text-underline-offset: 0.18em; }
+@media (max-width: 520px) {
+  .contacts-table thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+  .contacts-table tbody, .contacts-table tr { display: block; }
+  .contacts-table tbody tr { padding: 12px 0; border-bottom: 1px solid var(--rkn-line); }
+  .contacts-table tbody th, .contacts-table tbody td { display: block; padding: 3px 0; border: 0; }
+}
+.contacts-table td {
+  color: var(--rkn-text-secondary);
+}
+
+/* ======================== ЦИФРЫ, РЕКОМЕНДАЦИИ И ОГОВОРКИ ======================== */
+.smolensk-case {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 180px;
+  gap: 20px 32px;
+  margin: 32px 0;
+}
+.smolensk-case h3, .smolensk-case .case-outcome { grid-column: 1 / -1; }
+.smolensk-case h3 { font-size: clamp(23px, 4vw, 30px); line-height: 1.2; text-wrap: balance; }
+.case-narrative p, .case-outcome { color: var(--rkn-text-primary); font-size: 17px; line-height: 1.6; }
+.case-narrative p + p { margin-top: 14px; }
+.smolensk-case strong { color: var(--accent); }
+.case-outcome { border-top: 1px solid var(--rkn-line); padding-top: 16px; }
+@media (max-width: 650px) {
+  .smolensk-case { grid-template-columns: minmax(0, 1fr); }
+  .case-phone { justify-self: center; height: auto; }
+  .case-phone-chat { padding: 12px 10px; }
+}
+.source-note {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--rkn-text-secondary);
+  margin-top: 6px;
+}
+.action-note {
+  max-width: 560px;
+  margin: 24px 0 32px;
+  padding-left: 16px;
+  border-left: 3px solid var(--accent);
+}
+.action-note h3 { color: var(--accent); font-size: 16px; line-height: 1.4; }
+.action-note > p:first-of-type { margin-top: 4px; font-size: 20px; line-height: 1.4; }
+.signal-note, .data-note {
+  max-width: 560px;
+  margin: 20px 0 32px;
+  font-size: 16px;
+  line-height: 1.55;
+}
+.signal-note strong, .data-note strong { color: var(--rkn-text-primary); font-weight: 600; }
+.data-note { color: var(--rkn-text-secondary); }
+
+/* ======================== KEY RULE ======================== */
+.key-rule {
+  background: rgba(255,212,0,0.08);
+  border: 1px solid rgba(255,212,0,0.25);
+  border-radius: var(--rkn-radius-lg);
+  padding: 24px;
+  margin: 24px 0;
+  text-align: center;
+}
+.key-rule p {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--warning);
+  line-height: 1.5;
+}
+.key-rule .source {
+  font-size: 14px;
+  color: var(--rkn-text-tertiary);
+  margin-top: 8px;
+  font-weight: 400;
+}
+
+/* ======================== FOOTER ======================== */
+.footer {
+  padding: 40px 0;
+  border-top: 1px solid var(--rkn-line);
+  text-align: center;
+}
+.footer-share {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+.share-btn {
+  font-size: 15px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 100px;
+  border: 1px solid var(--rkn-line);
+  background: var(--rkn-card-bg);
+  color: var(--rkn-text-secondary);
+  cursor: pointer;
+  transition: all var(--rkn-transition);
+  text-decoration: none;
+}
+.share-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+.sources-toggle {
+  font-size: 15px;
+  color: var(--rkn-text-tertiary);
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--rkn-font);
+  transition: color var(--rkn-transition);
+}
+.sources-toggle:hover { color: var(--rkn-text-secondary); }
+.sources-details {
+  margin-top: 12px;
+}
+.sources-list {
+  display: none;
+  text-align: left;
+  margin-top: 20px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+.sources-details[open] .sources-list { display: block; }
+.sources-list p {
+  font-size: 14px;
+  color: var(--rkn-text-tertiary);
+  line-height: 1.8;
+  padding: 2px 0;
+}
+@media (min-width: 701px) {
+  .case-controls:not([hidden]) { display: flex; justify-content: flex-end; gap: 8px; }
+  .case-controls button { font: inherit; font-size: 22px; min-width: 44px; min-height: 44px; border: 1px solid currentColor; border-radius: 6px; background: transparent; color: inherit; cursor: pointer; }
+  .case-controls button:disabled { opacity: .35; cursor: default; }
+}
+@media (max-width: 700px) { .case-controls { display: none; } }
+</style>
+  <meta name="twitter:title" content="Анатомия фейковой онлайн-любви — Роскартнадзор">
+  <meta name="twitter:description" content="Что делать, если знакомый из интернета просит денег, и куда обращаться после перевода.">
+  <meta name="twitter:image" content="https://roskartnadzor.ru/razrezy/covers/og-dating-scam.png">
+  <meta name="robots" content="index,follow">
+  <meta property="article:published_time" content="2026-02-14">
+  <meta property="article:modified_time" content="2026-08-27">
+  <script type="application/ld+json" data-rkn-generated>{"@context":"https://schema.org","@type":"Article","headline":"Анатомия фейковой онлайн-любви","description":"Что делать, если знакомый из интернета просит денег, и куда обращаться после перевода.","inLanguage":"ru","datePublished":"2026-02-14","dateModified":"2026-08-27","mainEntityOfPage":"https://roskartnadzor.ru/razrezy/dating-scam/","image":"https://roskartnadzor.ru/razrezy/covers/og-dating-scam.png","publisher":{"@type":"Organization","name":"Роскартнадзор"}}</script>
+  <meta name="rkn:yandex-counter" content="106830683">
+</head>
+<body data-rkn-page="razrezy/dating-scam" data-rkn-section="razrezy" data-rkn-format="scrollytelling" data-rkn-content-type="standard" data-rkn-status="published" data-rkn-shell="built" data-rkn-seo="static">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- SHARED HEADER + BREADCRUMBS -->
+<div id="rkn-header"><header class="rkn-header" role="banner"><nav class="rkn-header-inner" aria-label="Основная навигация"><a href="/" class="rkn-logo" aria-label="Роскартнадзор — на главную">рос<span style="color:#FFD400">карт</span>надзор</a><a href="/razrezy/" class="rkn-section-tag" style="color:#FFD400;border-color:#FFD40033">Разрезы</a></nav></header></div>
+<div id="rkn-breadcrumbs" data-page-title="Анатомия фейковой онлайн-любви"></div>
+
+<!-- HERO -->
+<main class="container rkn-reading-width">
+<section class="hero" data-rkn-article-intro>
+  <div class="hero-copy">
+    <h1>Анатомия фейковой онлайн-любви</h1>
+    <p class="hero-sub">Знакомство с Юлией стоило смоленскому предпринимателю <strong>больше 43 млн ₽</strong>. Кто вёл переписку от её имени?</p>
+  </div>
+  <div class="hero-stat">
+    <strong>94,6 млн ₽</strong>
+    <p>По данным F6, за январь–март 2026 года пять групп мошенников выманили эту сумму у пользователей из России под предлогом свиданий.</p>
+  </div>
+  <p class="hero-route">Иногда до первой просьбы о деньгах проходит несколько часов, иногда переписка длится годами. Мы разобрали <a href="#stage1">пять эпизодов</a> такого обмана.</p>
+</section>
+
+<section id="stage1">
+  <div class="section-number">Эпизод 01 / 05</div>
+  <h2>Наживка</h2>
+  <p class="section-desc">Первое сообщение приходит в приложении знакомств, соцсети или чате. В профиле может быть чужая или сгенерированная фотография.</p>
+  <aside class="signal-note">
+    <p>Новый знакомый предлагает перейти в мессенджер, а следом присылает ссылку на оплату.</p>
+    <p class="source-note"><a href="https://www.f6.ru/blog/all-fakedate-schemes/" target="_blank" rel="noopener noreferrer">Наблюдения F6</a></p>
+  </aside>
+  <div class="content-block">
+    <h3>Кем представляется новый знакомый</h3>
+    <ul>
+      <li>Военный или инженер за границей объясняет, почему пока не может встретиться.</li>
+      <li>Человек, который якобы хорошо зарабатывает на инвестициях, предлагает познакомить вас со своим советником.</li>
+      <li>Новая знакомая зовёт на свидание и сама присылает ссылку на «кассу».</li>
+    </ul>
+  </div>
+  <details class="red-flags">
+    <summary class="red-flags-title">⚑ Что может насторожить</summary>
+    <ul>
+      <li>Профиль появился недавно, имя или фотографии расходятся с рассказом.</li>
+      <li>Собеседник настаивает на общении за пределами площадки.</li>
+      <li>Билет на первую встречу предлагают купить только по присланной ссылке.</li>
+    </ul>
+  </details>
+</section>
+
+<section id="stage2">
+  <div class="section-number">Эпизод 02 / 05</div>
+  <h2>Груминг</h2>
+  <p class="section-desc">Под видом ухаживания мошенник входит в доверие. Участники интервью <a href="https://wrap.warwick.ac.uk/id/eprint/81506/" target="_blank" rel="noopener noreferrer">рассказывали Монике Уитти</a>, что переписывались каждый день и обсуждали совместное будущее. Когда собеседник просил денег, им казалось, что они помогают близкому человеку.</p>
+  <article class="smolensk-case" id="smolensk" aria-labelledby="smolensk-title">
+    <h3 id="smolensk-title">Кто звонил смоленскому предпринимателю</h3>
+    <div class="case-narrative">
+      <p><strong>Больше 43 миллионов рублей</strong> смоленский предприниматель перевёл после знакомства с Юлией в интернете. Сначала он помогал ей деньгами, потом вложился в перепродажу земли на Ставрополье. Когда сделки стали срываться, Юлии вдруг понадобилась дорогая операция.</p>
+      <p>Юлию придумали две подруги из Саратовской области. Они же звонили предпринимателю от имени юристов и московских чиновников. Чтобы он их не узнал, подруги меняли голоса.</p>
+      <p>По <a href="https://mvdmedia.ru/news/operativnye-novosti/v-smolenske-osuzhdeny-dve-podrugi-iz-saratovskoy-oblasti-kotorye-vymanili-u-biznesmena-43-mln-rubley/" target="_blank" rel="noopener noreferrer">данным смоленского УМВД</a>, чтобы собрать деньги, предприниматель занимал у знакомых.</p>
+    </div>
+  <div class="case-phone" aria-hidden="true">
+    <div class="case-phone-notch"></div>
+    <div class="case-phone-chat">
+      <div class="chat-header">Смоленск · 2021–2025</div>
+      <div class="case-bubble case-bubble--in">Знакомство с Юлией</div>
+      <div class="case-bubble case-bubble--out">Первые переводы</div>
+      <div class="case-bubble case-bubble--in">Сделки с землёй</div>
+      <div class="case-bubble case-bubble--alert">Деньги на операцию</div>
+    </div>
+  </div>
+    <p class="case-outcome">Ленинский районный суд Смоленска приговорил каждую из подруг к <strong>шести годам колонии общего режима</strong> и постановил взыскать с них в пользу предпринимателя больше 43 млн ₽. Об этом 10 ноября 2026 года <a href="https://epp.genproc.gov.ru/ru/proc_67/mass-media/news/regional/e8720248/" target="_blank" rel="noopener noreferrer">сообщила прокуратура</a>.</p>
+  </article>
+  <details class="red-flags">
+    <summary class="red-flags-title">⚑ Что может насторожить</summary>
+    <ul>
+      <li>Планы на совместную жизнь становятся конкретнее, а встречи всё откладываются.</li>
+      <li>После признаний собеседник просит оплатить срочные расходы.</li>
+    </ul>
+  </details>
+</section>
+
+<section id="stage3">
+  <div class="section-number">Эпизод 03 / 05</div>
+  <h2>Изоляция</h2>
+  <p class="section-desc">Собеседник может попросить, чтобы знакомство или переводы остались в тайне. Тогда проверить его историю с кем-то ещё становится труднее.</p>
+  <details class="red-flags">
+    <summary class="red-flags-title">⚑ Что может насторожить</summary>
+    <ul>
+      <li>Собеседник просит скрыть перевод от семьи или друзей.</li>
+      <li>На предложение проверить историю вместе отвечает давлением или угрозами.</li>
+    </ul>
+  </details>
+</section>
+
+<section id="stage4">
+  <div class="section-number">Эпизод 04 / 05</div>
+  <h2>Просьба о деньгах</h2>
+  <p class="section-desc">Кто-то просит помочь с дорогой или лечением. Кто-то предлагает вложиться. Иногда знакомый присылает ссылку и просит купить билет в кино.</p>
+  <p class="data-note">За январь–март 2026 года пять групп, которые устроили фальшивые свидания, выманили у пользователей из России 94,6 млн ₽. Это <a href="https://www.f6.ru/blog/all-fakedate-schemes/" target="_blank" rel="noopener noreferrer">данные F6 об этих пяти группах</a>. В <a href="https://www.cbr.ru/statistics/ib/review_3q_2026/" target="_blank" rel="noopener noreferrer">квартальной таблице Банка России</a> потери при знакомствах отдельно не выделены.</p>
+  <h3>Три сценария из российских дел и наблюдений F6</h3>
+  <div class="scheme-grid">
+    <div class="scheme-card" style="grid-column: 1 / -1;">
+      <h4>Билет на свидание</h4>
+      <p>Ссылка ведёт на поддельную кассу кино или театра. В случаях, которые описала <a href="https://www.f6.ru/media-center/press-releases/fakedate-2025/" target="_blank" rel="noopener noreferrer">F6</a>, после отмены встречи покупателям предлагали оформить возврат. С карты снова списывали деньги.</p>
+    </div>
+    <div class="scheme-card">
+      <h4>Ложные инвестиции</h4>
+      <p>Знакомый предлагает вложиться через его советника. На экране растёт баланс, а при попытке вывести деньги требуют доплату. Такой сценарий <a href="https://www.mvdmedia.ru/news/ofitsialnyy-predstavitel/irina-volk-mvd-rossii-napominaet-ob-aktivnom-ispolzovanii-kibermoshennikami-internet-servisov-dlya-z/" target="_blank" rel="noopener noreferrer">описывает МВД</a>.</p>
+    </div>
+    <div class="scheme-card">
+      <h4>Деньги на поездку</h4>
+      <p>В феврале 2026 года жительница Томской области познакомилась в интернете с мужчиной, назвавшимся судовым инженером. Она перечислила около 30 тыс. ₽ за его поездку. Позднее из её электронного кошелька похитили более 1,3 млн ₽. По <a href="https://epp.genproc.gov.ru/ru/proc_70/mass-media/news/regional/e8715700/" target="_blank" rel="noopener noreferrer">сообщению прокуратуры от 9 ноября</a>, её иск к владельцу одного из счетов-получателей находился на рассмотрении.</p>
+    </div>
+  </div>
+  <div class="content-block">
+    <h3>Почему бывает трудно остановиться</h3>
+    <p>Человек может надеяться, что ещё один перевод поможет вернуть деньги или наконец встретиться. В интервью люди рассказывали, что вместе с деньгами теряли отношения, которые считали настоящими. Стыд мог мешать им обратиться за поддержкой.</p>
+  </div>
+  <details class="red-flags">
+    <summary class="red-flags-title">⚑ Что может насторожить</summary>
+    <ul>
+      <li>Для встречи нужно срочно заплатить по ссылке из переписки.</li>
+      <li>Новый знакомый советует взять кредит, чтобы вложить больше.</li>
+      <li>За вывод уже внесённых денег просят отдельную плату.</li>
+    </ul>
+  </details>
+</section>
+
+<section id="stage5">
+  <div class="section-number">Эпизод 05 / 05</div>
+  <h2>После последнего перевода</h2>
+  <p class="section-desc">Собеседник может исчезнуть. Позднее кто-то другой выходит на связь и обещает найти или вернуть похищенное.</p>
+  <aside class="action-note">
+    <h3>Если предлагают возврат за предоплату</h3>
+    <p>Прекратите общение и свяжитесь со своим банком по официальному номеру.</p>
+    <p class="source-note"><a href="https://consumer.ftc.gov/consumer-alerts/2026/08/have-you-lost-money-scam-watch-scammers-who-say-they-can-help" target="_blank" rel="noopener noreferrer">Предупреждение Федеральной торговой комиссии США, август 2026 года</a></p>
+  </aside>
+  <div class="content-block">
+    <h3>Потеря денег и отношений</h3>
+    <p>В интервью пострадавшие говорили о двух потерях — денег и отношений, в которые они верили. Некоторые переживали расставание тяжелее финансового ущерба. <a href="https://wrap.warwick.ac.uk/id/eprint/81382/" target="_blank" rel="noopener noreferrer">Исследование Уитти и Бьюкенена</a></p>
+  </div>
+  <div class="voice">
+    <p class="voice-quote">В опросе 366 взрослых жителей США, считавших себя пострадавшими, 60,9% сообщили, что никуда и ни к кому не обращались за помощью.</p>
+    <p class="voice-source">Участников набрали по объявлениям в августе 2024 года. <a href="https://scholar.dsu.edu/ccspapers/108/" target="_blank" rel="noopener noreferrer">Исследование Л. Д. Эрреры, 2025</a></p>
+  </div>
+</section>
+
+<section id="behind">
+  <h2>Кто стоит за этим</h2>
+  <p class="section-desc">В смоленском деле с одним человеком общались две женщины. Они представлялись вымышленной знакомой, юристами и чиновниками. <a href="https://mvdmedia.ru/news/operativnye-novosti/v-smolenske-osuzhdeny-dve-podrugi-iz-saratovskoy-oblasti-kotorye-vymanili-u-biznesmena-43-mln-rubley/" target="_blank" rel="noopener noreferrer">Смоленское УМВД</a></p>
+  <p class="data-note">Чужому профилю могут придать правдоподобие с помощью искусственного интеллекта. <a href="https://www.ic3.gov/PSA/2024/PSA241203" target="_blank" rel="noopener noreferrer">ФБР описывает</a> сгенерированные фотографии и тексты для фальшивых профилей.</p>
+</section>
+
+<section id="cases">
+  <h2>Пять историй знакомств</h2>
+  <p class="section-desc">В двух делах суд уже вынес приговор. О других случаях рассказали полиция и сама участница. Даты внизу карточек — даты сообщений.</p>
+  <div class="case-controls" hidden>
+    <button type="button" aria-label="Предыдущая история" aria-controls="case-strip">←</button>
+    <button type="button" aria-label="Следующая история" aria-controls="case-strip">→</button>
+  </div>
+  <div id="case-strip" class="cases-scroll" tabindex="0" role="region" aria-label="Пять историй, прокрутка по горизонтали">
+    <article class="case-card">
+      <h3 class="case-amount">Более 43 млн ₽</h3>
+      <p class="case-who">Смоленск · 2021–2025</p>
+      <p class="case-desc">По <a href="#smolensk">делу вымышленной Юлии</a> суд первой инстанции назначил обеим женщинам по шесть лет колонии общего режима и постановил взыскать с них больше 43 млн ₽ в пользу потерпевшего.</p>
+    <div class="case-verdict case-verdict--prison"><a href="https://epp.genproc.gov.ru/ru/proc_67/mass-media/news/regional/e8720248/" target="_blank" rel="noopener noreferrer">Прокуратура · 10.11.2026</a></div>
+    </article>
+    <article class="case-card">
+      <h3 class="case-amount">30 тыс. ₽</h3>
+      <p class="case-who">Нижний Новгород</p>
+      <p class="case-desc">Заявитель договорился о свидании в кино. Он сообщил, что после оплаты билетов по присланной ссылке с карты списали 30 тыс. ₽. Полиция возбудила уголовное дело.</p>
+      <div class="case-verdict case-verdict--investigation"><a href="https://www.mvdnn.ru/novosti/16566-v-nizhnem-novgorode-student-vtorogo-kursa-stal-zhertvoj-onlajn-znakomstva" target="_blank" rel="noopener noreferrer">УМВД · 22.10.2026</a></div>
+    </article>
+    <article class="case-card">
+      <h3 class="case-amount">11,8 млн ₽</h3>
+      <p class="case-who">Киров · два месяца</p>
+      <p class="case-desc">По сообщению регионального УМВД, женщина продала дом и за два месяца перевела деньги по реквизитам, которые получила после знакомства в интернете.</p>
+      <div class="case-verdict case-verdict--investigation"><a href="https://www.gtrk-vyatka.ru/vesti/incidents/115339-kirovchana-lishilas-pochti-12-millionov-reshiv-zarabotat-na-investicijah.html" target="_blank" rel="noopener noreferrer">«Вятка» · 03.02.2026</a></div>
+    </article>
+    <article class="case-card">
+      <h3 class="case-amount">Почти 8 млн ₽</h3>
+      <p class="case-who">Рассказ читательницы · лето 2024-го</p>
+      <p class="case-desc">Читательница Т—Ж рассказала, что общалась с новым знакомым три месяца. По её словам, она потеряла почти 8 млн ₽ на ложных инвестициях, в том числе взятые в долг деньги.</p>
+      <div class="case-verdict case-verdict--investigation"><a href="https://t-j.ru/fraud-stories-moshenniki-iz-chata-dlia-znakomstv/" target="_blank" rel="noopener noreferrer">Т—Ж · 03.03.2025</a></div>
+    </article>
+    <article class="case-card">
+      <h3 class="case-amount">Более 370 тыс. ₽</h3>
+      <p class="case-who">Сочи · два эпизода</p>
+      <p class="case-desc">Одна женщина передала знакомому с сайта 100 тыс. ₽, другая — более 270 тыс. ₽. Он обещал вложить деньги. Суд первой инстанции назначил ему год и три месяца колонии и удовлетворил иски обеих женщин.</p>
+    <div class="case-verdict case-verdict--prison"><a href="https://epp.genproc.gov.ru/ru/proc_23/mass-media/news/regional/e8726782/" target="_blank" rel="noopener noreferrer">Прокуратура · 17.11.2026</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="protect">
+  <h2>Если знакомый просит денег</h2>
+  <div class="key-rule">
+    <p>Отложите оплату и покажите переписку человеку, которому доверяете.</p>
+    <div class="source"><a href="https://www.mvdmedia.ru/news/ofitsialnyy-predstavitel/irina-volk-mvd-rossii-napominaet-ob-aktivnom-ispolzovanii-kibermoshennikami-internet-servisov-dlya-z/" target="_blank" rel="noopener noreferrer">Памятка МВД</a> · <a href="https://consumer.ftc.gov/articles/what-know-about-romance-scams" target="_blank" rel="noopener noreferrer">Памятка FTC</a></div>
+  </div>
+  <div class="content-block" style="background: rgba(217,64,64,0.06); border: 1px solid rgba(217,64,64,0.2);">
+    <h3 style="color: var(--danger);">⚑ Что настораживает в переписке</h3>
+    <ul class="checklist" id="checklist">
+      <li><label><input type="checkbox">Новый знакомый просит перевести деньги на дорогу, лечение или иной срочный расход.</label></li>
+      <li><label><input type="checkbox">Присылает ссылку, по которой нужно оплатить билет, подписку или встречу.</label></li>
+      <li><label><input type="checkbox">Просит код из сообщения или доступ к вашему счёту либо приложению.</label></li>
+      <li><label><input type="checkbox">Предлагает передать деньги его советнику для инвестиций.</label></li>
+      <li><label><input type="checkbox">Для вывода денег требует оплатить комиссию или налог отдельным переводом.</label></li>
+      <li><label><input type="checkbox">Просит взять кредит или занять у близких.</label></li>
+      <li><label><input type="checkbox">Торопит с решением о деньгах.</label></li>
+      <li><label><input type="checkbox">Настаивает, чтобы перевод остался в тайне.</label></li>
+      <li><label><input type="checkbox">Предлагает лёгкий заработок и просит принять чужой перевод.</label></li>
+      <li><label><input type="checkbox">Регулярно откладывает личную встречу, а денежные просьбы продолжаются.</label></li>
+      <li><label><input type="checkbox">Имя и биография расходятся с тем, что вы нашли при проверке фотографии.</label></li>
+    </ul>
+  </div>
+  <div class="photo-search" id="photo-search">
+    <h3>Как проверить фото профиля</h3>
+    <p>Загрузите фотографию в поиск по картинке. Посмотрите, встречается ли она под другим именем. Если совпадений нет, личность собеседника всё ещё неизвестна.</p>
+    <ul>
+      <li><a href="https://yandex.ru/images/search?rpt=imageview" target="_blank" rel="noopener noreferrer">Яндекс Картинки</a></li>
+      <li><a href="https://images.google.com/" target="_blank" rel="noopener noreferrer">Google Images</a></li>
+      <li><a href="https://tineye.com/" target="_blank" rel="noopener noreferrer">TinEye</a></li>
+    </ul>
+  </div>
+  <h3 class="contacts-heading">Куда обращаться</h3>
+  <table class="contacts-table" tabindex="0" aria-label="Куда обращаться после мошенничества">
+    <thead>
+      <tr><th scope="col">Куда</th><th scope="col">Как связаться</th><th scope="col">С чем обратиться</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Банк</th><td>Номер на карте, официальном сайте или в приложении</td><td>Срочно заявить об операции, при необходимости заблокировать карту или доступ.</td></tr>
+      <tr><th scope="row">Полиция</th><td><a href="tel:102">102</a> или дежурная часть</td><td>Сообщить о хищении. При личной подаче заявления получить талон с регистрационным номером.</td></tr>
+      <tr><th scope="row">Банк России</th><td><a href="https://www.cbr.ru/reception/" target="_blank" rel="noopener noreferrer">Интернет-приёмная</a></td><td>Обратиться по поводу действий банка после обращения в свой банк.</td></tr>
+      <tr><th scope="row">Прокуратура, следственный орган или суд</th><td>По месту рассмотрения дела</td><td>Обжаловать отказ в возбуждении уголовного дела.</td></tr>
+    </tbody>
+  </table>
+  <div class="content-block">
+    <h3 id="after-transfer">Если деньги уже ушли</h3>
+    <ol class="scheme-steps">
+      <li><strong>Сразу свяжитесь с банком по официальному номеру.</strong> Сообщите о мошеннической операции, подайте заявление и сохраните его номер. Если раскрылись данные карты или доступ к приложению, попросите их заблокировать.</li>
+      <li>Если деньги списали с карты без вашего согласия, <a href="https://www.cbr.ru/information_security/pmp/" target="_blank" rel="noopener noreferrer">Банк России советует</a> оспорить операцию в течение суток после сообщения банка. При самостоятельном переводе тоже подайте заявление. Например, банк обязан возместить сумму, если нарушил порядок остановки перевода на реквизиты из базы ЦБ. <a href="https://www.cbr.ru/faq/information_security/" target="_blank" rel="noopener noreferrer">Условия возмещения</a></li>
+      <li>Сохраните чеки, переписку и ссылку на профиль. Подайте заявление о хищении в полицию. Сообщите о профиле службе поддержки площадки знакомств.</li>
+      <li>Если получили отказ в возбуждении дела, его можно обжаловать прокурору, руководителю следственного органа или в суд. <a href="https://www.consultant.ru/document/cons_doc_LAW_34481/835869148f2d8fcd1b905a8520a22330d2f4f106/" target="_blank" rel="noopener noreferrer">По статье 124 УПК РФ</a> прокурор или руководитель рассматривает жалобу обычно за трое суток, в исключительных случаях — до десяти.</li>
+      <li>Если вопрос касается действий банка, сначала обратитесь в свой банк, затем при необходимости — в <a href="https://www.cbr.ru/reception/" target="_blank" rel="noopener noreferrer">интернет-приёмную Банка России</a>.</li>
+    </ol>
+  </div>
+</section>
+
+<footer class="footer">
+  <details class="sources-details" data-rkn-public-sources>
+    <summary class="sources-toggle">Источники</summary>
+    <div class="sources-list">
+      <p><a href="https://www.f6.ru/blog/all-fakedate-schemes/" target="_blank" rel="noopener noreferrer">F6. Десять схем обмана при знакомствах, январь–март 2026 года</a></p>
+      <p><a href="https://www.f6.ru/media-center/press-releases/fakedate-2025/" target="_blank" rel="noopener noreferrer">F6. Фальшивые билеты и повторное списание при «возврате»</a></p>
+      <p><a href="https://www.mvdmedia.ru/news/ofitsialnyy-predstavitel/irina-volk-mvd-rossii-napominaet-ob-aktivnom-ispolzovanii-kibermoshennikami-internet-servisov-dlya-z/" target="_blank" rel="noopener noreferrer">МВД России. Как распознать опасную просьбу при знакомстве в интернете</a></p>
+      <p><a href="https://epp.genproc.gov.ru/ru/proc_67/mass-media/news/regional/e8720248/" target="_blank" rel="noopener noreferrer">Прокуратура Смоленской области. Приговор по делу о хищении более 43 млн ₽</a></p>
+      <p><a href="https://mvdmedia.ru/news/operativnye-novosti/v-smolenske-osuzhdeny-dve-podrugi-iz-saratovskoy-oblasti-kotorye-vymanili-u-biznesmena-43-mln-rubley/" target="_blank" rel="noopener noreferrer">Смоленское УМВД. Как две женщины выступали под разными именами</a></p>
+      <p><a href="https://www.mvdnn.ru/novosti/16566-v-nizhnem-novgorode-student-vtorogo-kursa-stal-zhertvoj-onlajn-znakomstva" target="_blank" rel="noopener noreferrer">УМВД Нижнего Новгорода. Заявление после оплаты билетов в кино</a></p>
+      <p><a href="https://epp.genproc.gov.ru/ru/proc_70/mass-media/news/regional/e8715700/" target="_blank" rel="noopener noreferrer">Прокуратура Томской области. Перевод за поездку и хищение из кошелька</a></p>
+      <p><a href="https://epp.genproc.gov.ru/ru/proc_23/mass-media/news/regional/e8726782/" target="_blank" rel="noopener noreferrer">Прокуратура Краснодарского края. Приговор по двум эпизодам в Сочи</a></p>
+      <p><a href="https://www.gtrk-vyatka.ru/vesti/incidents/115339-kirovchana-lishilas-pochti-12-millionov-reshiv-zarabotat-na-investicijah.html" target="_blank" rel="noopener noreferrer">ГТРК «Вятка». Сообщение региональной полиции о 11,8 млн ₽</a></p>
+      <p><a href="https://t-j.ru/fraud-stories-moshenniki-iz-chata-dlia-znakomstv/" target="_blank" rel="noopener noreferrer">Т—Ж. Рассказ читательницы о потере почти 8 млн ₽</a></p>
+      <p><a href="https://wrap.warwick.ac.uk/id/eprint/81506/" target="_blank" rel="noopener noreferrer">Моника Уитти. Интервью с участниками онлайн-знакомств и модель обмана</a></p>
+      <p><a href="https://wrap.warwick.ac.uk/id/eprint/81382/" target="_blank" rel="noopener noreferrer">Моника Уитти и Том Бьюкенен. Как люди переживали потерю денег и отношений</a></p>
+      <p><a href="https://scholar.dsu.edu/ccspapers/108/" target="_blank" rel="noopener noreferrer">Л. Д. Эррера. Опрос 366 взрослых в США</a></p>
+      <p><a href="https://consumer.ftc.gov/articles/what-know-about-romance-scams" target="_blank" rel="noopener noreferrer">Федеральная торговая комиссия США. Проверка знакомства и фотографии</a></p>
+      <p><a href="https://www.ic3.gov/PSA/2024/PSA241203" target="_blank" rel="noopener noreferrer">ФБР США. Искусственный интеллект и поддельные профили</a></p>
+      <p><a href="https://consumer.ftc.gov/consumer-alerts/2026/08/have-you-lost-money-scam-watch-scammers-who-say-they-can-help" target="_blank" rel="noopener noreferrer">Федеральная торговая комиссия США. Повторный обман при обещании вернуть деньги</a></p>
+      <p><a href="https://www.cbr.ru/information_security/pmp/" target="_blank" rel="noopener noreferrer">Банк России. Порядок действий после мошеннической операции</a></p>
+      <p><a href="https://www.cbr.ru/faq/information_security/" target="_blank" rel="noopener noreferrer">Банк России. Условия возмещения денег</a></p>
+      <p><a href="https://www.cbr.ru/reception/" target="_blank" rel="noopener noreferrer">Банк России. Интернет-приёмная</a></p>
+      <p><a href="https://oktregion.ru/upload/docs/about/federalnye-sluzhby/OMVD/Poryadok_obrascheniya_v_OMVD.pdf" target="_blank" rel="noopener noreferrer">ОМВД. Порядок подачи и регистрации заявления</a></p>
+      <p><a href="https://epp.genproc.gov.ru/ru/proc_34/activity/legal-education/explain/e332442/" target="_blank" rel="noopener noreferrer">Прокуратура Волгоградской области. Обжалование отказа в возбуждении дела</a></p>
+      <p><a href="https://www.consultant.ru/document/cons_doc_LAW_34481/835869148f2d8fcd1b905a8520a22330d2f4f106/" target="_blank" rel="noopener noreferrer">УПК РФ. Статья 124 о рассмотрении жалобы</a></p>
+      <p><a href="https://www.cbr.ru/statistics/ib/review_3q_2026/" target="_blank" rel="noopener noreferrer">Банк России. Отчётность по переводам, III квартал 2026 года</a></p>
+    </div>
+  </details>
+</footer>
+
+</main><!-- /container -->
+
+<!-- SHARED FOOTER (see also + share) -->
+<div id="rkn-footer"><footer class="rkn-footer" role="contentinfo"><div class="rkn-footer-inner"><section class="rkn-see-also" aria-labelledby="rkn-see-also-heading"><a href="/razrezy/kitchen-map/" class="rkn-see-also-card" data-rkn-theme="dark" data-rkn-section="razrezy" style="--rkn-section-color:#FFD400" data-rkn-event="related_material_open" data-rkn-placement="footer_related" data-rkn-target="razrezy/kitchen-map"><div class="rkn-see-also-copy"><h2 class="rkn-see-also-heading" id="rkn-see-also-heading">Почитать ещё</h2><div class="rkn-see-also-title">Кухня телефонного мошенника</div><p class="rkn-see-also-description">Как устроены мошеннические колл-центры, зачем пострадавшим перезванивают и куда уходят наличные. Данные и уголовные дела 2026 года.</p></div><span class="rkn-see-also-arrow" aria-hidden="true">→</span></a></section><div class="rkn-share-block"><div class="rkn-share-heading" id="rkn-share-label">Поделиться</div><div class="rkn-share" role="group" aria-labelledby="rkn-share-label"><a class="rkn-share-btn" id="rkn-share-tg" href="https://t.me/share/url?url=https%3A%2F%2Froskartnadzor.ru%2Frazrezy%2Fdating-scam%2F%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Dplatform_share%26utm_content%3Drazrezy%252Fdating-scam" aria-label="Поделиться в Telegram" target="_blank" rel="noopener noreferrer">Telegram</a><a class="rkn-share-btn" id="rkn-share-vk" href="https://vk.com/share.php?url=https%3A%2F%2Froskartnadzor.ru%2Frazrezy%2Fdating-scam%2F%3Futm_source%3Dvk%26utm_medium%3Dshare%26utm_campaign%3Dplatform_share%26utm_content%3Drazrezy%252Fdating-scam" aria-label="Поделиться во ВКонтакте" target="_blank" rel="noopener noreferrer">ВКонтакте</a><button class="rkn-share-btn" id="rkn-copy-link" type="button" data-rkn-copy-url="https://roskartnadzor.ru/razrezy/dating-scam/?utm_source=copy_link&amp;utm_medium=share&amp;utm_campaign=platform_share&amp;utm_content=razrezy%2Fdating-scam" aria-label="Копировать ссылку на страницу" hidden>Копировать ссылку</button></div></div><div class="rkn-subscribe"><a class="rkn-subscribe-btn" href="https://t.me/rosmemsnadzor" aria-label="Подписаться на Telegram-канал Роскартнадзор" data-rkn-event="telegram_cta_click" data-rkn-placement="footer_subscribe" data-rkn-target="telegram_channel" target="_blank" rel="noopener noreferrer">Подписаться на канал в Telegram</a></div><nav class="rkn-footer-links" aria-label="Ссылки в подвале"><a href="/">Главная</a><a href="/editorial-standards/">Редакционные стандарты</a><a href="/corrections/" data-rkn-event="correction_channel_open" data-rkn-placement="footer" data-rkn-target="corrections">Роскартнадзор во ВКонтакте</a></nav></div></footer></div>
+
+<script src="/shared/generated/razrezy-dating-scam.1.5ed2b1a6c3a2.js"></script>
+<script src="/shared/generated/razrezy-dating-scam.2.83bb1928634a.js"></script>
+<script src="../../shared/navigation.js"></script>
+
+  <script src="/shared/measurement.js"></script>
+</body>
+</html>

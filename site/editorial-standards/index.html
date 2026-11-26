@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' https://mc.yandex.ru; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://mc.yandex.ru; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="rkn:editorial-policy-version" content="2.5">
+  <title>Редакционные стандарты — Роскартнадзор</title>
+  <meta name="description" content="Как Роскартнадзор проверяет источники, разделяет факт и версию, защищает частную жизнь, исправляет ошибки и использует искусственный интеллект.">
+  <meta property="og:title" content="Редакционные стандарты — Роскартнадзор">
+  <meta property="og:description" content="Источники, доказательность, приватность, исправления и границы использования искусственного интеллекта.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://roskartnadzor.ru/editorial-standards/">
+  <link rel="canonical" href="https://roskartnadzor.ru/editorial-standards/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/shared/styles.css?v=4edc864acb64">
+  <style>
+    html { scroll-behavior: smooth; }
+    .editorial-hero {
+      padding: 72px 0 52px;
+      border-bottom: 1px solid var(--rkn-line);
+    }
+    .editorial-eyebrow {
+      margin: 0 0 18px;
+      color: var(--rkn-text-tertiary);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .editorial-title {
+      max-width: 850px;
+      margin: 0;
+      font-size: clamp(34px, 8vw, 80px);
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+      text-wrap: balance;
+      overflow-wrap: anywhere;
+    }
+    .editorial-lede {
+      max-width: 760px;
+      margin: 28px 0 0;
+      color: var(--rkn-text-secondary);
+      font-size: clamp(18px, 2.4vw, 22px);
+      line-height: 1.55;
+    }
+    .editorial-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      margin: 24px 0 0;
+      color: var(--rkn-text-tertiary);
+      font-size: 14px;
+    }
+    .editorial-layout {
+      display: grid;
+      grid-template-columns: minmax(180px, 240px) minmax(0, 760px);
+      justify-content: space-between;
+      gap: 64px;
+      padding: 56px 0 88px;
+    }
+    .editorial-nav {
+      position: sticky;
+      top: calc(var(--rkn-header-height) + 24px);
+      align-self: start;
+      max-height: calc(100svh - var(--rkn-header-height) - 48px);
+      overflow-y: auto;
+    }
+    .editorial-nav-title {
+      margin: 0 0 14px;
+      color: var(--rkn-text-primary);
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .editorial-nav-title:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+    .editorial-nav a {
+      display: block;
+      padding: 8px 4px;
+      color: var(--rkn-text-secondary);
+      font-size: 14px;
+      line-height: 1.35;
+      text-decoration: none;
+    }
+    .editorial-nav a:hover { color: var(--rkn-text-primary); }
+    .editorial-content section {
+      padding: 0 0 44px;
+      margin: 0 0 44px;
+      border-bottom: 1px solid var(--rkn-line);
+      scroll-margin-top: 96px;
+    }
+    .editorial-content section:last-of-type { margin-bottom: 0; }
+    .editorial-content h2 {
+      max-width: 700px;
+      margin: 0 0 20px;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+    }
+    .editorial-content p,
+    .editorial-content li {
+      color: var(--rkn-text-secondary);
+      font-size: 17px;
+      line-height: 1.72;
+    }
+    .editorial-content p { margin: 0 0 18px; }
+    .editorial-content ul { margin: 0; padding-left: 22px; }
+    .editorial-content li + li { margin-top: 10px; }
+    .editorial-content strong { color: var(--rkn-text-primary); }
+    .editorial-content a { color: var(--rkn-text-primary); }
+    .editorial-action {
+      padding: 28px;
+      border: 1px solid var(--rkn-line);
+      border-radius: var(--rkn-radius-lg);
+      background: var(--rkn-card-bg);
+    }
+    .editorial-action h2 { margin-bottom: 12px; }
+    .editorial-action p { margin-bottom: 22px; }
+    .editorial-action a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 18px;
+      box-sizing: border-box;
+      border: 1px solid var(--rkn-text-secondary);
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .editorial-action a:hover { border-color: var(--rkn-text-primary); }
+    @media (max-width: 760px) {
+      .editorial-hero { padding: 52px 0 40px; }
+      .editorial-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 32px 0 64px; }
+      .editorial-nav { position: static; max-height: none; overflow: visible; border-block: 1px solid var(--rkn-line); }
+      .editorial-nav-title { margin: 0; padding-block: 14px; }
+      .editorial-nav details[open] { padding-bottom: 14px; }
+      .editorial-nav a { padding-inline: 0; }
+      .editorial-content section { padding-bottom: 36px; margin-bottom: 36px; }
+      .editorial-content p, .editorial-content li { font-size: 16px; }
+      .editorial-action { padding: 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+  <meta name="rkn:yandex-counter" content="106830683">
+</head>
+<body class="rkn-service" data-rkn-page="editorial-standards" data-rkn-section="" data-rkn-format="" data-rkn-content-type="" data-rkn-status="" data-rkn-shell="built" data-rkn-seo="">
+  <div id="rkn-header"><header class="rkn-header" role="banner"><nav class="rkn-header-inner" aria-label="Основная навигация"><a href="/" class="rkn-logo" aria-label="Роскартнадзор — на главную">рос<span>карт</span>надзор</a></nav></header></div>
+  <main class="editorial-page rkn-content-width">
+    <header class="editorial-hero">
+      <p class="editorial-eyebrow">Как мы работаем с&nbsp;материалами</p>
+      <h1 class="editorial-title">Редакционные стандарты</h1>
+      <p class="editorial-lede">Как Роскартнадзор проверяет источники, отделяет факт от&nbsp;версии, защищает частную жизнь, исправляет ошибки и&nbsp;использует искусственный интеллект.</p>
+      <p class="editorial-meta">Действуют с&nbsp;25&nbsp;ноября 2026&nbsp;года</p>
+    </header>
+
+    <div class="editorial-layout">
+      <nav class="editorial-nav" aria-label="Содержание редакционных стандартов">
+        <details id="editorial-toc">
+          <summary class="editorial-nav-title">Содержание</summary>
+          <a href="#scope">Область действия</a>
+          <a href="#responsibility">Ответственность редакции</a>
+          <a href="#language">Язык проекта</a>
+          <a href="#sources">Источники и&nbsp;доказательность</a>
+          <a href="#facts">Факт, версия и&nbsp;интерпретация</a>
+          <a href="#privacy">Приватность и&nbsp;согласие</a>
+          <a href="#sensitive">Чувствительные темы</a>
+          <a href="#corrections">Исправления</a>
+          <a href="#ai">Искусственный интеллект</a>
+        </details>
+      </nav>
+
+      <article class="editorial-content">
+        <section id="scope">
+          <h2>Область действия</h2>
+          <p>Это краткая публичная версия редакционной политики Роскартнадзора. Она действует для&nbsp;новых материалов и&nbsp;смысловых обновлений.</p>
+          <p>Мы пишем о&nbsp;России. Если история произошла за&nbsp;рубежом, показываем, как она связана с&nbsp;Россией и&nbsp;откуда это известно. В&nbsp;картах и&nbsp;соцсетях мы избегаем политических тем.</p>
+        </section>
+
+        <section id="responsibility">
+          <h2>Ответственность редакции</h2>
+          <p>Решение о&nbsp;публикации, исправлении или снятии материала принимает редактор.</p>
+        </section>
+
+        <section id="language">
+          <h2>Язык проекта</h2>
+          <p>Мы всегда обращаемся к&nbsp;тебе на&nbsp;«ты» — в&nbsp;статьях, подсказках на&nbsp;сайте и&nbsp;соцсетях.</p>
+          <p>Заголовок обещает только то, что известно из&nbsp;материала. Если мы знаем о&nbsp;подаче заявления в&nbsp;полицию, говорить, чем закончилось дело, ещё рано.</p>
+          <p>Незнакомое слово поясняем там, где оно впервые понадобится. Если в&nbsp;истории участвует организация, объясняем, что именно она сделала.</p>
+          <p>У&nbsp;каждой реплики есть говорящий. Когда школьница вспоминает, как в&nbsp;её школе просили «выкуп» за&nbsp;доставку записок, мы указываем, чьё это воспоминание. О&nbsp;других школах по&nbsp;нему судить нельзя.</p>
+          <p>В&nbsp;«Бюро школьных находок» история формуляра начинается с&nbsp;реплики «Я&nbsp;точно сдавал». Мы оставляем такие реплики, паузы и&nbsp;сцены, если через них читатель узнаёт вещь или человека. В&nbsp;памятке важнее другое: понятно ли, что сделать и&nbsp;какого результата ждать.</p>
+        </section>
+
+        <section id="sources">
+          <h2>Источники и&nbsp;доказательность</h2>
+          <p>Для каждого материала мы записываем, откуда взяли сведения и&nbsp;когда их проверили. Для каждой существенной цифры или утверждения указываем, чем можем их подтвердить.</p>
+          <p>Вступление к&nbsp;статье мы оставляем без&nbsp;внешних ссылок. Если важно, кто сообщил факт, называем источник сразу. Ссылку даём дальше по&nbsp;тексту, рядом с&nbsp;подробностями, или в&nbsp;списке источников.</p>
+          <p>Отдельный публичный блок источников добавляется не&nbsp;автоматически: для каждого материала редакция принимает явное решение. Отсутствие такого блока не&nbsp;означает отсутствия внутренней проверки. Если блок показан, внешние ссылки открываются в&nbsp;новой вкладке.</p>
+          <ul>
+            <li>Публичная доступность информации не&nbsp;делает её автоматически достоверной и&nbsp;не&nbsp;разрешает повторно распространять чувствительные персональные данные.</li>
+            <li>Социальные сети, агрегаторы и&nbsp;пересказы помогают найти первичный след, но&nbsp;не&nbsp;служат единственным основанием спорного или обвинительного утверждения.</li>
+            <li>Утверждение о&nbsp;вреде, противоправном поведении или ответственности конкретного лица требует первичного источника либо двух независимых надёжных подтверждений.</li>
+            <li>Для материала высокого риска одновременно нужны первичный источник и&nbsp;независимое подтверждение. Исключение — прямая цитата, ясно обозначенная как позиция её автора.</li>
+            <li>Статусы подозреваемого, обвиняемого, подсудимого и&nbsp;осуждённого не&nbsp;смешиваются. Человека нельзя называть виновным до&nbsp;вступившего в&nbsp;силу решения суда.</li>
+          </ul>
+          <p>Если подтверждения недостаточно, мы называем формулировку неподтверждённой версией, переписываем её с&nbsp;точной атрибуцией или удаляем. Значимые ограничения данных и&nbsp;расхождения источников отражаются в&nbsp;тексте. Неполная доказательная база не&nbsp;может оправдать необоснованное обвинение, раскрытие персональных данных, опасный совет или инструкцию, облегчающую преступление.</p>
+        </section>
+
+        <section id="facts">
+          <h2>Факт, версия и&nbsp;интерпретация</h2>
+          <p>Подтверждённый факт, заявление источника, версия и&nbsp;редакционная интерпретация обозначаются раздельно. Для заявления участника или ведомства указывается, кто, когда и&nbsp;в&nbsp;каком статусе его сделал.</p>
+          <p>Недостаток данных, расхождение источников и&nbsp;значимая неопределённость не&nbsp;скрываются. Совпадение событий или корреляция сами по&nbsp;себе не&nbsp;выдаются за&nbsp;причинную связь.</p>
+        </section>
+
+        <section id="privacy">
+          <h2>Приватность, анонимизация и&nbsp;согласие</h2>
+          <p>Частных лиц мы по&nbsp;умолчанию анонимизируем, если имя не&nbsp;необходимо для&nbsp;общественно значимого объяснения. Несовершеннолетних не&nbsp;идентифицируем.</p>
+          <ul>
+            <li>Удаляется не&nbsp;только имя, но&nbsp;и&nbsp;сочетание признаков, по&nbsp;которому человека можно узнать.</li>
+            <li>Для непубличного свидетельства нужно явное информированное согласие на&nbsp;текст, цитаты, изображения, голос и&nbsp;каналы распространения. Человек должен понимать тему, формат, возможность переупаковки и&nbsp;риск дальнейшего распространения.</li>
+            <li>Проверяемые факты из&nbsp;свидетельства подтверждаются независимо.</li>
+            <li>Составные, вымышленные и&nbsp;сгенерированные цитаты запрещены. Пересказ обозначается как пересказ.</li>
+          </ul>
+        </section>
+
+        <section id="sensitive">
+          <h2>Жертвы и&nbsp;чувствительные темы</h2>
+          <p>Мы не&nbsp;обвиняем жертву, не&nbsp;романтизируем преступника и&nbsp;не&nbsp;превращаем насилие, ущерб или уязвимость человека в&nbsp;развлечение.</p>
+          <p>Не&nbsp;публикуем детали, которые заметно облегчают преступление, преследование или повторную виктимизацию. Перед тяжёлыми описаниями размещаем ясное предупреждение, а&nbsp;практические рекомендации проверяем непосредственно перед публикацией.</p>
+          <p>Роскартнадзор не&nbsp;является службой экстренной помощи и&nbsp;не&nbsp;гарантирует результат обращения в&nbsp;государственные или иные организации.</p>
+        </section>
+
+        <section id="corrections">
+          <h2>Исправления и&nbsp;снятие материалов</h2>
+          <p id="corrections-contact">Сообщения сообщества ещё не&nbsp;включены. Сейчас доступна <a href="https://vk.ru/club243707917" target="_blank" rel="noopener noreferrer">группа Роскартнадзора во&nbsp;ВКонтакте</a>.</p>
+          <p>В&nbsp;тот рабочий день, когда мы получим сообщение, оценим риск для&nbsp;безопасности, частной жизни или репутации. Срок решения зависит от того, сколько займёт проверка источников.</p>
+          <p>Если риск выглядит обоснованным и&nbsp;его нельзя быстро проверить, спорный фрагмент или весь материал может быть временно снят. Существенное исправление сопровождается датой обновления, видимой пометкой и&nbsp;кратким объяснением изменений.</p>
+        </section>
+
+        <section id="ai">
+          <h2>Использование искусственного интеллекта</h2>
+          <p>Искусственный интеллект может помогать искать, извлекать и&nbsp;сопоставлять данные, но&nbsp;не&nbsp;принимает финальных решений о&nbsp;доказанности утверждения, согласии, анонимизации, юридическом риске, ответе на&nbsp;претензию или публикации.</p>
+          <p>ИИ не&nbsp;может создавать отсутствующие источники, выдумывать цитаты или превращать предположение в&nbsp;подтверждённый факт.</p>
+          <p>Иллюстративные изображения не&nbsp;выдаются за&nbsp;архивные снимки или документальные источники.</p>
+        </section>
+
+        <aside class="editorial-action" aria-labelledby="editorial-action-title">
+          <h2 id="editorial-action-title">Роскартнадзор во&nbsp;ВКонтакте</h2>
+          <a id="editorial-contact-link" href="https://vk.ru/club243707917" target="_blank" rel="noopener noreferrer">Открыть группу во ВКонтакте</a>
+        </aside>
+      </article>
+    </div>
+  </main>
+  <div id="rkn-footer"><footer class="rkn-footer" role="contentinfo"><div class="rkn-footer-inner"><div class="rkn-share-block"><div class="rkn-share-heading" id="rkn-share-label">Поделиться</div><div class="rkn-share" role="group" aria-labelledby="rkn-share-label"><a class="rkn-share-btn" id="rkn-share-tg" href="https://t.me/share/url?url=https%3A%2F%2Froskartnadzor.ru%2Feditorial-standards%2F%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Dplatform_share%26utm_content%3Deditorial-standards" aria-label="Поделиться в Telegram" target="_blank" rel="noopener noreferrer">Telegram</a><a class="rkn-share-btn" id="rkn-share-vk" href="https://vk.com/share.php?url=https%3A%2F%2Froskartnadzor.ru%2Feditorial-standards%2F%3Futm_source%3Dvk%26utm_medium%3Dshare%26utm_campaign%3Dplatform_share%26utm_content%3Deditorial-standards" aria-label="Поделиться во ВКонтакте" target="_blank" rel="noopener noreferrer">ВКонтакте</a><button class="rkn-share-btn" id="rkn-copy-link" type="button" data-rkn-copy-url="https://roskartnadzor.ru/editorial-standards/?utm_source=copy_link&amp;utm_medium=share&amp;utm_campaign=platform_share&amp;utm_content=editorial-standards" aria-label="Копировать ссылку на страницу" hidden>Копировать ссылку</button></div></div><div class="rkn-subscribe"><a class="rkn-subscribe-btn" href="https://t.me/rosmemsnadzor" aria-label="Подписаться на Telegram-канал Роскартнадзор" data-rkn-event="telegram_cta_click" data-rkn-placement="footer_subscribe" data-rkn-target="telegram_channel" target="_blank" rel="noopener noreferrer">Подписаться на канал в Telegram</a></div><nav class="rkn-footer-links" aria-label="Ссылки в подвале"><a href="/">Главная</a><a href="/editorial-standards/">Редакционные стандарты</a><a href="/corrections/" data-rkn-event="correction_channel_open" data-rkn-placement="footer" data-rkn-target="corrections">Роскартнадзор во ВКонтакте</a></nav></div></footer></div>
+  <script src="/shared/generated/editorial-standards.1.5241c344613f.js"></script>
+  <script src="../shared/navigation.js"></script>
+  <script src="/shared/measurement.js"></script>
+</body>
+</html>

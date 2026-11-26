@@ -1,0 +1,39 @@
+Onest self-hosting provenance
+==============================
+
+Downloaded: 2026-08-28
+
+Google Fonts CSS request used to resolve the official WOFF2 assets:
+https://fonts.googleapis.com/css2?family=Onest:wght@400..700&display=swap
+
+The response was requested for a modern WOFF2-capable browser. Only the
+subsets used by this site are stored locally:
+
+cyrillic-ext
+https://fonts.gstatic.com/s/onest/v11/gNMKW3F-SZuj7xmS-HY6EQ.woff2
+SHA-256: 268f03691b3d06e57abcf20f9277e314ea8784298983aab5b40c1b91965027e1
+
+cyrillic
+https://fonts.gstatic.com/s/onest/v11/gNMKW3F-SZuj7xmb-HY6EQ.woff2
+SHA-256: 68e5e01d6265bd68967746d4f5a9d18d0e6cbb5d15583c7082d6384ab1229b27
+
+latin-ext
+https://fonts.gstatic.com/s/onest/v11/gNMKW3F-SZuj7xmR-HY6EQ.woff2
+SHA-256: 14e7d3079b75860e2ab50efc6c318c398fdb46ede9b56e625f12ae70a3c5d9a4
+
+latin
+https://fonts.gstatic.com/s/onest/v11/gNMKW3F-SZuj7xmf-HY.woff2
+SHA-256: 052df74533250c2e0ca0c4bdd32de594e107d99c1648e63820ef9c6142067828
+
+Canonical Google Fonts source record:
+https://github.com/google/fonts/tree/main/ofl/onest
+
+Upstream project:
+https://github.com/simpals/onest
+
+License: SIL Open Font License 1.1. The exact license text distributed by
+Google Fonts is stored alongside these files as OFL.txt.
+
+Google Fonts also publishes Vietnamese, math and symbol subsets. This site does
+not use those ranges, so they are intentionally not stored. The four local
+files cover the project's Cyrillic, Latin and extended-language text.

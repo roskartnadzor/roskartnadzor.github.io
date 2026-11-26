@@ -1,0 +1,196 @@
+{
+  "slug": "razrezy/dating-scam",
+  "title": "Анатомия фейковой онлайн-любви",
+  "description": "Что делать, если знакомый из интернета просит денег, и куда обращаться после перевода.",
+  "status": "published",
+  "section": "razrezy",
+  "format": "scrollytelling",
+  "publishedAt": "2026-02-14",
+  "updatedAt": "2026-08-27",
+  "related": [
+    "razrezy/kitchen-map"
+  ],
+  "ogImage": "https://roskartnadzor.ru/razrezy/covers/og-dating-scam.png",
+  "topic": "dating-scam",
+  "contentType": "standard",
+  "estimatedDurationMinutes": 12,
+  "taxonomy": {
+    "attackChannel": [
+      "dating",
+      "messenger"
+    ],
+    "targetAudience": [
+      "general"
+    ],
+    "psychologyType": [
+      "attachment",
+      "empathy",
+      "greed"
+    ],
+    "riskType": [
+      "financial",
+      "reputational"
+    ],
+    "geo": [],
+    "sensitivityLevel": "medium"
+  },
+  "entities": [
+    {
+      "type": "scheme",
+      "name": "romance scam"
+    },
+    {
+      "type": "platform",
+      "name": "Telegram"
+    }
+  ],
+  "sourcesCheckedAt": "2026-11-25",
+  "sources": [
+    {
+      "title": "F6. Десять схем обмана при знакомствах, январь–март 2026 года",
+      "url": "https://www.f6.ru/blog/all-fakedate-schemes/",
+      "type": "expert"
+    },
+    {
+      "title": "F6. Фальшивые билеты и повторное списание при «возврате»",
+      "url": "https://www.f6.ru/media-center/press-releases/fakedate-2025/",
+      "type": "expert"
+    },
+    {
+      "title": "МВД России. Как распознать опасную просьбу при знакомстве в интернете",
+      "url": "https://www.mvdmedia.ru/news/ofitsialnyy-predstavitel/irina-volk-mvd-rossii-napominaet-ob-aktivnom-ispolzovanii-kibermoshennikami-internet-servisov-dlya-z/",
+      "type": "official"
+    },
+    {
+      "title": "Прокуратура Смоленской области. Приговор по делу о хищении более 43 млн ₽",
+      "url": "https://epp.genproc.gov.ru/ru/proc_67/mass-media/news/regional/e8720248/",
+      "type": "official"
+    },
+    {
+      "title": "Смоленское УМВД. Как две женщины выступали под разными именами",
+      "url": "https://mvdmedia.ru/news/operativnye-novosti/v-smolenske-osuzhdeny-dve-podrugi-iz-saratovskoy-oblasti-kotorye-vymanili-u-biznesmena-43-mln-rubley/",
+      "type": "official"
+    },
+    {
+      "title": "УМВД Нижнего Новгорода. Заявление после оплаты билетов в кино",
+      "url": "https://www.mvdnn.ru/novosti/16566-v-nizhnem-novgorode-student-vtorogo-kursa-stal-zhertvoj-onlajn-znakomstva",
+      "type": "official"
+    },
+    {
+      "title": "Прокуратура Томской области. Перевод за поездку и хищение из кошелька",
+      "url": "https://epp.genproc.gov.ru/ru/proc_70/mass-media/news/regional/e8715700/",
+      "type": "official"
+    },
+    {
+      "title": "Прокуратура Краснодарского края. Приговор по двум эпизодам в Сочи",
+      "url": "https://epp.genproc.gov.ru/ru/proc_23/mass-media/news/regional/e8726782/",
+      "type": "official"
+    },
+    {
+      "title": "ГТРК «Вятка». Сообщение региональной полиции о 11,8 млн ₽",
+      "url": "https://www.gtrk-vyatka.ru/vesti/incidents/115339-kirovchana-lishilas-pochti-12-millionov-reshiv-zarabotat-na-investicijah.html",
+      "type": "editorial"
+    },
+    {
+      "title": "Т—Ж. Рассказ читательницы о потере почти 8 млн ₽",
+      "url": "https://t-j.ru/fraud-stories-moshenniki-iz-chata-dlia-znakomstv/",
+      "type": "editorial"
+    },
+    {
+      "title": "Моника Уитти. Интервью с участниками онлайн-знакомств и модель обмана",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/81506/",
+      "type": "scientific"
+    },
+    {
+      "title": "Моника Уитти и Том Бьюкенен. Как люди переживали потерю денег и отношений",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/81382/",
+      "type": "scientific"
+    },
+    {
+      "title": "Л. Д. Эррера. Опрос 366 взрослых в США",
+      "url": "https://scholar.dsu.edu/ccspapers/108/",
+      "type": "scientific"
+    },
+    {
+      "title": "Федеральная торговая комиссия США. Проверка знакомства и фотографии",
+      "url": "https://consumer.ftc.gov/articles/what-know-about-romance-scams",
+      "type": "official"
+    },
+    {
+      "title": "ФБР США. Искусственный интеллект и поддельные профили",
+      "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+      "type": "official"
+    },
+    {
+      "title": "Федеральная торговая комиссия США. Повторный обман при обещании вернуть деньги",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2026/08/have-you-lost-money-scam-watch-scammers-who-say-they-can-help",
+      "type": "official"
+    },
+    {
+      "title": "Банк России. Порядок действий после мошеннической операции",
+      "url": "https://www.cbr.ru/information_security/pmp/",
+      "type": "official"
+    },
+    {
+      "title": "Банк России. Условия возмещения денег",
+      "url": "https://www.cbr.ru/faq/information_security/",
+      "type": "official"
+    },
+    {
+      "title": "Банк России. Интернет-приёмная",
+      "url": "https://www.cbr.ru/reception/",
+      "type": "official"
+    },
+    {
+      "title": "ОМВД. Порядок подачи и регистрации заявления",
+      "url": "https://oktregion.ru/upload/docs/about/federalnye-sluzhby/OMVD/Poryadok_obrascheniya_v_OMVD.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Прокуратура Волгоградской области. Обжалование отказа в возбуждении дела",
+      "url": "https://epp.genproc.gov.ru/ru/proc_34/activity/legal-education/explain/e332442/",
+      "type": "official"
+    },
+    {
+      "title": "УПК РФ. Статья 124 о рассмотрении жалобы",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_34481/835869148f2d8fcd1b905a8520a22330d2f4f106/",
+      "type": "primary"
+    },
+    {
+      "title": "Банк России. Отчётность по переводам, III квартал 2026 года",
+      "url": "https://www.cbr.ru/statistics/ib/review_3q_2026/",
+      "type": "official"
+    }
+  ],
+  "distribution": {
+    "primaryHook": "Смоленский предприниматель перевёл больше 43 миллионов рублей после знакомства с Юлией. Её придумали две подруги, которые меняли голоса и звонили ему от имени юристов и чиновников.",
+    "telegramTeaser": "Ссылка на билеты, просьба о деньгах на поездку или предложение вложиться. Разбираем российские дела и объясняем, кому позвонить, если деньги уже ушли.",
+    "sharePhrase": "Памятка для тех, кто знакомится в интернете: как проверить просьбу о деньгах и куда обращаться после перевода.",
+    "searchIntent": "как распознать мошенника на сайте знакомств и что делать после перевода денег"
+  },
+  "seo": {
+    "title": "Анатомия фейковой онлайн-любви — Роскартнадзор",
+    "description": "Что делать, если знакомый из интернета просит денег, и куда обращаться после перевода.",
+    "keywords": [
+      "дейтинг мошенничество",
+      "romance scam",
+      "мошенники на сайтах знакомств",
+      "как распознать мошенника в интернете",
+      "крипто scam знакомства"
+    ]
+  },
+  "riskLevel": "medium",
+  "editorialReview": {
+    "status": "approve",
+    "approvedAt": "2026-08-27",
+    "policyVersion": "2026-08-27"
+  },
+  "ctaType": "checklist",
+  "tags": [
+    "мошенничество",
+    "дейтинг",
+    "romance-scam",
+    "социальная-инженерия"
+  ],
+  "sourcesDisplay": "include"
+}

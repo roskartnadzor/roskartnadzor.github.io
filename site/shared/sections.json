@@ -1,0 +1,14 @@
+{
+  "sections": [
+    {
+      "slug": "razrezy",
+      "name": "Разрезы",
+      "color": "#FFD400"
+    },
+    {
+      "slug": "nahodki",
+      "name": "Находки",
+      "color": "#6757E8"
+    }
+  ]
+}

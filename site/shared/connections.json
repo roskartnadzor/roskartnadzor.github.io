@@ -1,0 +1,38 @@
+{
+  "cards": {
+    "nahodki/school-lost-and-found": {
+      "title": "Бюро школьных находок",
+      "section": "nahodki",
+      "description": "12 школьных вещей: записки, анкеты, дневники, Tamagotchi, кэпсы и флешки. У каждой — своя небольшая неприятность."
+    },
+    "razrezy/counterconveyor": {
+      "title": "Плохая смена мошенника",
+      "section": "razrezy",
+      "description": "Перед ним четыре номера. Куда позвонить первым — решаете вы."
+    },
+    "razrezy/dating-scam": {
+      "title": "Анатомия фейковой онлайн-любви",
+      "section": "razrezy",
+      "description": "Что делать, если знакомый из интернета просит денег, и куда обращаться после перевода."
+    },
+    "razrezy/kitchen-map": {
+      "title": "Кухня телефонного мошенника",
+      "section": "razrezy",
+      "description": "Как устроены мошеннические колл-центры, зачем пострадавшим перезванивают и куда уходят наличные. Данные и уголовные дела 2026 года."
+    }
+  },
+  "connections": {
+    "nahodki/school-lost-and-found": [
+      "razrezy/counterconveyor"
+    ],
+    "razrezy/counterconveyor": [
+      "razrezy/kitchen-map"
+    ],
+    "razrezy/dating-scam": [
+      "razrezy/kitchen-map"
+    ],
+    "razrezy/kitchen-map": [
+      "razrezy/counterconveyor"
+    ]
+  }
+}

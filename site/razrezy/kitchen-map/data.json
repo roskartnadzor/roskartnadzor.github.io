@@ -1,0 +1,192 @@
+{
+  "slug": "razrezy/kitchen-map",
+  "title": "Кухня телефонного мошенника",
+  "description": "Как устроены мошеннические колл-центры, зачем пострадавшим перезванивают и куда уходят наличные. Данные и уголовные дела 2026 года.",
+  "status": "published",
+  "section": "razrezy",
+  "format": "schema",
+  "publishedAt": "2026-04-15",
+  "updatedAt": "2026-11-25",
+  "related": [
+    "razrezy/counterconveyor",
+    "razrezy/dating-scam"
+  ],
+  "ogImage": "https://roskartnadzor.ru/razrezy/covers/og-kitchen-map.png",
+  "topic": "call-center-fraud",
+  "contentType": "flagship",
+  "estimatedDurationMinutes": 15,
+  "taxonomy": {
+    "attackChannel": [
+      "phone",
+      "hybrid"
+    ],
+    "targetAudience": [
+      "general",
+      "elderly"
+    ],
+    "psychologyType": [
+      "authority",
+      "fear",
+      "urgency"
+    ],
+    "riskType": [
+      "financial",
+      "reputational"
+    ],
+    "geo": [],
+    "sensitivityLevel": "high"
+  },
+  "entities": [
+    {
+      "type": "organization",
+      "name": "теневой колл-центр"
+    },
+    {
+      "type": "role",
+      "name": "дроп"
+    },
+    {
+      "type": "asset",
+      "name": "виртуальные активы"
+    }
+  ],
+  "sourcesCheckedAt": "2026-11-25",
+  "sources": [
+    {
+      "title": "Прокуратура Москвы. Семья передала курьерам 37,7 млн рублей",
+      "url": "https://epp.genproc.gov.ru/ru/proc_77/mass-media/news/main/e8732842/",
+      "type": "official"
+    },
+    {
+      "title": "Народный фронт. Опрос о попытках телефонного мошенничества",
+      "url": "https://onf.ru/news/starye-sxemy-moshennikov-bolshe-ne-rabotayut-narodnyj-front-fiksiruet-zametnye-izmeneniya",
+      "type": "primary"
+    },
+    {
+      "title": "Банк России. Операции без добровольного согласия за I и II кварталы 2026 года",
+      "url": "https://www.cbr.ru/statistics/ib/review_2q_2026/",
+      "type": "official"
+    },
+    {
+      "title": "Банк России. Операции без добровольного согласия за III квартал 2026 года",
+      "url": "https://www.cbr.ru/statistics/ib/review_3q_2026/",
+      "type": "official"
+    },
+    {
+      "title": "МВД России. Состояние преступности за январь — октябрь 2026 года",
+      "url": "https://mvdmedia.ru/news/official/mvd-rossii-proinformirovalo-o-sostoyanii-prestupnosti-v-yanvare-oktyabre-2026-goda/",
+      "type": "official"
+    },
+    {
+      "title": "РБК. Оценка Сбера потерь россиян от кибермошенников за 2025 год",
+      "url": "https://www.rbc.ru/finances/29/01/2026/697b2a379a7947671694187e",
+      "type": "editorial"
+    },
+    {
+      "title": "МТС. От чьего имени звонили мошенники летом 2026 года",
+      "url": "https://moskva.mts.ru/about/media-centr/soobshheniya-kompanii/novosti-mts-v-rossii-i-mire/2026-09-09/analitika-mts-letom-moshenniki-chashhe-vsego-pritvoryalis-kurerami",
+      "type": "primary"
+    },
+    {
+      "title": "МТС. Звонки в многоступенчатых схемах за I квартал 2026 года",
+      "url": "https://moskva.mts.ru/about/media-centr/soobshheniya-kompanii/novosti-mts-v-rossii-i-mire/2026-04-09/analitika-mts-moshenniki-stali-chashhe-ispolzovat-slozhnye-shemy-s-neskolkimi-zvonkami",
+      "type": "primary"
+    },
+    {
+      "title": "GI-TOC. Kyiv calling. Интервью о работе колл-центров в Украине",
+      "url": "https://globalinitiative.net/wp-content/uploads/2026/04/Kyiv-calling-The-scam-call-centre-phenomenon-in-Ukraine-GI-TOC-April-2026.pdf",
+      "type": "primary"
+    },
+    {
+      "title": "Евроюст. Расследование работы трёх колл-центров в Тиране",
+      "url": "https://www.eurojust.europa.eu/news/fraud-call-centres-targeting-eu-citizens-shut-down-eurojusts-support-over-eur-50-million",
+      "type": "official"
+    },
+    {
+      "title": "Европол. Устройство сети колл-центров в Албании",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/call-centres-dismantled-and-ten-arrested-in-eur-50-million-online-fraud-case",
+      "type": "official"
+    },
+    {
+      "title": "Прокуратура Тульской области. Случай с передачей наличных за неделю 16–22 ноября",
+      "url": "https://epp.genproc.gov.ru/ru/proc_71/mass-media/news/main/e8736607/",
+      "type": "official"
+    },
+    {
+      "title": "Европол. Поддельные торговые платформы и связанные колл-центры",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/investment-scams-potential-victims-in-least-50-countries-over-100-servers-seized",
+      "type": "official"
+    },
+    {
+      "title": "Евроюст. Международная операция по делу об инвестиционном мошенничестве",
+      "url": "https://www.eurojust.europa.eu/news/international-investment-fraud-scheme-dismantled-seven-arrests",
+      "type": "official"
+    },
+    {
+      "title": "Национальная полиция Украины. Итоги обысков в 94 колл-центрах",
+      "url": "https://npu.gov.ua/news/natspolitsiia-provela-ponad-400-obshukiv-i-prypynyla-robotu-94-shakhraiskykh-call-tsentriv",
+      "type": "official"
+    },
+    {
+      "title": "МВД России. Расследование работы колл-центров в Москве и Оренбурге",
+      "url": "https://www.mvdmedia.ru/news/ofitsialnyy-predstavitel/politseyskie-zaderzhali-predpolagaemykh-organizatorov-kol-tsentrov-kotorye-ispolzovalis-dlya-obmana-/",
+      "type": "official"
+    },
+    {
+      "title": "F6. Утечки данных российских организаций за январь — сентябрь 2026 года",
+      "url": "https://www.f6.ru/media-center/press-releases/data-leaks-3q2026/",
+      "type": "primary"
+    },
+    {
+      "title": "Прокуратура Приморского края. Оборудование для мошеннических звонков в Уссурийске",
+      "url": "https://epp.genproc.gov.ru/ru/proc_25/mass-media/news/regional/e8722645/",
+      "type": "official"
+    },
+    {
+      "title": "МВД России. Дело о хищениях и переводе денег в криптовалюту в Белгородской области",
+      "url": "https://mvdmedia.ru/news/ofitsialnyy-predstavitel/v-belgorodskoy-oblasti-operativnikami-zaderzhany-predpolagaemye-uchastniki-mezhdunarodnogo-prestupno/",
+      "type": "official"
+    },
+    {
+      "title": "МВД России. Как полиция помешала похитить 8 млн рублей у жительницы Омской области",
+      "url": "https://mvdmedia.ru/news/operativnye-novosti/omskie-politseyskie-spasli-babushku-ot-poteri-8-mln-rubley-kotorye-dvazhdy-pytalis-pokhitit-aferisty/",
+      "type": "official"
+    },
+    {
+      "title": "Банк России. Что делать, если с карты незаконно списали деньги",
+      "url": "https://cbr.ru/Reception/TopicalMessage/Page/3402/",
+      "type": "official"
+    }
+  ],
+  "distribution": {
+    "primaryHook": "Как распознать организованную мошенническую атаку по ролям, повторным контактам и давлению",
+    "telegramTeaser": "Показываем мошеннический звонок как часть системы: роли участников, этапы давления и движение похищенных денег.",
+    "sharePhrase": "Это не всегда один звонок, а система повторных контактов, давления и финансовых посредников.",
+    "searchIntent": "как устроено организованное телефонное мошенничество и как его распознать"
+  },
+  "seo": {
+    "title": "Кухня телефонного мошенника — Роскартнадзор",
+    "description": "Как устроены мошеннические колл-центры, зачем пострадавшим перезванивают и куда уходят наличные. Данные и уголовные дела 2026 года.",
+    "keywords": [
+      "телефонное мошенничество",
+      "колл-центр мошенников",
+      "как работают телефонные мошенники",
+      "дропы в мошеннических схемах",
+      "как защититься от телефонных мошенников"
+    ]
+  },
+  "riskLevel": "medium",
+  "editorialReview": {
+    "status": "approve",
+    "approvedAt": "2026-08-27",
+    "policyVersion": "2026-08-27"
+  },
+  "ctaType": "share",
+  "tags": [
+    "мошенничество",
+    "телефон",
+    "колл-центр",
+    "бизнес-модель"
+  ],
+  "sourcesDisplay": "omit"
+}

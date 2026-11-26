@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" role="img" aria-labelledby="cc-daisy-title cc-daisy-desc" font-family="Onest, Arial, sans-serif">
+  <title id="cc-daisy-title">Daisy затягивает разговор с мошенником</title>
+  <desc id="cc-daisy-desc">Daisy с часами и телефонной трубкой.</desc>
+  <g id="cc-daisy-visual">
+    <rect width="360" height="300" fill="#fff8cf"/>
+    <g id="cc-daisy-portrait" transform="translate(106 54)">
+      <ellipse cx="75" cy="78" rx="58" ry="66" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+      <path d="M22 79c6-62 102-79 110-4-29-16-80-17-110 4z" fill="#ffd400" stroke="#111111" stroke-width="4"/>
+      <circle cx="55" cy="85" r="5" fill="#111111"/>
+      <circle cx="94" cy="85" r="5" fill="#111111"/>
+      <path d="M58 111c13 8 26 8 38 0" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+      <path d="M6 203c6-47 33-70 69-70s63 23 69 70" fill="#5cb87a" stroke="#111111" stroke-width="4"/>
+    </g>
+    <g id="cc-daisy-clock" transform="translate(248 52)">
+      <circle cx="35" cy="35" r="31" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+      <path d="M35 35V17M35 35l13 9" stroke="#d94040" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <path d="M52 220c25-29 44-30 67-2M45 229l-14-20M124 227l15-18" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

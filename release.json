@@ -1,0 +1,496 @@
+{
+  "releaseId": "6545ce95fc837f66c683372a9323352a7c29df43718907eb2968aad04fa8c29c",
+  "siteUrl": "https://roskartnadzor.ru",
+  "files": [
+    {
+      "path": "404.html",
+      "bytes": 3825,
+      "sha256": "fa6e9cc66db577d0b70ccf8e2e9fe6ede580136c53d506be1f1b245e99c8c2fb",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "corrections/index.html",
+      "bytes": 5728,
+      "sha256": "980e82d01194fdc1815e6d063be5481cdc3c857738bfc79cd80ee92362bda4e0",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "corrections/thanks/index.html",
+      "bytes": 3061,
+      "sha256": "0caed0df750a1321baff94d79f6f0cfe22239b6ced525bcd370580b5742cdcee",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "editorial-standards/index.html",
+      "bytes": 23106,
+      "sha256": "f902fbbf3981c3cda514da57df1ada66f4d22cd3e1adb3f1cb7c920dff9c85b3",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 959,
+      "sha256": "ba7324b40f5689c0507f74a2a3936613ed3d8fe7ae9575632f793256af734de3",
+      "contentType": "image/svg+xml",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "index.html",
+      "bytes": 20839,
+      "sha256": "9af10f7e61bb4da91aee67353ffc38daef8ef1f77450b916cf4e1ec238c45577",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "nahodki/covers/cover-school-lost-and-found.webp",
+      "bytes": 21448,
+      "sha256": "94b489a1d5fbd52da51f292b54950d5bd2a1c472824f3fff176198170795c0eb",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/covers/og-nahodki.png",
+      "bytes": 408788,
+      "sha256": "72e24745d2503a0914f5784348430d439523dd2bc90eff8d61a00ad339852444",
+      "contentType": "image/png",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/covers/og-school-lost-and-found.png",
+      "bytes": 358638,
+      "sha256": "df0e82f938b36fc9d4a830dd0a865c02427faf09557153d6534363e866e1df87",
+      "contentType": "image/png",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/index.html",
+      "bytes": 5719,
+      "sha256": "d0629d6ce2caf8f4b188513fbd0f501533c7ed3c9fe12159bad6b26c4a1fcb97",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/app.js",
+      "bytes": 29016,
+      "sha256": "c27c3b3c0ee24a8b36d9c2f4ecddda53a50f1027e3b0561c6d6ae5c4ecb8f65a",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/01-note.webp",
+      "bytes": 27736,
+      "sha256": "c72255cb1fcd2630a2eb952a6d1239368575bd3b484f05f693dfc7944fe3c377",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/02-questionnaire.webp",
+      "bytes": 27484,
+      "sha256": "43d15e0e63f6b7cbfaac25cfd4d5f0ae7093326f912af88f62934f740b7df791",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/03-diary.webp",
+      "bytes": 56282,
+      "sha256": "0eb496b1345db8037cd1c3e2a8443e59195b7e52d5293084f66b25eaa7026719",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/04-reader-form.webp",
+      "bytes": 32176,
+      "sha256": "d3dae08a73aa55aa84e1e726c9b88a72e1a94cf4d9a0c1c0e47c72c398d27693",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/05-eraser.webp",
+      "bytes": 151856,
+      "sha256": "5deca3cd4d1b3b6ee859f34a71ba4762f0839bc3373062be824ed86c602b9cf7",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/06-correction.webp",
+      "bytes": 19928,
+      "sha256": "1bb877c089e08566cfdf3f100bce8ad7e02ff155f9477effb202d5f74a857f6f",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/07-elastic.webp",
+      "bytes": 70872,
+      "sha256": "f047888b585888b91ea1cb55f10e5711012924dacb71b29e0d14198ee54ee0cc",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/08-caps.webp",
+      "bytes": 82242,
+      "sha256": "1ced5b7cffdbfc5675fdc5002aa8c88fbea1e9685796af7b36957b44c4c95495",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/09-tamagotchi.webp",
+      "bytes": 94348,
+      "sha256": "a2b4453fd004d2e7df6c3bbd2a0a301d9d21fc123ec223563514c206bd7166f8",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/10-usb.webp",
+      "bytes": 34096,
+      "sha256": "594ad62dcbd6123710df5be5c984e86c742895aba2355114e2cc6495c564e977",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/11-mp3.webp",
+      "bytes": 81594,
+      "sha256": "f8e07f6772ef4ec9614df79cfce3313af7ca5f6e0b50f9dc3f7e8cb469ce9214",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/12-infrared.webp",
+      "bytes": 109722,
+      "sha256": "93cfecb07f83da1f7a26e8c861b3bd8f79342ff4cedd4ed474a41bb2d9f155b2",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/assets/items/bag.webp",
+      "bytes": 78640,
+      "sha256": "7fccecf9648c7a42f4d6683188bef63d84693221a111207a97dabe1d523b6e51",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/data.json",
+      "bytes": 6588,
+      "sha256": "6c2dbbf9ce0dd87f697a82e702bdc95dcfa4bbac58a65d1449f0ed90116529f0",
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/index.html",
+      "bytes": 25292,
+      "sha256": "ad4112723b5a1993148a27283021b88ef42280c89ea28b4db18d9198b47f9c01",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "nahodki/school-lost-and-found/styles.css",
+      "bytes": 24684,
+      "sha256": "cb207a79b90c40d531174ba6419845f4e3c4de386b49c947a0a6d069fe97b017",
+      "contentType": "text/css; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/styles.css",
+      "bytes": 2054,
+      "sha256": "1445222e7ac54d6357047b55602ab757a54ed13c671da8d0cca96997e0a88411",
+      "contentType": "text/css; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "og-main.png",
+      "bytes": 690961,
+      "sha256": "e9591eb4534d85066a381697891dd608e27df03b4ffd5300d822e92f678cdd73",
+      "contentType": "image/png",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/counterconveyor/app.js",
+      "bytes": 14247,
+      "sha256": "c240bd3a8ab9f487c05cc74b682d81527f31880a7efbe62227de21f630cac649",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/counterconveyor/assets/visuals/daisy.svg",
+      "bytes": 1441,
+      "sha256": "bc7b8971a189276bf89a58098ac3fbf0a969ac225b73667768d80fa79c6bb3fc",
+      "contentType": "image/svg+xml",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/counterconveyor/assets/visuals/family.svg",
+      "bytes": 1675,
+      "sha256": "d7bc2abee119b5c5cdad70dfbad72d3b0d22544bbe3d03a449dcc145fa8bfecd",
+      "contentType": "image/svg+xml",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/counterconveyor/assets/visuals/intercept.svg",
+      "bytes": 2600,
+      "sha256": "ed21615b3acdcd87b53aa69f43c4bec0007a7189f867937209afca1e097024d6",
+      "contentType": "image/svg+xml",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/counterconveyor/assets/visuals/roulette.svg",
+      "bytes": 2618,
+      "sha256": "44a6c07d9985d50290331a8a6242fd2f2c51e39f32def9896419adb3fba97cc3",
+      "contentType": "image/svg+xml",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/counterconveyor/data.json",
+      "bytes": 7604,
+      "sha256": "8bd8949a43ac44b77a501764115c475d350bbf12a9593627e045c31659609cae",
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "razrezy/counterconveyor/index.html",
+      "bytes": 32212,
+      "sha256": "5c266894b1d8215c5578f92fc94b9c4f45f330d36dcd527a27cdd44d7b69a064",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "razrezy/counterconveyor/styles.css",
+      "bytes": 33822,
+      "sha256": "0a4608d9162befa16fa9a0dfbbb40a100cf27a85fda18bef431c60b1ad6c5906",
+      "contentType": "text/css; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/covers/cover-counterconveyor.webp",
+      "bytes": 14604,
+      "sha256": "0f818528ce6ca1297ab5f97ca32e94f97de9ca1a74e521715ffcff20cdc2ee1e",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/covers/cover-dating-scam.webp",
+      "bytes": 27690,
+      "sha256": "7094ff6832a4f107d093305afac36beb683b30e6f9fb90ea50034cce8f58d663",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/covers/cover-kitchen-map.webp",
+      "bytes": 101220,
+      "sha256": "58a7b60cbb4b4c46fae5246d22e8ea41a65d3ebad66ca1b72b305e64aec4a7fb",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/covers/og-counterconveyor.png",
+      "bytes": 208568,
+      "sha256": "83f0d5e32e2c6764ef36e6ee7f6bc3db486db7bce24f7466990f7058d930fcd2",
+      "contentType": "image/png",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/covers/og-dating-scam.png",
+      "bytes": 802269,
+      "sha256": "71e58b787f8968419a657309f32227816e86de46f2876e02ab101ac010d52370",
+      "contentType": "image/png",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/covers/og-kitchen-map.png",
+      "bytes": 376079,
+      "sha256": "a803db07a5f3c76dfdb5102225445fe19d4be14feac9c88c62b6fbbb324e12b9",
+      "contentType": "image/png",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/covers/og-razrezy.png",
+      "bytes": 799916,
+      "sha256": "ff485d47616d9f25cff5fbf46718c2bdcc0e86607415e869c1b0fc8d93b34b7a",
+      "contentType": "image/png",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "razrezy/dating-scam/data.json",
+      "bytes": 9013,
+      "sha256": "e4a2e29d1187311351648429b7f5945e66c92c49bd5cc290079344c657bc8f2f",
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "razrezy/dating-scam/index.html",
+      "bytes": 58720,
+      "sha256": "0996b58fafda4310af7c2e7489cc24aa5b180303b51405ad63df8d35c5260d3f",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "razrezy/index.html",
+      "bytes": 16437,
+      "sha256": "cae5259796d377ebde1ffebfcf55a941c9d40f978c500b777909d67ead51ee8a",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "razrezy/kitchen-map/data.json",
+      "bytes": 9559,
+      "sha256": "73e44bf355911ad03dc40fb84b4d847e0dfa21f12f950ef31008a9602a129971",
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "razrezy/kitchen-map/index.html",
+      "bytes": 99842,
+      "sha256": "a6d5783a6c22b54a8a04e09b04baf696daa630cf31260df2ee206a3e892ce2eb",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 70,
+      "sha256": "bf09f2efcc6fb1b85ed4c7874b793e9c4d64afe6e3a67e75dd00f52e5cfef7c6",
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "shared/connections.json",
+      "bytes": 1652,
+      "sha256": "a89dc271a131bf69946c101850c92bfb844aa24c1d134358993ddc4815950cd1",
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "shared/fonts/OFL.txt",
+      "bytes": 4378,
+      "sha256": "882744dae83bad00c87caaef7c7e0293460cf789a13ad33a23928d4bba72a242",
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "shared/fonts/SOURCE.txt",
+      "bytes": 1451,
+      "sha256": "5c9d7524ffe88c107fd1b93c041569a08d6c7e77630563b03c2f1c64bc035963",
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "shared/fonts/onest-cyrillic-ext-wght-400-700.woff2",
+      "bytes": 10540,
+      "sha256": "268f03691b3d06e57abcf20f9277e314ea8784298983aab5b40c1b91965027e1",
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/fonts/onest-cyrillic-wght-400-700.woff2",
+      "bytes": 15860,
+      "sha256": "68e5e01d6265bd68967746d4f5a9d18d0e6cbb5d15583c7082d6384ab1229b27",
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/fonts/onest-latin-ext-wght-400-700.woff2",
+      "bytes": 28452,
+      "sha256": "14e7d3079b75860e2ab50efc6c318c398fdb46ede9b56e625f12ae70a3c5d9a4",
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/fonts/onest-latin-wght-400-700.woff2",
+      "bytes": 33760,
+      "sha256": "052df74533250c2e0ca0c4bdd32de594e107d99c1648e63820ef9c6142067828",
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/generated/editorial-standards.1.5241c344613f.js",
+      "bytes": 275,
+      "sha256": "5241c344613fbf2c4b03787900af18f3b9ce403f643f04fb75ce5e9283392a2a",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/generated/homepage.1.f9a3d0d99714.js",
+      "bytes": 3226,
+      "sha256": "f9a3d0d99714e61b0a07459148a9452266669e1cbb00fed9a04fd8886a1827f5",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/generated/razrezy-dating-scam.1.5ed2b1a6c3a2.js",
+      "bytes": 548,
+      "sha256": "5ed2b1a6c3a23aaa102608653821e957b0f3121e10f67f89447901d5ef2fcf4b",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/generated/razrezy-dating-scam.2.83bb1928634a.js",
+      "bytes": 802,
+      "sha256": "83bb1928634a734139fa41bf981dc391a3b331e2a3c80a4129a3492d03298e71",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/generated/razrezy-kitchen-map.1.fc0f1f5ae647.js",
+      "bytes": 5323,
+      "sha256": "fc0f1f5ae6475d99303965797ce738cc46cc2f7be7a5137d927e57d54b8a36dc",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/generated/razrezy.1.25df00b97c7e.js",
+      "bytes": 1450,
+      "sha256": "25df00b97c7e860025e5849f4bf5cb4d21f24c4158d96de348d7c29264376dba",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/measurement.js",
+      "bytes": 2930,
+      "sha256": "a0242b31919fce455da35e66e4f04fd8d5a586b6d6c7e8ee640da26a3d2752cc",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/navigation.js",
+      "bytes": 12903,
+      "sha256": "3e006b51bb1b90f2ccee0915b1ee34e39c733a4d7b437959766f1cb10b00aa16",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/recommendations.js",
+      "bytes": 2604,
+      "sha256": "5125450c43bda3455e69100981dd788ff80b53185c4dae9a88e14f94e0f29d11",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/sections.json",
+      "bytes": 213,
+      "sha256": "e8134bdc4ce3ed1e507d168c370c55d41f4d3938d196f0d667cfc195fa554b2e",
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "shared/styles.css",
+      "bytes": 12743,
+      "sha256": "4edc864acb647ae66c2bf01faa1af25ef534e9b0d43805752850644dd8b04c6a",
+      "contentType": "text/css; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "shared/vendor/panzoom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "0e2f2fc00ef371ee6bfd50bbdfe638c9f0825bef88045c21cc15c91b4f602707",
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 840,
+      "sha256": "807dec8428612639d8e21d6d69876bbd2462b58a957f190e21d2a281b40baeab",
+      "contentType": "application/xml; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    }
+  ]
+}

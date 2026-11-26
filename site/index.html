@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' https://mc.yandex.ru; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://mc.yandex.ru; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Роскартнадзор — карты реальности</title>
+<meta name="description" content="На одной карте можно собрать школьный портфель с тамагочи и анкетой друзей. На другой — узнать, сколько платили операторам мошеннического колл-центра в Тиране.">
+<meta property="og:title" content="Роскартнадзор">
+<meta property="og:description" content="На одной карте можно собрать школьный портфель с тамагочи и анкетой друзей. На другой — узнать, сколько платили операторам мошеннического колл-центра в Тиране.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://roskartnadzor.ru/og-main.png">
+<meta property="og:image:alt" content="Жёлтая трубка у кол-центра и бумажный самолётик у школьной парты — два сюжета Роскартнадзора">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://roskartnadzor.ru/">
+<link rel="canonical" href="https://roskartnadzor.ru/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/shared/styles.css?v=4edc864acb64">
+<style>
+/* ======================== RESET ======================== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Tokens: inherited from shared/styles.css (rkn-* variables) */
+
+/* ======================== BASE ======================== */
+html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+body {
+  background: var(--rkn-void);
+  color: var(--rkn-text-primary);
+  font-family: var(--rkn-font);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+a { color: inherit; text-decoration: none; }
+
+/* ======================== LAYOUT ======================== */
+
+/* ======================== HEADER ======================== */
+.header {
+  padding: 28px 0 20px;
+  border-bottom: 1px solid var(--rkn-line);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--rkn-void);
+}
+.header-inner {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--rkn-text-primary);
+  user-select: none;
+}
+.logo span { color: inherit; }
+.header-link {
+  font-size: 13px;
+  color: var(--rkn-text-secondary);
+  transition: color var(--rkn-transition);
+  letter-spacing: 0.04em;
+}
+.header-link:hover { color: var(--rkn-text-primary); }
+
+/* ======================== TABS ======================== */
+.tabs {
+  display: flex;
+  gap: 0;
+  padding: 18px 0 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+.tabs::-webkit-scrollbar { display: none; }
+@media (max-width: 600px) {
+  .tab { padding-inline: 14px; }
+}
+.tab {
+  flex-shrink: 0;
+  padding: 10px 20px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--rkn-text-secondary);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color var(--rkn-transition), border-color var(--rkn-transition);
+  user-select: none;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.tab:hover { color: rgba(255,255,255,0.70); }
+.tab:focus-visible {
+  outline: 2px solid var(--rkn-section-color, rgba(255,255,255,0.55));
+  outline-offset: -2px;
+  border-radius: 4px 4px 0 0;
+}
+.tab:focus:not(:focus-visible) { outline: none; }
+.tab.active {
+  color: #fff;
+  border-bottom-color: rgba(255,255,255, 0.55); /* default; overridden by JS per section */
+}
+.tabs-line {
+  border-bottom: 1px solid var(--rkn-line);
+}
+
+/* ======================== CATALOGUE ======================== */
+.rkn-page-intro.home-intro { max-width: 630px; margin: 28px 0 22px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px 20px;
+  padding-bottom: 80px;
+}
+.grid[data-active-section="razrezy"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.card-link[hidden] { display: none; }
+.card-link.is-featured { grid-column: 1 / -1; }
+
+/* ======================== CARD ======================== */
+.card {
+  background: var(--rkn-card-bg);
+  border-radius: var(--rkn-radius);
+  overflow: hidden;
+  cursor: pointer;
+  transition: background var(--rkn-transition);
+  position: relative;
+}
+.card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.card-link .card { height: 100%; }
+.card::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 2px;
+  background: transparent;
+  transition: background var(--rkn-transition);
+  z-index: 2;
+  border-radius: var(--rkn-radius) 0 0 var(--rkn-radius);
+}
+.card:hover {
+  background: var(--rkn-card-hover);
+}
+.card:hover::before {
+  background: var(--card-accent, var(--rkn-section-color));
+}
+.card-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--rkn-transition);
+}
+.card:hover .card-image {
+  transform: scale(1.03);
+}
+.card-image-wrapper {
+  overflow: hidden;
+}
+.fraud-card-art {
+  aspect-ratio: 16/10;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 22%, rgba(255,212,0,0.18), transparent 22%),
+    linear-gradient(135deg, #1a1208 0%, #2a1c0a 40%, #141008 100%);
+}
+.fraud-card-art::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.28) 100%);
+}
+.fraud-card-art svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.card-body {
+  padding: 16px 18px 20px;
+}
+.card-info {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+  margin-bottom: 7px;
+  font-size: 14px;
+  line-height: 20px;
+}
+.card-rubric { font-weight: 600; color: var(--card-accent, var(--rkn-section-color)); }
+.card-time { font-weight: 400; color: var(--rkn-text-secondary); }
+.card-time:not(:empty)::before { content: '·'; margin-right: 8px; }
+
+
+.card h2 {
+  margin: 0;
+  font-size: clamp(21px, 2vw, 26px);
+  font-weight: 650;
+  line-height: 1.16;
+  letter-spacing: -.025em;
+  overflow-wrap: break-word;
+}
+.card-summary {
+  margin: 8px 0 0;
+  color: var(--rkn-text-secondary);
+  font-size: 16px;
+  line-height: 1.5;
+}
+.is-featured .card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+}
+.is-featured .card-image { height: 100%; aspect-ratio: 16/9; }
+.is-featured .card-body { align-self: center; padding: clamp(20px, 3.2vw, 44px); }
+.is-featured h2 {
+  font-size: clamp(30px, 4vw, 49px);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -.04em;
+}
+.is-featured .card-summary { margin-top: 14px; font-size: clamp(16px, 1.3vw, 18px); }
+.card-link[data-section="nahodki"] { --card-accent: var(--rkn-section-nahodki); }
+.card-link[data-section="nahodki"] .card-rubric { color: var(--rkn-text-primary); }
+.card-link[data-section="razrezy"] { --card-accent: var(--rkn-section-razrezy); }
+@media (min-width: 601px) and (max-width: 850px) {
+  .grid, .grid[data-active-section="razrezy"] { grid-template-columns: 1fr; }
+  .card-link:not(.is-featured) .card {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+  }
+}
+@media (max-width: 600px) {
+  .rkn-page-intro.home-intro { margin: 22px 0 16px; }
+  .grid, .grid[data-active-section="razrezy"], .is-featured .card { grid-template-columns: 1fr; }
+  .grid { gap: 18px; }
+  .is-featured .card-image { height: auto; }
+  .is-featured .card-body { padding: 16px 18px 20px; }
+  .is-featured .card-summary { margin-top: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card:hover .card-image { transform: none; }
+}
+
+/* ======================== FOCUS-VISIBLE ======================== */
+.card-link:focus-visible {
+  outline: 2px solid var(--rkn-section-color);
+  outline-offset: 2px;
+  border-radius: var(--rkn-radius);
+}
+.card-link:focus:not(:focus-visible) {
+  outline: none;
+}
+.section-link-bar-btn:focus-visible {
+  outline: 2px solid var(--rkn-text-secondary);
+  outline-offset: 2px;
+}
+
+/* ======================== FOOTER ======================== */
+.footer {
+  border-top: 1px solid var(--rkn-line);
+  padding: 24px 0 32px;
+}
+.footer-inner {
+  display: flex;
+  gap: 24px;
+  font-size: 13px;
+  color: var(--rkn-text-tertiary);
+}
+.footer a {
+  color: var(--rkn-text-secondary);
+  transition: color var(--rkn-transition);
+}
+.footer a:hover { color: var(--rkn-text-primary); }
+
+/* ======================== PLACEHOLDER IMAGES ======================== */
+.placeholder-img {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: var(--rkn-text-tertiary);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.placeholder-img.razrezy {
+  background: linear-gradient(135deg, #1a1208 0%, #2a1c0a 40%, #141008 100%);
+}
+.placeholder-img.slepaya {
+  background: linear-gradient(135deg, #0a0f14 0%, #0e1a24 40%, #0a0e14 100%);
+}
+.placeholder-img.nahodki {
+  background: linear-gradient(135deg, #17102f 0%, #261b54 40%, #120d25 100%);
+}
+
+/* SVG patterns inside placeholders */
+.placeholder-img svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.08;
+}
+
+/* ======================== HERO PLACEHOLDER ======================== */
+.hero-placeholder {
+  width: 100%;
+  aspect-ratio: 16/9;
+  position: relative;
+  overflow: hidden;
+}
+@media (max-width: 768px) {
+  .hero-placeholder { aspect-ratio: 4/3; }
+}
+.hero-placeholder-inner {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ======================== CARD PLACEHOLDER ======================== */
+.card-placeholder {
+  aspect-ratio: 16/10;
+  position: relative;
+  overflow: hidden;
+}
+.card-placeholder-inner {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ======================== DECORATIVE MAP GRID (placeholder art) === */
+.map-lines {
+  position: absolute;
+  inset: 0;
+}
+.map-lines line {
+  stroke: rgba(255,255,255,0.04);
+  stroke-width: 0.5;
+}
+.map-lines circle {
+  fill: var(--rkn-section-color);
+  opacity: 0.15;
+}
+
+/* ======================== SHIMMER FOR COUNTER ======================== */
+@keyframes countUp {
+  from { opacity: 0.6; }
+  to { opacity: 1; }
+}
+.counter-value {
+  animation: countUp 0.3s ease;
+}
+
+/* ======================== COUNTER BANNER ==================== */
+.counter-banner {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 20px 0 16px;
+}
+.counter-banner-value {
+  font-size: clamp(28px, 5vw, 48px);
+  font-weight: 700;
+  color: var(--rkn-section-razrezy);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+.counter-banner-label {
+  font-size: 12px;
+  color: var(--rkn-text-secondary);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ======================== SECTION LINK BAR ======================== */
+.section-link-bar {
+  display: none;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 14px 0 0;
+}
+.section-link-bar.visible { display: flex; }
+.section-link-bar-btn {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 16px;
+  border-radius: 4px;
+  border: 1px solid var(--rkn-line);
+  color: var(--rkn-text-secondary);
+  background: transparent;
+  cursor: pointer;
+  transition: border-color var(--rkn-transition), background var(--rkn-transition), color var(--rkn-transition);
+  font-family: var(--rkn-font);
+  text-decoration: none;
+}
+.section-link-bar-btn:hover {
+  border-color: var(--rkn-text-secondary);
+  background: rgba(255,255,255,0.04);
+  color: var(--rkn-text-primary);
+}
+
+</style>
+  <meta name="rkn:yandex-counter" content="106830683">
+</head>
+<body data-rkn-page="homepage" data-rkn-section="" data-rkn-format="" data-rkn-content-type="" data-rkn-status="" data-rkn-shell="built" data-rkn-seo="">
+
+<!-- ==================== SHARED HEADER ==================== -->
+<div id="rkn-header"><header class="rkn-header" role="banner"><nav class="rkn-header-inner" aria-label="Основная навигация"><a href="/" class="rkn-logo" aria-label="Роскартнадзор — на главную">рос<span>карт</span>надзор</a></nav></header></div>
+
+<!-- ==================== TABS (page-specific) ==================== -->
+<main class="container rkn-content-width">
+  <header class="rkn-page-intro home-intro">
+    <h1 class="rkn-page-title">Карты реальности</h1>
+    <p class="rkn-page-description">На одной карте можно собрать школьный портфель с тамагочи и анкетой друзей. На другой — узнать, сколько платили операторам мошеннического колл-центра в Тиране.</p>
+  </header>
+
+<div>
+  <div class="tabs-line">
+    <nav class="tabs" role="tablist" aria-label="Фильтр по разделам">
+      <div class="tab active" data-filter="all" role="tab" tabindex="0" aria-selected="true">Все</div>
+      <a class="tab" href="razrezy/" data-filter="razrezy" data-rkn-section-slug="razrezy" role="tab" tabindex="-1" aria-selected="false">Разрезы</a>
+      
+      <a class="tab" href="nahodki/" data-filter="nahodki" data-rkn-section-slug="nahodki" role="tab" tabindex="-1" aria-selected="false">Находки</a>
+    </nav>
+  </div>
+
+  <div class="section-link-bar" id="section-link-bar">
+    <a class="section-link-bar-btn" id="section-link-btn" href="#">Все материалы раздела &#8594;</a>
+  </div>
+</div>
+
+  <div class="grid" id="cards-grid">
+    <a href="razrezy/kitchen-map/" class="card-link is-featured" data-section="razrezy" data-lead-for="all razrezy" data-rkn-slug="razrezy/kitchen-map">
+      <article class="card">
+        <div class="card-image-wrapper">
+          <img class="card-image" src="razrezy/covers/cover-kitchen-map.webp" alt="Кол-центр с операторами и жёлтой телефонной трубкой" width="1200" height="675" fetchpriority="high">
+        </div>
+        <div class="card-body">
+          <div class="card-info">
+            <span class="card-rubric">Разрезы</span>
+            <p class="card-time" data-rkn-card-meta>≈ 15 мин</p>
+          </div>
+          <h2>Кухня телефонного мошенника</h2>
+          <p class="card-summary">Как устроены мошеннические колл-центры, зачем пострадавшим перезванивают и куда уходят наличные. Данные и уголовные дела 2026 года.</p>
+        </div>
+      </article>
+    </a>
+
+    <a href="nahodki/school-lost-and-found/" class="card-link" data-section="nahodki" data-lead-for="nahodki" data-rkn-slug="nahodki/school-lost-and-found">
+      <article class="card">
+        <div class="card-image-wrapper">
+          <img class="card-image" src="nahodki/covers/cover-school-lost-and-found.webp" alt="Бумажный самолётик врезался в край школьной парты" width="800" height="500" loading="lazy">
+        </div>
+        <div class="card-body">
+          <div class="card-info">
+            <span class="card-rubric">Находки</span>
+            <p class="card-time" data-rkn-card-meta>≈ 4 мин</p>
+          </div>
+          <h2>Бюро школьных находок</h2>
+          <p class="card-summary">Как передать записку через весь класс? И что делать, если посреди урока запищал тамагочи?</p>
+        </div>
+      </article>
+    </a>
+
+    <a href="razrezy/counterconveyor/" class="card-link" data-section="razrezy" data-rkn-slug="razrezy/counterconveyor">
+      <article class="card">
+        <div class="card-image-wrapper">
+          <img class="card-image" src="razrezy/covers/cover-counterconveyor.webp" alt="Четыре телефонные трубки соединены жёлтыми проводами в узел перед оператором" width="800" height="500" loading="lazy">
+        </div>
+        <div class="card-body">
+          <div class="card-info">
+            <span class="card-rubric">Разрезы</span>
+            <p class="card-time" data-rkn-card-meta>≈ 4 мин</p>
+          </div>
+          <h2>Плохая смена мошенника</h2>
+          <p class="card-summary">Перед ним четыре номера. Куда позвонить первым — решаете вы.</p>
+        </div>
+      </article>
+    </a>
+
+    <a href="razrezy/dating-scam/" class="card-link" data-section="razrezy" data-rkn-slug="razrezy/dating-scam">
+      <article class="card">
+        <div class="card-image-wrapper">
+          <img class="card-image" src="razrezy/covers/cover-dating-scam.webp" alt="Тёмная фигура держит нити над девушкой с телефоном" width="1344" height="768" loading="lazy">
+        </div>
+        <div class="card-body">
+          <div class="card-info">
+            <span class="card-rubric">Разрезы</span>
+            <p class="card-time" data-rkn-card-meta>≈ 12 мин</p>
+          </div>
+          <h2>Анатомия фейковой онлайн-любви</h2>
+          <p class="card-summary">Что делать, если знакомый из интернета просит денег, и куда обращаться после перевода.</p>
+        </div>
+      </article>
+    </a>
+  </div>
+</main>
+
+<!-- ==================== SHARED FOOTER ==================== -->
+<div id="rkn-footer"><footer class="rkn-footer" role="contentinfo"><div class="rkn-footer-inner"><div class="rkn-share-block"><div class="rkn-share-heading" id="rkn-share-label">Поделиться</div><div class="rkn-share" role="group" aria-labelledby="rkn-share-label"><a class="rkn-share-btn" id="rkn-share-tg" href="https://t.me/share/url?url=https%3A%2F%2Froskartnadzor.ru%2F%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Dplatform_share%26utm_content%3Dhomepage" aria-label="Поделиться в Telegram" target="_blank" rel="noopener noreferrer">Telegram</a><a class="rkn-share-btn" id="rkn-share-vk" href="https://vk.com/share.php?url=https%3A%2F%2Froskartnadzor.ru%2F%3Futm_source%3Dvk%26utm_medium%3Dshare%26utm_campaign%3Dplatform_share%26utm_content%3Dhomepage" aria-label="Поделиться во ВКонтакте" target="_blank" rel="noopener noreferrer">ВКонтакте</a><button class="rkn-share-btn" id="rkn-copy-link" type="button" data-rkn-copy-url="https://roskartnadzor.ru/?utm_source=copy_link&amp;utm_medium=share&amp;utm_campaign=platform_share&amp;utm_content=homepage" aria-label="Копировать ссылку на страницу" hidden>Копировать ссылку</button></div></div><div class="rkn-subscribe"><a class="rkn-subscribe-btn" href="https://t.me/rosmemsnadzor" aria-label="Подписаться на Telegram-канал Роскартнадзор" data-rkn-event="telegram_cta_click" data-rkn-placement="footer_subscribe" data-rkn-target="telegram_channel" target="_blank" rel="noopener noreferrer">Подписаться на канал в Telegram</a></div><nav class="rkn-footer-links" aria-label="Ссылки в подвале"><a href="/">Главная</a><a href="/editorial-standards/">Редакционные стандарты</a><a href="/corrections/" data-rkn-event="correction_channel_open" data-rkn-placement="footer" data-rkn-target="corrections">Роскартнадзор во ВКонтакте</a></nav></div></footer></div>
+
+<!-- ==================== SCRIPTS ==================== -->
+<script src="/shared/generated/homepage.1.f9a3d0d99714.js"></script>
+<script src="shared/navigation.js"></script>
+
+  <script src="/shared/measurement.js"></script>
+</body>
+</html>

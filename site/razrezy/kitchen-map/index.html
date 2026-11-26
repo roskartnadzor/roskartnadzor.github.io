@@ -1,0 +1,2050 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' https://mc.yandex.ru; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://mc.yandex.ru; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кухня телефонного мошенника — Роскартнадзор</title>
+  <meta name="description" content="Как устроены мошеннические колл-центры, зачем пострадавшим перезванивают и куда уходят наличные. Данные и уголовные дела 2026 года.">
+  <meta property="og:title" content="Кухня телефонного мошенника — Роскартнадзор">
+  <meta property="og:description" content="Как устроены мошеннические колл-центры, зачем пострадавшим перезванивают и куда уходят наличные. Данные и уголовные дела 2026 года.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://roskartnadzor.ru/razrezy/covers/og-kitchen-map.png">
+  <meta property="og:image:alt" content="Кухня телефонного мошенника — объёмный колл-центр с операторами, деньгами и жёлтой телефонной трубкой">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="https://roskartnadzor.ru/razrezy/kitchen-map/">
+  <link rel="canonical" href="https://roskartnadzor.ru/razrezy/kitchen-map/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/shared/styles.css?v=4edc864acb64">
+  <style>
+    :root { --rkn-section-color: var(--rkn-section-razrezy); }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--rkn-void);
+      color: var(--rkn-text-primary);
+      font-family: var(--rkn-font);
+    }
+    body::before {
+      content: '';
+      position: fixed; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      opacity: 0.03; pointer-events: none; z-index: 1000;
+    }
+
+    /* ── Hero ── */
+	    .hero {
+	      min-height: calc(100svh - var(--rkn-header-height));
+	      display: flex; flex-direction: column;
+	      align-items: center; justify-content: center;
+	      text-align: center; padding: clamp(32px, 6vh, 64px) var(--rkn-gutter);
+	      position: relative;
+	    }
+    .hero > * { position: relative; z-index: 1; }
+	    .hero::after {
+	      content: ''; position: absolute;
+	      bottom: 0; left: 0; right: 0; height: 200px;
+	      background: linear-gradient(transparent, var(--rkn-void));
+	      pointer-events: none;
+	    }
+    .hero-label {
+      font-size: 14px; text-transform: uppercase;
+      letter-spacing: 0.15em; color: var(--rkn-text-tertiary);
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 60px);
+      font-weight: 700; line-height: 1.15;
+      margin-bottom: 20px; max-width: 700px;
+      text-wrap: balance;
+    }
+    .hero h1 em { font-style: normal; color: #FFD400; }
+    .hero-stat {
+      font-size: clamp(30px, 5vw, 52px);
+      font-weight: 700; color: #FFD400;
+      margin-bottom: 6px;
+      text-wrap: balance;
+    }
+    .hero-stat-unit { white-space: nowrap; }
+    .hero-stat-sub {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .hero-stat-source,
+    .hero-stat-compare {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      line-height: 1.2;
+      text-align: center;
+    }
+    .hero-stat-source {
+      color: var(--rkn-text-tertiary);
+      font-style: italic;
+    }
+    .hero-stat-compare {
+      min-height: 30px;
+      padding: 0 12px;
+      border-radius: 999px;
+      color: rgba(255,212,0,0.9);
+      background: rgba(255,212,0,0.08);
+      border: 1px solid rgba(255,212,0,0.18);
+    }
+    .hero p {
+      font-size: 20px; color: var(--rkn-text-secondary);
+      max-width: 560px; line-height: 1.6;
+    }
+    .scroll-hint {
+      margin-top: clamp(22px, 5vh, 48px);
+      display: flex; flex-direction: column;
+      align-items: center; gap: 10px;
+      cursor: pointer;
+      transition: opacity 0.3s;
+      appearance: none;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      font: inherit;
+    }
+    .scroll-hint:hover { opacity: 1 !important; }
+    .scroll-hint-label {
+      font-size: 13px; text-transform: uppercase;
+      letter-spacing: 0.2em; color: rgba(255,255,255,0.5);
+    }
+    .scroll-hint-arrow {
+      width: 32px; height: 32px;
+      border: 1.5px solid rgba(255,212,0,0.6);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      animation: bounce 2s ease infinite;
+    }
+    .scroll-hint-arrow svg {
+      width: 14px; height: 14px;
+      stroke: #FFD400; fill: none;
+      stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+    }
+    @keyframes bounce {
+      0%,100% { transform: translateY(0); opacity: 0.6; }
+      50% { transform: translateY(6px); opacity: 1; }
+    }
+    @media (max-width: 600px), (max-height: 720px) {
+      .hero-label { margin-bottom: 16px; }
+      .hero h1 { margin-bottom: 16px; }
+      .hero p { font-size: 17px; }
+    }
+    @media (max-width: 420px) {
+      .hero-stat { font-size: clamp(26px, 8vw, 34px); }
+    }
+
+    /* ── Intro ── */
+    .intro {
+      display: flex;
+      flex-direction: column; align-items: center;
+      padding: 40px 24px 80px;
+      max-width: 680px; margin: 0 auto;
+      scroll-margin-top: var(--rkn-header-height);
+    }
+    .intro-text {
+      margin-bottom: 48px;
+    }
+    .intro-lead {
+      font-size: 20px; line-height: 1.75;
+      color: var(--rkn-text-secondary);
+    }
+    .intro-accent {
+      margin-top: 20px;
+      font-size: 22px; font-weight: 600; line-height: 1.5;
+      color: var(--rkn-text-primary);
+    }
+    .intro-toc {
+      width: 100%;
+      border-top: 1px solid var(--rkn-line);
+      padding-top: 32px;
+    }
+    .intro-toc-title {
+      font-size: 13px; text-transform: uppercase;
+      letter-spacing: 0.2em; color: var(--rkn-text-tertiary);
+      margin-bottom: 20px;
+    }
+    .intro-toc-list {
+      list-style: none; counter-reset: toc;
+    }
+    .intro-toc-list li {
+      counter-increment: toc;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      font-size: 17px; line-height: 1.6;
+      color: var(--rkn-text-secondary);
+    }
+    .intro-toc-list li::before {
+      content: counter(toc);
+      display: inline-block; width: 24px;
+      color: var(--rkn-text-tertiary);
+      font-size: 14px; font-weight: 600;
+      margin-right: 12px;
+    }
+    .intro-toc-list li strong {
+      color: var(--rkn-text-primary);
+      font-weight: 600;
+    }
+
+    /* ── Chapter divider ── */
+    .chapter {
+      padding: 120px 24px 40px;
+      text-align: center;
+      border-top: 1px solid var(--rkn-line);
+    }
+    .chapter-num {
+      font-size: 15px; text-transform: uppercase;
+      letter-spacing: 0.2em; margin-bottom: 12px;
+    }
+    .chapter h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      font-weight: 700; line-height: 1.2;
+    }
+    .chapter h2 em { font-style: normal; }
+    .chapter p {
+      margin-top: 14px; font-size: 21px;
+      color: var(--rkn-text-secondary);
+      max-width: 560px; margin-left: auto; margin-right: auto;
+      line-height: 1.7;
+    }
+    .chapter-followup {
+      display: block;
+      margin-top: 10px;
+      color: var(--rkn-text-primary);
+      font-weight: 600;
+    }
+    @media (min-width: 721px) {
+      .chapter-followup {
+        white-space: nowrap;
+      }
+    }
+    .chapter-source {
+      display: block;
+      margin-top: 8px;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--rkn-text-tertiary);
+      font-family: var(--rkn-font);
+    }
+
+    /* ── Scrollytelling layout ── */
+    .scroll-section {
+      display: flex; position: relative;
+      max-width: 1200px; margin: 0 auto;
+      padding-bottom: clamp(96px, 14vh, 160px);
+    }
+    .scroll-text { width: 46%; padding: 0 32px 0 32px; }
+    .scroll-vis {
+      width: 54%; position: sticky; top: calc(var(--rkn-header-height) + 12px);
+      height: calc(100svh - var(--rkn-header-height) - 24px); display: flex;
+      align-items: center; justify-content: center;
+    }
+
+    /* ── Steps ── */
+    .step {
+      min-height: 80vh; display: flex;
+      flex-direction: column; justify-content: center;
+      padding: 60px 0;
+      opacity: 1; transition: opacity 0.6s ease;
+    }
+    .step.step-compact {
+      min-height: 54vh;
+      justify-content: flex-start;
+      padding: 34px 0;
+    }
+    .training-step {
+      min-height: auto;
+      justify-content: flex-start;
+      padding: 16px 0 44px;
+      position: relative;
+      z-index: 3;
+    }
+    .js-scrolly .step.active .step-num { color: #ffd400; }
+    .js-scrolly .step.active { opacity: 1; }
+    .step-num {
+      font-size: 14px; text-transform: uppercase;
+      letter-spacing: 0.15em; color: var(--rkn-text-tertiary);
+      margin-bottom: 10px;
+    }
+    .step h3 {
+      font-size: 34px; font-weight: 700;
+      line-height: 1.3; margin-bottom: 14px;
+    }
+    .step h3 em { font-style: normal; }
+    .step p {
+      font-size: 20px; color: var(--rkn-text-secondary);
+      line-height: 1.8; max-width: 500px;
+    }
+    .step .stat {
+      display: inline-block; margin-top: 14px;
+      padding: 8px 18px;
+      background: rgba(255,212,0,0.06);
+      border: 1px solid rgba(255,212,0,0.15);
+      border-radius: var(--rkn-radius);
+      font-size: 17px; color: #FFD400; font-weight: 500;
+      align-self: flex-start;
+    }
+    .step .stat.green {
+      background: rgba(92,184,122,0.06);
+      border-color: rgba(92,184,122,0.15);
+      color: #5CB87A;
+    }
+    .step .stat.red {
+      background: rgba(217,64,64,0.06);
+      border-color: rgba(217,64,64,0.15);
+      color: #D94040;
+    }
+    .step .stat.blue {
+      background: rgba(74,158,191,0.06);
+      border-color: rgba(74,158,191,0.15);
+      color: #4A9EBF;
+    }
+
+    /* ── Year-over-year comparison ── */
+    .yoy {
+      display: flex; gap: 16px; margin-top: 16px;
+      max-width: 480px;
+    }
+    .yoy-item {
+      flex: 1; padding: 12px 14px;
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--rkn-radius);
+    }
+    .yoy-year {
+      font-size: 13px; color: var(--rkn-text-tertiary);
+      text-transform: uppercase; letter-spacing: 0.06em;
+      margin-bottom: 4px;
+    }
+    .yoy-value {
+      font-size: 28px; font-weight: 700;
+      color: var(--rkn-text-primary); line-height: 1.2;
+    }
+    .yoy-value.gold { color: #FFD400; }
+    .yoy-delta {
+      font-size: 14px; font-weight: 600;
+      margin-top: 3px;
+    }
+    .yoy-delta.up { color: #D94040; }
+    .yoy-delta.down { color: #5CB87A; }
+
+
+    /* ── Source tag (мелкий тэг-источник) ── */
+    .source-tag {
+      display: inline-block; margin-top: 14px;
+      padding: 3px 10px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      font-size: 12px; color: var(--rkn-text-tertiary);
+      font-weight: 400;
+      align-self: flex-start;
+    }
+    .source-tag + .source-tag { margin-left: 6px; margin-top: 0; }
+    .source-tag a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255,255,255,0.16);
+    }
+    .source-tag a:hover {
+      color: var(--rkn-text-secondary);
+      border-bottom-color: rgba(255,255,255,0.3);
+    }
+
+    /* ── Callout block (акцентный блок) ── */
+    .callout {
+      margin-top: 16px; padding: 18px 20px;
+      border-left: 3px solid;
+      border-radius: 0 var(--rkn-radius) var(--rkn-radius) 0;
+    }
+    .callout.red {
+      border-color: #D94040;
+      background: rgba(217,64,64,0.04);
+    }
+    .callout-value {
+      font-size: 24px; font-weight: 700;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
+    }
+    .callout.red .callout-value { color: #D94040; }
+    .callout-desc {
+      font-size: 15px; color: var(--rkn-text-tertiary);
+      margin-top: 3px;
+    }
+    .callout-link {
+      color: rgba(255,255,255,0.72);
+      text-decoration-color: rgba(255,255,255,0.28);
+      text-underline-offset: 0.16em;
+    }
+
+    /* ── Process infographic ── */
+    .process-infographic {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px 96px;
+    }
+    .process-screen {
+      position: relative;
+      overflow: hidden;
+      padding: 28px;
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at top left, rgba(255,212,0,0.1), transparent 34%),
+        radial-gradient(circle at bottom right, rgba(92,184,122,0.08), transparent 32%),
+        rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,255,255,0.06);
+      box-shadow: 0 28px 70px rgba(0,0,0,0.24);
+    }
+    .process-screen-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    .process-screen-headline {
+      max-width: 700px;
+    }
+    .process-screen-kicker {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: rgba(255,212,0,0.75);
+      margin-bottom: 10px;
+    }
+    .process-screen-title {
+      font-size: clamp(28px, 3vw, 40px);
+      line-height: 1.15;
+      font-weight: 700;
+    }
+    .process-screen-note {
+      max-width: 320px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--rkn-text-tertiary);
+    }
+    .process-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .process-metric {
+      padding: 16px 18px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      overflow-wrap: anywhere;
+    }
+    .process-metric-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--rkn-text-tertiary);
+      margin-bottom: 10px;
+    }
+    .process-metric-value {
+      font-size: clamp(26px, 2.5vw, 34px);
+      line-height: 1.05;
+      font-weight: 700;
+      color: var(--rkn-text-primary);
+    }
+    .process-metric-value.gold { color: #D4A829; }
+    .process-metric-value.green { color: #5CB87A; }
+    .process-metric-copy {
+      margin-top: 8px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--rkn-text-secondary);
+    }
+    .process-lane {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .process-lane::before {
+      content: '';
+      position: absolute;
+      left: 44px;
+      right: 44px;
+      top: 38px;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(255,255,255,0.08), rgba(255,212,0,0.28), rgba(92,184,122,0.28));
+      pointer-events: none;
+    }
+    .process-stage {
+      position: relative;
+      min-height: 248px;
+      padding: 68px 16px 18px;
+      border-radius: 22px;
+      background: rgba(15,15,15,0.76);
+      border: 1px solid rgba(255,255,255,0.07);
+    }
+    .process-stage::before {
+      content: '';
+      position: absolute;
+      top: 30px;
+      left: 16px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 2px solid rgba(255,212,0,0.7);
+      background: var(--rkn-void);
+      box-shadow: 0 0 0 6px rgba(255,212,0,0.08);
+    }
+    .process-stage.final::before {
+      border-color: rgba(92,184,122,0.88);
+      box-shadow: 0 0 0 6px rgba(92,184,122,0.08);
+    }
+    .process-stage-num {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.32);
+    }
+    .process-stage-title {
+      font-size: 21px;
+      line-height: 1.25;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .process-stage-copy {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--rkn-text-secondary);
+    }
+    .process-stage-stat {
+      display: inline-flex;
+      margin-top: 14px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      line-height: 1.3;
+      color: rgba(255,212,0,0.95);
+      background: rgba(255,212,0,0.08);
+      border: 1px solid rgba(255,212,0,0.16);
+    }
+    .process-stage.final .process-stage-stat {
+      color: rgba(92,184,122,0.95);
+      background: rgba(92,184,122,0.08);
+      border-color: rgba(92,184,122,0.18);
+    }
+    .process-scenarios {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .process-scenario {
+      padding: 7px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      line-height: 1.3;
+      color: rgba(255,255,255,0.72);
+      background: rgba(217,64,64,0.08);
+      border: 1px solid rgba(217,64,64,0.16);
+    }
+    .process-checks {
+      padding-top: 20px;
+      border-top: 1px solid var(--rkn-line);
+      scroll-margin-top: calc(var(--rkn-header-height) + 16px);
+    }
+    .process-checks h4 {
+      margin-bottom: 12px;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+    .process-checks p {
+      max-width: 70ch;
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--rkn-text-secondary);
+    }
+    .process-checks p + p { margin-top: 8px; }
+    .process-checks strong { color: var(--rkn-text-primary); }
+
+    /* ── Деньги: первая операция и примеры из расследований ── */
+    .money-infographic {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 var(--rkn-gutter) clamp(64px, 8vw, 96px);
+    }
+    .money-evidence {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(24px, 6vw, 80px);
+      padding-block: clamp(22px, 3vw, 36px);
+      border-block: 1px solid rgba(255,255,255,0.22);
+    }
+    .money-evidence h3,
+    .money-action h3 {
+      margin-bottom: 10px;
+      font-size: clamp(20px, 2vw, 26px);
+      line-height: 1.2;
+      text-wrap: balance;
+    }
+    .money-evidence p,
+    .money-evidence li,
+    .money-action p {
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--rkn-text-secondary);
+    }
+    .money-variants {
+      padding-left: 1.15em;
+    }
+    .money-variants li + li { margin-top: 5px; }
+    .money-variants li::marker { color: var(--rkn-positive); }
+    .money-evidence .money-limit {
+      margin-top: 12px;
+      font-size: 14px;
+      color: var(--rkn-text-tertiary);
+    }
+    .money-infographic figcaption {
+      max-width: 36ch;
+      margin-block: 18px clamp(32px, 5vw, 58px);
+      font-size: clamp(23px, 3vw, 36px);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      text-wrap: pretty;
+    }
+    .money-action {
+      padding-left: 18px;
+      border-left: 3px solid var(--rkn-section-color);
+    }
+    .money-action p { max-width: 68ch; }
+    @media (max-width: 700px) {
+      .money-evidence { grid-template-columns: 1fr; gap: 24px; }
+    }
+
+    /* ── Numbers overview (первый блок без скролла) ── */
+    .numbers-overview {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px 96px;
+    }
+    .numbers-overview-grid {
+      display: block;
+    }
+    .numbers-board {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--rkn-radius);
+    }
+    .numbers-board {
+      padding: 10px 24px 12px;
+    }
+    .numbers-board-head {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.7fr) repeat(4, minmax(100px, 1fr));
+      gap: 16px;
+      padding: 6px 0 12px;
+      color: var(--rkn-text-tertiary);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .numbers-row {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.7fr) repeat(4, minmax(100px, 1fr));
+      gap: 16px;
+      align-items: start;
+      padding: 16px 0;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .numbers-source-name {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .numbers-source-desc {
+      margin-top: 6px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--rkn-text-secondary);
+    }
+    .numbers-cell {
+      min-height: 0;
+      overflow-wrap: anywhere;
+    }
+    .numbers-cell-value {
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--rkn-text-primary);
+    }
+    .numbers-cell-value.up { color: #D94040; }
+    .numbers-cell-value.down { color: #5CB87A; }
+    .numbers-cell-value.gold { color: #FFD400; }
+    .numbers-cell-delta {
+      margin-top: 4px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .numbers-cell-delta.up { color: #D94040; }
+    .numbers-cell-delta.down { color: #5CB87A; }
+    .numbers-check {
+      padding-top: 2px;
+    }
+    .numbers-check .numbers-cell-value {
+      font-size: 18px;
+    }
+    .numbers-check .numbers-cell-delta {
+      margin-top: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--rkn-text-tertiary);
+    }
+    .numbers-method {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--rkn-text-secondary);
+    }
+    .numbers-board-foot {
+      display: grid;
+      gap: 4px;
+      padding: 14px 0 2px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .numbers-board-foot .stat.green {
+      padding: 0;
+      background: none;
+      border: 0;
+      color: var(--rkn-text-primary);
+      font-size: 16px;
+    }
+    .numbers-board-foot .stat.red {
+      padding: 0;
+      background: none;
+      border: 0;
+      color: #D94040;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .numbers-ticket-label {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--rkn-text-tertiary);
+    }
+    .numbers-ticket-delta {
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--rkn-text-tertiary);
+    }
+    .numbers-alert {
+      margin-top: 8px;
+      color: #D94040;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    /* ── Channel grid (рекрутинг) ── */
+    .channel-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 14px; margin-top: 16px; max-width: 480px;
+    }
+    .channel-card {
+      padding: 18px 20px;
+      background: rgba(255,212,0,0.04);
+      border: 1px solid rgba(255,212,0,0.1);
+      border-radius: var(--rkn-radius);
+      transition: border-color 0.3s, background 0.3s;
+    }
+    .channel-card-icon {
+      display: block; margin-bottom: 8px;
+      font-size: 26px; line-height: 1;
+    }
+    .channel-card-name {
+      font-size: 17px; font-weight: 600;
+      color: var(--rkn-text-primary); line-height: 1.3;
+    }
+    .channel-card-sub {
+      font-size: 14px; color: var(--rkn-text-tertiary);
+      margin-top: 3px;
+    }
+
+    /* ── KPI legend ── */
+    .kpi-legend {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 16px;
+      max-width: 500px;
+    }
+    .kpi-card {
+      position: relative;
+      padding: 16px 16px 16px 18px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.025);
+      border: 1px solid rgba(255,255,255,0.06);
+      overflow: hidden;
+    }
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 3px;
+      background: rgba(255,255,255,0.16);
+    }
+    .kpi-card.gold::before { background: rgba(255,212,0,0.75); }
+    .kpi-card.red::before { background: rgba(217,64,64,0.72); }
+    .kpi-card.green::before { background: rgba(92,184,122,0.72); }
+    .kpi-card-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      line-height: 1;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+    .kpi-card.gold .kpi-card-badge {
+      color: #FFD400;
+      background: rgba(255,212,0,0.1);
+      border: 1px solid rgba(255,212,0,0.18);
+    }
+    .kpi-card.red .kpi-card-badge {
+      color: #D94040;
+      background: rgba(217,64,64,0.1);
+      border: 1px solid rgba(217,64,64,0.18);
+    }
+    .kpi-card.green .kpi-card-badge {
+      color: #5CB87A;
+      background: rgba(92,184,122,0.1);
+      border: 1px solid rgba(92,184,122,0.18);
+    }
+    .kpi-card-name {
+      font-size: 17px;
+      line-height: 1.25;
+      font-weight: 600;
+      color: var(--rkn-text-primary);
+    }
+    .kpi-card-desc {
+      margin-top: 4px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--rkn-text-tertiary);
+    }
+
+    /* ── Pipeline (вертикальная цепочка) ── */
+    .pipeline {
+      display: flex; flex-direction: column;
+      gap: 0; margin-top: 16px;
+      padding-left: 16px;
+      border-left: 2px solid rgba(255,212,0,0.15);
+      max-width: 400px;
+    }
+    .pipeline-step {
+      padding: 6px 0;
+      font-size: 17px; font-weight: 500;
+      color: var(--rkn-text-secondary);
+      position: relative;
+    }
+    .pipeline-step::before {
+      content: '';
+      position: absolute; left: -21px; top: 50%;
+      width: 8px; height: 8px;
+      background: rgba(255,212,0,0.3);
+      border-radius: 50%; transform: translateY(-50%);
+    }
+    .pipeline-step:first-child::before { background: #FFD400; }
+    .pipeline-step:last-child::before { background: #FFD400; }
+    .pipeline-arrow { display: none; }
+
+    /* ── Timeline (обучение) ── */
+    .timeline {
+      margin-top: 18px; position: relative;
+      padding-left: 0;
+    }
+    .timeline-track {
+      display: flex; align-items: stretch;
+      gap: 0; margin-bottom: 0;
+    }
+    .timeline-seg {
+      flex: 1; position: relative;
+      padding: 16px 14px 14px;
+      border-top: 2px solid rgba(255,212,0,0.2);
+    }
+    .timeline-seg::before {
+      content: '';
+      position: absolute; top: -5px; left: 0;
+      width: 8px; height: 8px;
+      background: #FFD400; border-radius: 50%;
+    }
+    .timeline-seg:last-child::after {
+      content: '';
+      position: absolute; top: -5px; right: 0;
+      width: 8px; height: 8px;
+      background: #FFD400; border-radius: 50%;
+    }
+    .timeline-days {
+      font-size: 13px; font-weight: 600;
+      color: #FFD400; text-transform: uppercase;
+      letter-spacing: 0.08em; margin-bottom: 4px;
+    }
+    .timeline-title {
+      font-size: 17px; font-weight: 600;
+      color: var(--rkn-text-primary); margin-bottom: 4px;
+    }
+    .timeline-desc {
+      font-size: 15px; line-height: 1.6;
+      color: var(--rkn-text-tertiary);
+    }
+
+    /* ── Training infographic ── */
+    .training-infographic {
+      width: min(1136px, calc(100vw - 64px));
+      margin-top: 0;
+      margin-right: calc(100% - min(1136px, calc(100vw - 64px)));
+      padding: 30px 32px 32px;
+      border-radius: 28px;
+      border: 1px solid rgba(255,255,255,0.06);
+      background:
+        radial-gradient(circle at top right, rgba(255,212,0,0.16), transparent 34%),
+        linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015)),
+        rgba(10,10,10,0.96);
+      box-shadow: 0 28px 80px rgba(0,0,0,0.34);
+      position: relative;
+      overflow: hidden;
+    }
+    .training-infographic::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(120deg, rgba(255,255,255,0.025), transparent 24%, transparent 76%, rgba(255,255,255,0.018)),
+        radial-gradient(circle at 16% 18%, rgba(255,255,255,0.035), transparent 18%);
+      pointer-events: none;
+    }
+    .training-infographic-head {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 30px;
+    }
+    .training-eyebrow {
+      display: inline-block;
+      margin-bottom: 10px;
+      font-size: 15px;
+      line-height: 1.3;
+      font-weight: 600;
+      color: rgba(255,212,0,0.78);
+      letter-spacing: 0.03em;
+    }
+    .training-infographic h3 {
+      margin-bottom: 0;
+      max-width: 620px;
+      font-size: clamp(34px, 4.5vw, 56px);
+      line-height: 1.04;
+    }
+    .training-head-note {
+      max-width: 270px;
+      padding: 16px 18px;
+      border-radius: 20px;
+      background: rgba(255,212,0,0.08);
+      border: 1px solid rgba(255,212,0,0.16);
+      color: #FFD400;
+    }
+    .training-head-note-label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 12px;
+      line-height: 1.4;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.42);
+    }
+    .training-head-note-text {
+      display: block;
+      font-size: 17px;
+      line-height: 1.5;
+      font-weight: 600;
+    }
+    .training-journey {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.08fr 1.28fr 1.18fr 0.86fr 0.72fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+    .training-journey::before {
+      content: '';
+      position: absolute;
+      top: 54px;
+      left: 26px;
+      right: 26px;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255,212,0,0.34), rgba(255,212,0,0.18) 78%, rgba(92,184,122,0.34));
+    }
+    .training-stage {
+      position: relative;
+      min-height: 296px;
+      padding: 84px 18px 18px;
+      border-radius: 22px;
+      border: 1px solid rgba(255,255,255,0.06);
+      background: rgba(255,255,255,0.025);
+      backdrop-filter: blur(10px);
+    }
+    .training-stage-final {
+      background:
+        radial-gradient(circle at top right, rgba(92,184,122,0.12), transparent 52%),
+        rgba(92,184,122,0.05);
+      border-color: rgba(92,184,122,0.18);
+    }
+    .training-node {
+      position: absolute;
+      top: 14px;
+      left: 18px;
+      right: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .training-days {
+      font-size: 11px;
+      line-height: 1.35;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.28);
+    }
+    .training-icon {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      border: 1px solid rgba(255,212,0,0.24);
+      background: rgba(255,212,0,0.08);
+      box-shadow: 0 0 0 8px rgba(255,212,0,0.04);
+      font-size: 20px;
+      line-height: 1;
+    }
+    .training-stage-final .training-icon {
+      border-color: rgba(92,184,122,0.34);
+      background: rgba(92,184,122,0.12);
+      box-shadow: 0 0 0 8px rgba(92,184,122,0.05);
+    }
+    .training-stage-title {
+      margin-bottom: 10px;
+      font-size: 22px;
+      line-height: 1.18;
+      font-weight: 600;
+      color: var(--rkn-text-primary);
+    }
+    .training-stage-final .training-stage-title {
+      color: #5CB87A;
+    }
+    .training-stage-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+    .training-stage-list li,
+    .training-stage-copy {
+      font-size: 15px;
+      line-height: 1.58;
+      color: var(--rkn-text-secondary);
+    }
+    .training-stage-list li {
+      position: relative;
+      padding-left: 14px;
+    }
+    .training-stage-list li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: rgba(255,212,0,0.55);
+    }
+    .training-stage-flag {
+      display: inline-flex;
+      margin-top: 16px;
+      padding: 7px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(217,64,64,0.18);
+      background: rgba(217,64,64,0.08);
+      font-size: 12px;
+      line-height: 1.35;
+      font-weight: 600;
+      color: #D94040;
+    }
+
+    /* ── Salary bars (заработки) ── */
+    .salary-compare {
+      margin-top: 18px; max-width: 480px;
+    }
+    .salary-row {
+      margin-bottom: 12px;
+    }
+    .salary-label {
+      display: flex; justify-content: space-between;
+      align-items: baseline;
+      font-size: 15px; margin-bottom: 5px;
+    }
+    .salary-name {
+      color: var(--rkn-text-secondary); font-weight: 500;
+    }
+    .salary-value {
+      color: var(--rkn-text-primary); font-weight: 600;
+      font-size: 17px;
+    }
+    .salary-bar {
+      height: 8px; border-radius: 4px;
+      background: rgba(255,255,255,0.04);
+      overflow: hidden;
+    }
+    .salary-bar-fill {
+      height: 100%; border-radius: 3px;
+      transition: width 0.8s ease;
+    }
+    .salary-bar-fill.gold { background: #FFD400; }
+    .salary-bar-fill.bright { background: #D4A829; }
+    .salary-bar-fill.dim {
+      background: rgba(255,255,255,0.15);
+    }
+
+    /* ── SVG vis ── */
+    .vis-svg { width: 100%; max-width: min(640px, calc(100svh - var(--rkn-header-height) - 24px)); height: auto; aspect-ratio: 1; }
+    #vis-people { aspect-ratio: 460 / 620; }
+    .recruit-chat, .inline-frame { display: none; }
+
+    @media (min-width: 901px) {
+      #vis-people {
+        max-width: min(640px, calc((100svh - var(--rkn-header-height) - 24px) * 460 / 620));
+      }
+    }
+
+    .vis-source-label,
+    .vis-source-title,
+    .vis-source-detail {
+      font-family: var(--rkn-font);
+      text-anchor: middle;
+    }
+    .vis-source-label {
+      fill: var(--rkn-text-secondary);
+      font-size: 14px;
+      letter-spacing: 0.06em;
+    }
+    .vis-source-title { font-size: 24px; font-weight: 700; }
+    #vis-calls .vis-source-title, #vis-calls .call-chart-value { fill: var(--rkn-text-primary); }
+    #vis-calls .call-chart-label { fill: var(--rkn-text-secondary); font-size: 17px; }
+    #vis-calls .call-chart-value { font-size: 18px; font-weight: 700; }
+    #vis-calls .call-chart-big { fill: #FFD400; font-size: 60px; font-weight: 700; text-anchor: middle; }
+    .hero-stat-source a, .chapter-source a, .intro-toc-list a { color: inherit; text-underline-offset: 3px; }
+    .step p a, .process-stage-copy a { color: var(--rkn-text-secondary); text-underline-offset: 3px; }
+    .step p a:hover, .process-stage-copy a:is(:hover, :focus-visible) { color: var(--rkn-text-primary); }
+    .vis-source-detail { fill: var(--rkn-text-secondary); font-size: 17px; }
+
+    .vis-node {
+      opacity: 0; transition: opacity 0.7s ease;
+    }
+    .vis-node.show { opacity: 1; }
+    .vis-node.highlight .vis-node-circle {
+      filter: drop-shadow(0 0 14px rgba(255,212,0,0.2));
+    }
+    .vis-node-circle {
+      stroke-width: 2;
+      transition: fill 0.4s, filter 0.4s;
+    }
+    .vis-node-label {
+      font-family: var(--rkn-font);
+      font-size: 15px; font-weight: 600;
+      text-anchor: middle; pointer-events: none;
+    }
+    /* SVG icons inside nodes */
+    .vis-node-icon {
+      fill: none; stroke-width: 2;
+      stroke-linecap: round; stroke-linejoin: round;
+    }
+
+    .vis-edge {
+      fill: none; stroke-width: 1.8;
+      opacity: 0; transition: opacity 0.7s ease;
+    }
+    .vis-edge.show { opacity: 1; }
+    .vis-edge-label {
+      font-family: var(--rkn-font); font-size: 13px;
+      text-anchor: middle; pointer-events: none;
+      fill: transparent; transition: fill 0.7s;
+    }
+    .vis-edge-label.show { fill: var(--rkn-text-tertiary); }
+
+    /* ── Outro ── */
+    .outro {
+      min-height: 50vh; display: flex;
+      flex-direction: column; align-items: center;
+      justify-content: center; text-align: center;
+      padding: 80px 24px;
+      border-top: 1px solid var(--rkn-line);
+    }
+    .outro .big-stat {
+      font-size: clamp(36px, 5vw, 52px);
+      font-weight: 700; color: #FFD400;
+      margin-bottom: 16px;
+    }
+    .outro p {
+      font-size: 20px; color: var(--rkn-text-secondary);
+      max-width: 520px; line-height: 1.7;
+    }
+
+    @media (max-width: 1180px) {
+      .process-screen-head {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .process-screen-note {
+        max-width: none;
+      }
+      .process-lane {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .process-lane::before {
+        display: none;
+      }
+      .process-stage {
+        min-height: 220px;
+      }
+      .process-stage:last-child {
+        grid-column: span 3;
+      }
+      .training-infographic {
+        width: min(1136px, calc(100vw - 48px));
+        margin-right: calc(100% - min(1136px, calc(100vw - 48px)));
+      }
+      .training-infographic-head {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+      .training-head-note {
+        max-width: none;
+      }
+      .training-journey {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .training-journey::before {
+        display: none;
+      }
+      .training-stage {
+        min-height: auto;
+      }
+      .training-stage-final {
+        grid-column: span 2;
+      }
+    }
+
+    @media (min-width: 901px) and (max-width: 1180px) {
+      .process-lane {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+      .process-stage {
+        grid-column: span 2;
+      }
+      .process-stage:nth-child(4) {
+        grid-column: 2 / span 2;
+      }
+      .process-stage:last-child {
+        grid-column: 4 / span 2;
+      }
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 900px) {
+      .process-infographic {
+        padding: 0 20px 72px;
+      }
+      .process-screen {
+        padding: 22px 18px;
+        border-radius: 24px;
+      }
+      .process-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .process-lane {
+        grid-template-columns: 1fr;
+      }
+      .process-stage,
+      .process-stage:last-child {
+        grid-column: auto;
+      }
+      .numbers-overview {
+        padding: 0 20px 72px;
+      }
+      .numbers-board {
+        padding: 16px 18px 10px;
+      }
+      .numbers-board-head {
+        display: none;
+        gap: 10px;
+      }
+      .numbers-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        padding: 16px 0;
+      }
+      .numbers-source-block {
+        grid-column: 1 / -1;
+      }
+      .numbers-cell {
+        padding: 12px;
+        border-radius: calc(var(--rkn-radius) - 4px);
+        background: rgba(255,255,255,0.02);
+        border: 1px solid rgba(255,255,255,0.05);
+      }
+      .numbers-cell::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 6px;
+        font-size: 11px;
+        color: var(--rkn-text-tertiary);
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+      .numbers-cell-value {
+        font-size: 21px;
+      }
+      .scroll-section {
+        flex-direction: column-reverse;
+        gap: 12px;
+        max-width: 100%;
+      }
+      .scroll-text {
+        width: 100%;
+        padding: 0 20px 28px;
+      }
+      .scroll-vis {
+        width: 100%;
+        position: relative;
+        top: auto;
+        height: auto;
+        min-height: 280px;
+        padding: 0 20px;
+      }
+      .people-section .scroll-vis {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+      }
+      .recruit-chat {
+        display: grid;
+        width: min(100%, 440px);
+        gap: 8px;
+        margin: 0;
+        color: #efefed;
+        font-size: 15px;
+        line-height: 1.4;
+      }
+      .js-scrolly .recruit-chat,
+      .js-scrolly #vis-people { grid-area: 1 / 1; }
+      .js-scrolly .people-section:not([data-recruitment]) .recruit-chat,
+      .js-scrolly .people-section[data-recruitment] #vis-people { visibility: hidden; }
+      .recruit-chat figcaption {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        column-gap: 8px;
+        padding-bottom: 7px;
+        border-bottom: 1px solid #41413d;
+        font-size: 14px;
+      }
+      .recruit-chat figcaption span { color: #b6b6b1; }
+      .recruit-message {
+        justify-self: start;
+        max-width: 100%;
+        padding: 8px 12px;
+        background: #232422;
+        border-radius: 12px 12px 12px 3px;
+      }
+      .recruit-message small { display: block; font-size: 14px; color: #c9c9c4; }
+      .recruit-message--reply {
+        justify-self: end;
+        background: #353226;
+        border-radius: 12px 12px 3px 12px;
+      }
+      .recruit-message ol { padding-inline-start: 1.4em; margin: 4px 0 0; }
+      .recruit-message li::marker { color: var(--rkn-section-razrezy); }
+      .step {
+        min-height: auto;
+        padding: 28px 0 36px;
+      }
+      .kpi-legend {
+        grid-template-columns: 1fr;
+      }
+      .step.step-compact {
+        min-height: auto;
+        padding: 20px 0 26px;
+      }
+      .training-step {
+        padding: 8px 0 28px;
+      }
+      .js-scrolly .scroll-section .scroll-vis { display: none; }
+      .step .inline-frame { display: block; width: 100%; max-width: 460px; height: auto; margin: 20px auto 0; aspect-ratio: auto; }
+      .step .inline-frame.recruit-chat { display: grid; visibility: visible; }
+      .step p,
+      .chapter p,
+      .intro-lead,
+      .outro p {
+        font-size: 18px;
+        line-height: 1.7;
+      }
+      .yoy {
+        flex-direction: column;
+        gap: 10px;
+        max-width: none;
+      }
+      .channel-grid {
+        grid-template-columns: 1fr;
+        max-width: none;
+      }
+      .training-infographic {
+        width: 100%;
+        margin-top: 4px;
+        margin-right: 0;
+        padding: 24px 20px;
+        border-radius: 24px;
+      }
+      .training-eyebrow {
+        font-size: 14px;
+      }
+      .training-infographic h3 {
+        font-size: 34px;
+      }
+      .training-journey {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .training-stage {
+        padding: 82px 16px 16px;
+      }
+      .training-stage-final {
+        grid-column: auto;
+      }
+      .timeline-track {
+        flex-direction: column;
+        gap: 14px;
+      }
+      .timeline-seg {
+        border-top: 0;
+        border-left: 2px solid rgba(255,212,0,0.2);
+        padding: 0 0 0 16px;
+      }
+      .timeline-seg::before {
+        top: 0;
+        left: -5px;
+      }
+      .timeline-seg:last-child::after { display: none; }
+      .vis-svg {
+        width: 100%;
+        max-width: 100%;
+        max-height: 340px;
+      }
+      #vis-people {
+        max-width: 440px;
+        max-height: none;
+      }
+      #vis-people .vis-source-label { font-size: 20px; letter-spacing: 0.025em; }
+      #vis-people .vis-source-detail { font-size: 21px; }
+      #vis-business {
+        transform: none;
+      }
+    }
+    @media (max-width: 420px) {
+      .scroll-vis { padding-inline: var(--rkn-gutter); }
+      .numbers-overview,
+      .process-infographic { padding-inline: var(--rkn-gutter); }
+      .numbers-board,
+      .process-screen { padding-inline: 12px; }
+      .numbers-row { gap: 10px; }
+      .numbers-cell { padding: 10px 8px; }
+      .numbers-cell-value { font-size: 18px; }
+      .numbers-check .numbers-cell-value { font-size: 16px; }
+      .process-metric { padding-inline: 12px; }
+    }
+    .people-section.training-focus .scroll-vis {
+      pointer-events: none;
+    }
+    .people-section .scroll-vis .vis-svg {
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .people-section.training-focus .scroll-vis .vis-svg {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+  </style>
+  <noscript>
+    <style>
+      .scroll-hint {
+        display: none;
+      }
+      #vis-calls .vis-node[data-show="1"],
+      #vis-business .vis-node[data-show="4"],
+      #vis-people .vis-node:not([data-exclusive]),
+      #vis-people .vis-edge {
+        opacity: 1;
+      }
+      #vis-people .vis-edge-label {
+        fill: var(--rkn-text-tertiary);
+      }
+    </style>
+  </noscript>
+  <meta name="twitter:title" content="Кухня телефонного мошенника — Роскартнадзор">
+  <meta name="twitter:description" content="Как устроены мошеннические колл-центры, зачем пострадавшим перезванивают и куда уходят наличные. Данные и уголовные дела 2026 года.">
+  <meta name="twitter:image" content="https://roskartnadzor.ru/razrezy/covers/og-kitchen-map.png">
+  <meta name="robots" content="index,follow">
+  <meta property="article:published_time" content="2026-04-15">
+  <meta property="article:modified_time" content="2026-11-25">
+  <script type="application/ld+json" data-rkn-generated>{"@context":"https://schema.org","@type":"Article","headline":"Кухня телефонного мошенника","description":"Как устроены мошеннические колл-центры, зачем пострадавшим перезванивают и куда уходят наличные. Данные и уголовные дела 2026 года.","inLanguage":"ru","datePublished":"2026-04-15","dateModified":"2026-11-25","mainEntityOfPage":"https://roskartnadzor.ru/razrezy/kitchen-map/","image":"https://roskartnadzor.ru/razrezy/covers/og-kitchen-map.png","publisher":{"@type":"Organization","name":"Роскартнадзор"}}</script>
+  <meta name="rkn:yandex-counter" content="106830683">
+</head>
+<body data-rkn-page="razrezy/kitchen-map" data-rkn-section="razrezy" data-rkn-format="schema" data-rkn-content-type="flagship" data-rkn-status="published" data-rkn-shell="built" data-rkn-seo="static">
+
+<div id="rkn-header"><header class="rkn-header" role="banner"><nav class="rkn-header-inner" aria-label="Основная навигация"><a href="/" class="rkn-logo" aria-label="Роскартнадзор — на главную">рос<span style="color:#FFD400">карт</span>надзор</a><a href="/razrezy/" class="rkn-section-tag" style="color:#FFD400;border-color:#FFD40033">Разрезы</a></nav></header></div>
+
+<main>
+
+<!-- ══════════ HERO ══════════ -->
+<div class="hero">
+  <div class="hero-label">Исследование</div>
+  <h1>Кухня телефонного мошенника</h1>
+  <div class="hero-stat">37,7 млн <span class="hero-stat-unit">₽</span></div>
+  <div class="hero-stat-sub">
+    <div class="hero-stat-compare">Потери одной московской семьи</div>
+    <div class="hero-stat-source"><a href="https://epp.genproc.gov.ru/ru/proc_77/mass-media/news/main/e8732842/" target="_blank" rel="noopener noreferrer">Прокуратура Москвы, 21 ноября 2026</a></div>
+  </div>
+  <p>75-летний москвич рассказал сыну о звонке. После этого с мошенниками разговаривали оба. Отец и сын несколько раз снимали деньги в банке и передавали их курьерам.</p>
+  <button class="scroll-hint" type="button" aria-label="Перейти к содержанию">
+    <span class="scroll-hint-label">Что было за звонком</span>
+    <span class="scroll-hint-arrow"><svg viewBox="0 0 14 14"><path d="M3 5l4 4 4-4"/></svg></span>
+  </button>
+</div>
+
+<!-- ══════════ INTRO / TOC ══════════ -->
+<nav class="intro" aria-label="Главы исследования">
+  <div class="intro-toc">
+    <div class="intro-toc-title">Что внутри</div>
+    <ol class="intro-toc-list">
+      <li><a href="#ch-scale"><strong>Что считают банки, полиция и операторы связи</strong></a></li>
+      <li><a href="#ch-people"><strong>Кто работает в колл-центре</strong></a> — кого нанимали в колл-центры и что обещали при найме</li>
+      <li><a href="#ch-process"><strong>Рабочие процессы</strong></a> — как разговор о пенсионном стаже закончился передачей наличных</li>
+      <li><a href="#ch-business"><strong>Бизнес: офис, данные и связь</strong></a> — что полиция нашла в офисах и кто обеспечивал связь</li>
+      <li><a href="#ch-money"><strong>Кому передают наличные</strong></a> — как следствие проследило путь денег и где удалось остановить передачу</li>
+      <li><a href="#money-action-title"><strong>Уже перевели деньги или отдали наличные?</strong></a></li>
+    </ol>
+  </div>
+</nav>
+
+<!-- ══════════ I. ИНДУСТРИЯ В ЦИФРАХ ══════════ -->
+<div class="chapter" id="ch-scale">
+  <div class="chapter-num" style="color:#FFD400">Глава I</div>
+  <h2 style="color:#FFD400">Что считают банки, полиция и операторы связи</h2>
+  <p>В мае и июне 2026 года Народный фронт опросил 27,9 тыс. человек. О попытке обмануть их по телефону рассказали 63% ответивших.<span class="chapter-source"><a href="https://onf.ru/news/starye-sxemy-moshennikov-bolshe-ne-rabotayut-narodnyj-front-fiksiruet-zametnye-izmeneniya" target="_blank" rel="noopener noreferrer">Результаты открытого опроса Народного фронта</a></span></p>
+</div>
+
+<div class="numbers-overview">
+  <div class="numbers-overview-grid">
+    <div class="numbers-board">
+      <div class="numbers-board-head" aria-hidden="true">
+        <div>Источник</div><div>Период</div><div>Показатель</div><div>Что учтено</div><div>Как читать</div>
+      </div>
+      <article class="numbers-row">
+        <div class="numbers-source-block">
+          <div class="numbers-source-name">Банк России</div>
+          <p class="numbers-source-desc">Банки сообщают об операциях без добровольного согласия клиентов.</p>
+          <span class="source-tag"><a href="https://www.cbr.ru/statistics/ib/review_2q_2026/" target="_blank" rel="noopener noreferrer">I и II кварталы</a> · <a href="https://www.cbr.ru/statistics/ib/review_3q_2026/" target="_blank" rel="noopener noreferrer">III квартал</a></span>
+        </div>
+        <div class="numbers-cell" data-label="Период"><div class="numbers-method">Январь — сентябрь 2026</div></div>
+        <div class="numbers-cell" data-label="Показатель"><div class="numbers-cell-value gold">22 млрд ₽</div></div>
+        <div class="numbers-cell" data-label="Что учтено"><div class="numbers-method">1 431 817 операций по счетам граждан и организаций.</div></div>
+        <div class="numbers-cell" data-label="Как читать"><div class="numbers-method">Сюда входят и переводы, которые человек сделал сам под влиянием обмана. Из этих данных нельзя узнать, сколько переводов началось с телефонного звонка.</div></div>
+      </article>
+
+      <article class="numbers-row">
+        <div class="numbers-source-block">
+          <div class="numbers-source-name">МВД России</div>
+          <p class="numbers-source-desc">Полиция считает зарегистрированные дистанционные мошенничества всех видов.</p>
+          <span class="source-tag"><a href="https://mvdmedia.ru/news/official/mvd-rossii-proinformirovalo-o-sostoyanii-prestupnosti-v-yanvare-oktyabre-2026-goda/" target="_blank" rel="noopener noreferrer">Сводка за десять месяцев</a></span>
+        </div>
+        <div class="numbers-cell" data-label="Период"><div class="numbers-method">Январь — октябрь 2026</div></div>
+        <div class="numbers-cell" data-label="Показатель"><div class="numbers-cell-value down">−28,8%</div></div>
+        <div class="numbers-cell" data-label="Что учтено"><div class="numbers-method">Изменение числа преступлений по сравнению с теми же месяцами 2025 года.</div></div>
+        <div class="numbers-cell" data-label="Как читать"><div class="numbers-method">В одном деле может быть несколько переводов. Сумму ущерба в этой сводке МВД не приводит.</div></div>
+      </article>
+
+      <article class="numbers-row">
+        <div class="numbers-source-block">
+          <div class="numbers-source-name">Сбер</div>
+          <p class="numbers-source-desc">Зампред Сбера Станислав Кузнецов оценил, сколько россияне потеряли из-за кибермошенников за год.</p>
+          <span class="source-tag"><a href="https://www.rbc.ru/finances/29/01/2026/697b2a379a7947671694187e" target="_blank" rel="noopener noreferrer">Оценка Сбера в РБК</a></span>
+        </div>
+        <div class="numbers-cell" data-label="Период"><div class="numbers-method">Весь 2025 год</div></div>
+        <div class="numbers-cell" data-label="Показатель"><div class="numbers-cell-value">275–295 млрд ₽</div></div>
+        <div class="numbers-cell" data-label="Что учтено"><div class="numbers-method">В оценку вошли в том числе деньги, которые люди передали наличными.</div></div>
+        <div class="numbers-cell" data-label="Как читать"><div class="numbers-method">Банк России видит снятие денег со счёта. Из одной этой записи он не может узнать, кому затем отдали наличные.</div></div>
+      </article>
+      <div class="numbers-board-foot">
+        <span class="stat green">Звонок, перевод и уголовное дело — три разные единицы счёта.</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="scroll-section">
+  <div class="scroll-text">
+    <div class="step" data-step="0" data-chapter="calls">
+      <div class="step-num">01</div>
+      <h3>Кем представляется <em>собеседник</em></h3>
+      <p>Летом 2026 года служба доставки или маркетплейс были самым частым предлогом среди звонков, которые «МТС Защитник» распознал как мошеннические. На них пришлось 12%. Ещё в 10% звонили от имени коммунальных служб, в 9% — социальных организаций и фондов.</p>
+      <span class="source-tag"><a href="https://moskva.mts.ru/about/media-centr/soobshheniya-kompanii/novosti-mts-v-rossii-i-mire/2026-09-09/analitika-mts-letom-moshenniki-chashhe-vsego-pritvoryalis-kurerami" target="_blank" rel="noopener noreferrer">МТС, июнь — август 2026</a></span>
+    </div>
+    <div class="step" data-step="1" data-chapter="calls">
+      <div class="step-num">02</div>
+      <h3>Один человек может получить <em>несколько звонков</em></h3>
+      <p>За январь — март 2026 года «МТС Защитник» распознал на 4% больше звонков, связанных с многоступенчатым обманом, чем за те же месяцы 2025-го. На абонентов старше 65 лет пришлось 58% таких звонков.</p>
+      <div class="callout red">
+        <div class="callout-value">Что видит оператор связи</div>
+        <div class="callout-desc">Оператор может зарегистрировать каждый звонок в серии. Передал ли человек деньги после разговора, из числа звонков узнать нельзя.</div>
+      </div>
+      <span class="source-tag"><a href="https://moskva.mts.ru/about/media-centr/soobshheniya-kompanii/novosti-mts-v-rossii-i-mire/2026-04-09/analitika-mts-moshenniki-stali-chashhe-ispolzovat-slozhnye-shemy-s-neskolkimi-zvonkami" target="_blank" rel="noopener noreferrer">МТС, январь — март 2026</a></span>
+    </div>
+  </div>
+  <div class="scroll-vis" aria-hidden="true">
+    <svg class="vis-svg" viewBox="0 0 460 440" id="vis-calls" data-replace>
+      <g class="vis-node" data-show="0">
+        <text x="230" y="64" class="vis-source-title">Кем представились</text>
+        <text x="230" y="95" class="vis-source-detail">Мошеннические звонки в данных МТС</text>
+        <g transform="translate(30 145)">
+          <text x="0" y="0" class="call-chart-label">Доставка и маркетплейсы</text>
+          <rect x="0" y="14" width="276" height="12" rx="6" fill="#FFD400"/>
+          <text x="288" y="26" class="call-chart-value">12%</text>
+        </g>
+        <g transform="translate(30 227)">
+          <text x="0" y="0" class="call-chart-label">Коммунальные службы</text>
+          <rect x="0" y="14" width="230" height="12" rx="6" fill="#FFD400"/>
+          <text x="242" y="26" class="call-chart-value">10%</text>
+        </g>
+        <g transform="translate(30 309)">
+          <text x="0" y="0" class="call-chart-label">Социальные организации и фонды</text>
+          <rect x="0" y="14" width="207" height="12" rx="6" fill="#FFD400"/>
+          <text x="219" y="26" class="call-chart-value">9%</text>
+        </g>
+        <text x="230" y="400" class="vis-source-detail">Июнь — август 2026</text>
+      </g>
+      <g class="vis-node" data-show="1">
+        <text x="230" y="64" class="vis-source-title">Когда звонят несколько раз</text>
+        <text x="230" y="157" class="call-chart-big">+4%</text>
+        <text x="230" y="190" class="vis-source-detail">звонков в многоступенчатых схемах</text>
+        <text x="230" y="214" class="vis-source-detail">к январю — марту 2025 года</text>
+        <line x1="70" x2="390" y1="242" y2="242" stroke="var(--rkn-line)"/>
+        <text x="230" y="320" class="call-chart-big">58%</text>
+        <text x="230" y="354" class="vis-source-detail">таких звонков адресованы людям старше 65 лет</text>
+        <text x="230" y="400" class="vis-source-detail">МТС, январь — март 2026</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<!-- ══════════ II. ЛЮДИ И HR ══════════ -->
+
+<div class="chapter" id="ch-people">
+  <div class="chapter-num" style="color:#FFD400">Глава II</div>
+  <h2 style="color:#FFD400">Кто работает в колл-центре</h2>
+  <p>Как людей нанимают, кто звонит и кому платят комиссию</p>
+</div>
+
+<div class="scroll-section people-section" data-recruitment>
+  <div class="scroll-text">
+    <div class="step" data-step="0" data-chapter="people">
+      <div class="step-num">01</div>
+      <h3>Обещали подработку — <em>раздавать листовки</em></h3>
+      <p>Шестнадцатилетнему соискателю в Украине предложили подработку. На собеседовании выяснилось, что раздавать листовки никто не собирался. Свободное место было в колл-центре. Подросток отказался.</p>
+      <p>Эту историю приводит исследовательская организация GI-TOC в апрельском докладе 2026 года. Одни соискатели знали, что идут к мошенникам. Другие узнавали, в чём работа, уже в офисе.</p>
+      <div class="channel-grid">
+        <div class="channel-card"><span class="channel-card-icon" aria-hidden="true">📋</span><div class="channel-card-name">Сайты вакансий</div><div class="channel-card-sub">Бывшая сотрудница искала там кандидатов</div></div>
+        <div class="channel-card"><span class="channel-card-icon" aria-hidden="true">👥</span><div class="channel-card-name">Через знакомых</div><div class="channel-card-sub">Операторы приглашали друзей</div></div>
+      </div>
+      <p><a href="https://globalinitiative.net/wp-content/uploads/2026/04/Kyiv-calling-The-scam-call-centre-phenomenon-in-Ukraine-GI-TOC-April-2026.pdf#page=22" target="_blank" rel="noopener noreferrer">GI-TOC, с. 19–20</a></p>
+    </div>
+    <div class="step training-step" id="people-training" data-step="1" data-chapter="people">
+      <div class="step-num">02</div>
+      <div class="training-infographic">
+        <div class="training-infographic-head">
+          <div class="training-head-copy"><span class="training-eyebrow">Украинские офисы</span><h3>Кто <em>за телефоном</em>, а кто рядом</h3></div>
+          <div class="training-head-note"><span class="training-head-note-label">По материалам GI-TOC</span><span class="training-head-note-text">Среди собеседников исследователей — четыре бывших сотрудника. Часть интервью прошла в 2025 году.</span></div>
+        </div>
+        <div class="training-journey">
+          <article class="training-stage">
+            <div class="training-node"><span class="training-days">Наём</span><span class="training-icon" aria-hidden="true">👥</span></div>
+            <div class="training-stage-title">Кадровики</div>
+            <div class="training-stage-copy">Искали людей для работы в офисе.</div>
+          </article>
+          <article class="training-stage">
+            <div class="training-node"><span class="training-days">Обучение</span><span class="training-icon" aria-hidden="true">🎧</span></div>
+            <div class="training-stage-title">Тренеры</div>
+            <div class="training-stage-copy">В некоторых офисах разбирали с новичками записи разговоров.</div>
+          </article>
+          <article class="training-stage">
+            <div class="training-node"><span class="training-days">Звонки</span><span class="training-icon" aria-hidden="true">☎</span></div>
+            <div class="training-stage-title">Операторы</div>
+            <div class="training-stage-copy">Одни звонили впервые, другие продолжали разговор о деньгах.</div>
+          </article>
+          <article class="training-stage">
+            <div class="training-node"><span class="training-days">Связь</span><span class="training-icon" aria-hidden="true">⌨</span></div>
+            <div class="training-stage-title">Техники</div>
+            <div class="training-stage-copy">Следили за работой телефонии и программ.</div>
+          </article>
+          <article class="training-stage training-stage-final">
+            <div class="training-node"><span class="training-days">Офис</span><span class="training-icon" aria-hidden="true">▤</span></div>
+            <div class="training-stage-title">Управляющие</div>
+            <div class="training-stage-copy">Вели учёт денег и держали связь с владельцами.</div>
+          </article>
+        </div>
+        <p><a href="https://globalinitiative.net/wp-content/uploads/2026/04/Kyiv-calling-The-scam-call-centre-phenomenon-in-Ukraine-GI-TOC-April-2026.pdf#page=15" target="_blank" rel="noopener noreferrer">GI-TOC, с. 12–13</a></p>
+      </div>
+    </div>
+    <div class="step step-compact" data-step="2" data-chapter="people">
+      <div class="step-num">03</div>
+      <h3>Три офиса в <em>Тиране</em></h3>
+      <p>17 апреля 2026 года в столице Албании прошли обыски в трёх колл-центрах. По делу о фиктивных инвестициях задержали десятерых. Австрийские и албанские следователи выяснили, как сеть делила работу между сотрудниками. <a href="https://www.eurojust.europa.eu/news/fraud-call-centres-targeting-eu-citizens-shut-down-eurojusts-support-over-eur-50-million" target="_blank" rel="noopener noreferrer">Евроюст</a>.</p>
+    </div>
+    <div class="step step-compact" data-step="3" data-chapter="people">
+      <div class="step-num">04</div>
+      <h3>Руководитель и <em>старшие групп</em></h3>
+      <p>У каждого центра был свой управляющий. Ему подчинялись старшие, которые отвечали за повседневную работу групп. Операторов объединяли по языкам — среди них были немецкий, английский, итальянский, греческий и испанский.</p>
+    </div>
+    <div class="step step-compact" data-step="4" data-chapter="people">
+      <div class="step-num">05</div>
+      <h3>Один начинает, <em>другой перезванивает</em></h3>
+      <p>В одной языковой группе работали по шесть–восемь операторов. Одни сотрудники искали людей, готовых вложить деньги. Другие оставались с ними на связи. <a href="https://www.europol.europa.eu/media-press/newsroom/news/call-centres-dismantled-and-ten-arrested-in-eur-50-million-online-fraud-case" target="_blank" rel="noopener noreferrer">Европол</a>.</p>
+    </div>
+    <div class="step step-compact" data-step="5" data-chapter="people">
+      <div class="step-num">06</div>
+      <h3>Кто работал <em>за кадром</em></h3>
+      <p>В этом албанском деле следствие выделило ещё три службы. Кадровая набирала персонал, техническая обслуживала рабочие места, финансовая занималась деньгами. По оценке Европола, в разных подразделениях сети работало до 450 человек. <a href="https://www.europol.europa.eu/media-press/newsroom/news/call-centres-dismantled-and-ten-arrested-in-eur-50-million-online-fraud-case" target="_blank" rel="noopener noreferrer">Европол</a>.</p>
+    </div>
+    <div class="step step-compact" data-step="6" data-chapter="people">
+      <div class="step-num">07</div>
+      <h3>За что платили <em>оператору</em></h3>
+      <p>По данным Евроюста, в этой сети у оператора был оклад около 800 евро в месяц. За каждый обман, который заканчивался переводом денег, полагалась комиссия. <a href="https://www.eurojust.europa.eu/news/fraud-call-centres-targeting-eu-citizens-shut-down-eurojusts-support-over-eur-50-million" target="_blank" rel="noopener noreferrer">Евроюст</a>.</p>
+    </div>
+    <div class="step step-compact" data-step="7" data-chapter="people">
+      <div class="step-num">08</div>
+      <h3>Звонок после <em>потери денег</em></h3>
+      <p>Когда человек терял вложения на фиктивной платформе, ему могли позвонить ещё раз. Теперь ему предлагали помощь с возвратом денег и просили сначала внести собственные средства. По данным расследования в Тиране, за обоими предложениями стояла одна сеть. <a href="https://www.eurojust.europa.eu/news/fraud-call-centres-targeting-eu-citizens-shut-down-eurojusts-support-over-eur-50-million" target="_blank" rel="noopener noreferrer">Евроюст</a>.</p>
+    </div>
+  </div>
+  <div class="scroll-vis">
+    <figure class="recruit-chat">
+      <figcaption><strong>История одной вакансии</strong> <span>Украина · GI-TOC</span></figcaption>
+      <div class="recruit-message">Подработка<small>Соискателю было 16 лет.</small></div>
+      <div class="recruit-message">До собеседования<small>Ему предложили раздавать листовки.</small></div>
+      <div class="recruit-message recruit-message--reply">В офисе выяснилось, что такой вакансии нет.</div>
+      <div class="recruit-message">Предложили звонить за границу.<small>Подросток отказался и ушёл.</small></div>
+    </figure>
+    <svg class="vis-svg" viewBox="0 0 460 620" id="vis-people" aria-hidden="true">
+      <defs>
+        <marker id="ap" markerWidth="6" markerHeight="4" refX="6" refY="2" orient="auto"><path d="M0,0 L6,2 L0,4" fill="rgba(255,212,0,0.5)"/></marker>
+      </defs>
+      <g class="vis-node" data-show="0" data-exclusive>
+        <text class="vis-source-label" x="230" y="107">УКРАИНА · ИСТОРИЯ ОДНОЙ ВАКАНСИИ</text>
+        <rect x="27" y="135" width="406" height="76" rx="13" fill="#1b1b19" stroke="#3b392e"/>
+        <text class="vis-source-title" x="230" y="168" fill="#FFD400" style="font-size:21px">Подработка</text>
+        <text class="vis-source-detail" x="230" y="194">Соискателю было 16 лет</text>
+        <rect x="27" y="224" width="406" height="76" rx="13" fill="#1b1b19" stroke="#3b392e"/>
+        <text class="vis-source-title" x="230" y="257" fill="#FFD400" style="font-size:21px">До собеседования</text>
+        <text class="vis-source-detail" x="230" y="283">Предложили раздавать листовки</text>
+        <rect x="27" y="313" width="406" height="76" rx="13" fill="#1b1b19" stroke="#3b392e"/>
+        <text class="vis-source-title" x="230" y="346" fill="#FFD400" style="font-size:21px">В офисе</text>
+        <text class="vis-source-detail" x="230" y="372">Предложили звонить за границу</text>
+        <rect x="27" y="402" width="406" height="76" rx="13" fill="#1b1b19" stroke="#3b392e"/>
+        <text class="vis-source-title" x="230" y="435" fill="#FFD400" style="font-size:21px">Решение</text>
+        <text class="vis-source-detail" x="230" y="461">Подросток отказался и ушёл</text>
+      </g>
+      <g class="vis-node" data-show="2" data-hide-after="5">
+        <text class="vis-source-label" x="230" y="90">ТИРАНА · 17 АПРЕЛЯ 2026</text>
+        <text class="vis-source-title" x="230" y="125" fill="#f1efe8">Обыски в трёх колл-центрах</text>
+      </g>
+      <g class="vis-node" data-show="2" data-hide-after="5">
+        <rect class="vis-node-circle" x="44" y="155" width="372" height="73" rx="15" fill="#191916" stroke="#45402b"/>
+        <text class="vis-source-title" x="230" y="187" fill="#FFD400" style="font-size:21px">Управляющий</text>
+        <text class="vis-source-detail" x="230" y="211">Координировал работу одного центра</text>
+      </g>
+      <path class="vis-edge" data-show="3" data-hide-after="5" d="M230,228 v33" stroke="#716639" marker-end="url(#ap)"/>
+      <path class="vis-edge" data-show="4" data-hide-after="5" d="M230,338 v33" stroke="#716639" marker-end="url(#ap)"/>
+      <g class="vis-node" data-show="3" data-hide-after="5">
+        <rect class="vis-node-circle" x="44" y="265" width="372" height="73" rx="15" fill="#191916" stroke="#45402b"/>
+        <text class="vis-source-title" x="230" y="297" fill="#FFD400" style="font-size:21px">Старший группы</text>
+        <text class="vis-source-detail" x="230" y="321">Отвечал за ежедневную работу</text>
+      </g>
+      <g class="vis-node" data-show="4" data-hide-after="5">
+        <rect class="vis-node-circle" x="44" y="375" width="372" height="73" rx="15" fill="#191916" stroke="#45402b"/>
+        <text class="vis-source-title" x="230" y="407" fill="#FFD400" style="font-size:21px">6–8 операторов</text>
+        <text class="vis-source-detail" x="230" y="431">В группе с одним языком</text>
+      </g>
+      <g class="vis-node" data-show="5" data-hide-after="5">
+        <rect class="vis-node-circle" x="44" y="479" width="372" height="73" rx="15" fill="#191916" stroke="#45402b"/>
+        <text class="vis-source-title" x="230" y="511" fill="#FFD400" style="font-size:21px">Службы сети</text>
+        <text class="vis-source-detail" x="230" y="535">Наём · техника · финансы</text>
+      </g>
+      <g class="vis-node" data-show="6" data-exclusive>
+        <text class="vis-source-label" x="230" y="107">ОПЛАТА В СЕТИ ИЗ ТИРАНЫ</text>
+        <rect x="27" y="135" width="406" height="76" rx="13" fill="#1b1b19" stroke="#3b392e"/>
+        <text class="vis-source-title" x="230" y="168" fill="#FFD400" style="font-size:21px">Около 800 евро</text>
+        <text class="vis-source-detail" x="230" y="194">Месячный оклад оператора</text>
+        <rect x="27" y="224" width="406" height="76" rx="13" fill="#1b1b19" stroke="#3b392e"/>
+        <text class="vis-source-title" x="230" y="257" fill="#FFD400" style="font-size:21px">Плюс комиссия</text>
+        <text class="vis-source-detail" x="230" y="283">За обман, который принёс деньги</text>
+      </g>
+      <g class="vis-node" data-show="7" data-exclusive>
+        <text class="vis-source-label" x="230" y="107">ТИРАНА · ПОВТОРНЫЙ ОБМАН</text>
+        <rect x="27" y="135" width="406" height="76" rx="13" fill="#1b1b19" stroke="#3b392e"/>
+        <text class="vis-source-title" x="230" y="168" fill="#FFD400" style="font-size:21px">Первое обещание</text>
+        <text class="vis-source-detail" x="230" y="194">Доход от инвестиций</text>
+        <rect x="27" y="224" width="406" height="76" rx="13" fill="#1b1b19" stroke="#3b392e"/>
+        <text class="vis-source-title" x="230" y="257" fill="#FFD400" style="font-size:21px">После потери денег</text>
+        <text class="vis-source-detail" x="230" y="283">Предложение вернуть вложения</text>
+        <rect x="27" y="313" width="406" height="76" rx="13" fill="#1b1b19" stroke="#3b392e"/>
+        <text class="vis-source-title" x="230" y="346" fill="#FFD400" style="font-size:21px">Цена «помощи»</text>
+        <text class="vis-source-detail" x="230" y="372">Ещё один платёж</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<!-- ══════════ III. ПРОЦЕССЫ ══════════ -->
+<div class="chapter" id="ch-process">
+  <div class="chapter-num" style="color:rgba(255,255,255,0.35)">Глава III</div>
+  <h2>Рабочие процессы</h2>
+  <p>Как разговор о пенсионном стаже закончился передачей наличных</p>
+</div>
+
+<section class="process-infographic" aria-labelledby="process-case-title">
+  <div class="process-screen">
+    <div class="process-screen-head">
+      <div class="process-screen-headline">
+        <div class="process-screen-kicker">Тула · 16–22 ноября 2026 года</div>
+        <h3 class="process-screen-title" id="process-case-title" style="margin:0">Кто говорил с женщиной и кто забрал деньги</h3>
+      </div>
+    </div>
+
+    <div class="process-lane" role="list" aria-label="Что произошло в Туле">
+      <article class="process-stage" role="listitem">
+        <div class="process-stage-num" aria-hidden="true">01</div>
+        <div class="process-stage-title">Вопрос о стаже</div>
+        <div class="process-stage-copy">Женщине позвонили от имени Социального фонда. Сказали, что для расчёта будущей пенсии нужно уточнить её трудовой стаж.</div>
+      </article>
+
+      <article class="process-stage" role="listitem">
+        <div class="process-stage-num" aria-hidden="true">02</div>
+        <div class="process-stage-title">Сообщение о входе</div>
+        <div class="process-stage-copy">Женщина сообщила звонившим код из СМС. Вскоре ей пришло уведомление о входе в личный кабинет на «Госуслугах».</div>
+      </article>
+
+      <article class="process-stage" role="listitem">
+        <div class="process-stage-num" aria-hidden="true">03</div>
+        <div class="process-stage-title">Новый собеседник</div>
+        <div class="process-stage-copy">Следующий собеседник представился сотрудником органов безопасности. Он заявил, что деньги женщины якобы перевели на счета, связанные с экстремистами, и пригрозил уголовной ответственностью.</div>
+      </article>
+
+      <article class="process-stage" role="listitem">
+        <div class="process-stage-num" aria-hidden="true">04</div>
+        <div class="process-stage-title">Встреча с курьером</div>
+        <div class="process-stage-copy">По требованию собеседника женщина сняла сбережения и передала курьеру более 620 тыс. рублей. После этого звонившие перестали выходить на связь.</div>
+      </article>
+
+      <article class="process-stage final" role="listitem">
+        <div class="process-stage-num" aria-hidden="true">05</div>
+        <div class="process-stage-title">Уголовное дело</div>
+        <div class="process-stage-copy">24 ноября <a href="https://epp.genproc.gov.ru/ru/proc_71/mass-media/news/main/e8736607/" target="_blank" rel="noopener noreferrer">областная прокуратура сообщила</a> о возбуждении дела о мошенничестве. На тот момент следователи устанавливали, кто звонил и кто получил деньги.</div>
+      </article>
+    </div>
+
+    <section class="process-checks" id="process-checks" aria-labelledby="process-checks-title">
+      <h4 id="process-checks-title">Как проверить слова звонившего</h4>
+      <p id="process-check-account"><strong>Пришло СМС о входе.</strong> Самостоятельно откройте «Госуслуги» и проверьте последние входы в личный кабинет.</p>
+      <p id="process-check-caller"><strong>Звонят о пенсионном стаже.</strong> Положите трубку и сами позвоните в Социальный фонд по номеру с его официального сайта.</p>
+    </section>
+  </div>
+</section>
+
+<!-- ══════════ IV. БИЗНЕС ══════════ -->
+<div class="chapter" id="ch-business">
+  <div class="chapter-num" style="color:#FFD400">Глава IV</div>
+  <h2 style="color:#FFD400">Бизнес: офис, данные и связь</h2>
+  <p>Где сидят операторы, что можно узнать об утечках данных и кто обеспечивает связь</p>
+</div>
+
+<div class="scroll-section">
+  <div class="scroll-text">
+    <div class="step" data-step="0" data-chapter="business">
+      <div class="step-num">00</div>
+      <h3>Кто делает <em>поддельные платформы</em></h3>
+      <p>В ноябре 2026 года европейские следователи описали две стороны одного инвестиционного обмана. Предполагаемый поставщик поддельных торговых платформ работал на Кипре и в Израиле. Людям звонили из связанных с ним колл-центров в Албании, Косове и Северной Македонии.</p>
+      <span class="source-tag"><a href="https://www.europol.europa.eu/media-press/newsroom/news/investment-scams-potential-victims-in-least-50-countries-over-100-servers-seized" target="_blank" rel="noopener noreferrer">Европол</a> · <a href="https://www.eurojust.europa.eu/news/international-investment-fraud-scheme-dismantled-seven-arrests" target="_blank" rel="noopener noreferrer">Евроюст, операция 3 ноября 2026</a></span>
+    </div>
+
+    <div class="step" data-step="1" data-chapter="business">
+      <div class="step-num">01</div>
+      <h3>Что нашли <em>в офисах</em></h3>
+      <p>За неделю Нацполиция Украины пресекла работу 94 колл-центров. В отчёте от 12 августа 2026 года полицейские перечислили то, что увидели при обысках, в том числе базы данных, сценарии разговоров и 1 794 оборудованных рабочих места. Сколько человек сидели за этими столами, ведомство не сообщило.</p>
+      <span class="source-tag"><a href="https://npu.gov.ua/news/natspolitsiia-provela-ponad-400-obshukiv-i-prypynyla-robotu-94-shakhraiskykh-call-tsentriv" target="_blank" rel="noopener noreferrer">Национальная полиция Украины, 12 августа 2026</a></span>
+    </div>
+
+    <div class="step" data-step="2" data-chapter="business">
+      <div class="step-num">02</div>
+      <h3>Когда обещают <em>работу на бирже</em></h3>
+      <p>В сентябре 2026 года МВД сообщило о задержании двоих предполагаемых организаторов колл-центров в Москве и Оренбурге. В этом деле соискателям предлагали работу в сфере инвестиций. По версии следствия, люди вносили собственные деньги, а потом им говорили, что они потеряли вложения на торгах.</p>
+      <span class="source-tag"><a href="https://www.mvdmedia.ru/news/ofitsialnyy-predstavitel/politseyskie-zaderzhali-predpolagaemykh-organizatorov-kol-tsentrov-kotorye-ispolzovalis-dlya-obmana-/" target="_blank" rel="noopener noreferrer">МВД России, 24 сентября 2026</a></span>
+    </div>
+
+    <div class="step" data-step="3" data-chapter="business">
+      <div class="step-num">03</div>
+      <h3>Что можно узнать <em>об утечках</em></h3>
+      <p>С января по сентябрь 2026 года специалисты F6 обнаружили 119 публикаций баз персональных данных российских организаций. В них было 538 млн строк. Сведения об одном человеке могут встречаться много раз. Проследить по этой статистике, откуда звонивший узнал конкретный номер, нельзя.</p>
+      <span class="source-tag"><a href="https://www.f6.ru/media-center/press-releases/data-leaks-3q2026/" target="_blank" rel="noopener noreferrer">Отчёт F6, 12 октября 2026</a></span>
+    </div>
+
+    <div class="step" data-step="4" data-chapter="business">
+      <div class="step-num">04</div>
+      <h3>Кто отвечает <em>за связь</em></h3>
+      <p>В начале ноября в Уссурийске, по версии следствия, один из участников обеспечивал работу оборудования для мошеннических звонков. Трое потерпевших жили в Кемеровской, Челябинской и Московской областях. Вместе они потеряли более 2 млн рублей. 13 ноября прокуратура сообщила, что суд заключил подозреваемого под стражу.</p>
+      <span class="source-tag"><a href="https://epp.genproc.gov.ru/ru/proc_25/mass-media/news/regional/e8722645/" target="_blank" rel="noopener noreferrer">Прокуратура Приморского края, 13 ноября 2026</a></span>
+    </div>
+  </div>
+  <div class="scroll-vis">
+    <svg class="vis-svg" viewBox="0 0 460 460" id="vis-business" data-replace aria-hidden="true" style="font-family:var(--rkn-font)">
+      <g class="vis-node" data-show="0">
+        <text x="42" y="74" text-anchor="start" fill="#B8B8B2" font-size="16" font-weight="550">Ноябрь 2026 · инвестиционный обман</text>
+        <rect x="42" y="104" width="376" height="87" rx="10" fill="#FFD400" fill-opacity=".055" stroke="#FFD400" stroke-opacity=".42"/>
+        <text x="62" y="138" text-anchor="start" fill="#FFD400" font-size="23" font-weight="650">Кипр и Израиль</text>
+        <text x="62" y="165" text-anchor="start" fill="#EFEFEB" font-size="17" font-weight="500">Поставщик поддельных платформ</text>
+        <path d="M230 191v38" fill="none" stroke="#FFD400" stroke-opacity=".7" stroke-width="2" />
+        <rect x="42" y="229" width="376" height="126" rx="10" fill="#89BFD1" fill-opacity=".055" stroke="#89BFD1" stroke-opacity=".42"/>
+        <text x="62" y="266" text-anchor="start" fill="#89BFD1" font-size="23" font-weight="650">Албания, Косово,</text>
+        <text x="62" y="296" text-anchor="start" fill="#89BFD1" font-size="23" font-weight="650">Северная Македония</text>
+        <text x="62" y="328" text-anchor="start" fill="#EFEFEB" font-size="16" font-weight="500">Колл-центры, связанные с поставщиком</text>
+      </g>
+      <g class="vis-node" data-show="1">
+        <text x="42" y="74" text-anchor="start" fill="#B8B8B2" font-size="16" font-weight="550">Украина · итоги недельной операции</text>
+        <rect x="42" y="104" width="376" height="114" rx="10" fill="#FFD400" fill-opacity=".055" stroke="#FFD400" stroke-opacity=".42"/>
+        <text x="62" y="162" text-anchor="start" fill="#FFD400" font-size="49" font-weight="700">94</text>
+        <text x="62" y="195" text-anchor="start" fill="#EFEFEB" font-size="17" font-weight="500">колл-центра закрыла полиция</text>
+        <rect x="42" y="235" width="376" height="114" rx="10" fill="#89BFD1" fill-opacity=".055" stroke="#89BFD1" stroke-opacity=".42"/>
+        <text x="62" y="293" text-anchor="start" fill="#89BFD1" font-size="49" font-weight="700">1 794</text>
+        <text x="62" y="326" text-anchor="start" fill="#EFEFEB" font-size="17" font-weight="500">оборудованных рабочих места</text>
+      </g>
+      <g class="vis-node" data-show="2">
+        <text x="42" y="74" text-anchor="start" fill="#B8B8B2" font-size="16" font-weight="550">Москва и Оренбург · сентябрь 2026</text>
+        <path d="M74 140v166" fill="none" stroke="#89BFD1" stroke-opacity=".7" stroke-width="2" />
+        <circle cx="74" cy="151" r="8" fill="#FFD400"/>
+        <circle cx="74" cy="302" r="8" fill="#89BFD1"/>
+        <text x="104" y="142" text-anchor="start" fill="#FFD400" font-size="23" font-weight="650">Объявление</text>
+        <text x="104" y="173" text-anchor="start" fill="#EFEFEB" font-size="17" font-weight="500">Предлагают работу на бирже</text>
+        <text x="104" y="223" text-anchor="start" fill="#B8B8B2" font-size="16" font-weight="500">Соискатель вносит свои деньги</text>
+        <text x="104" y="292" text-anchor="start" fill="#89BFD1" font-size="23" font-weight="650">Объяснение потери</text>
+        <text x="104" y="323" text-anchor="start" fill="#EFEFEB" font-size="17" font-weight="500">Деньги якобы потеряны на торгах</text>
+      </g>
+      <g class="vis-node" data-show="3">
+        <text x="42" y="74" text-anchor="start" fill="#B8B8B2" font-size="16" font-weight="550">Мониторинг F6 · январь–сентябрь 2026</text>
+        <rect x="42" y="105" width="376" height="113" rx="10" fill="#FFD400" fill-opacity=".055" stroke="#FFD400" stroke-opacity=".42"/>
+        <text x="62" y="162" text-anchor="start" fill="#FFD400" font-size="48" font-weight="700">119</text>
+        <text x="62" y="194" text-anchor="start" fill="#EFEFEB" font-size="17" font-weight="500">публикаций баз данных</text>
+        <rect x="42" y="233" width="376" height="113" rx="10" fill="#89BFD1" fill-opacity=".055" stroke="#89BFD1" stroke-opacity=".42"/>
+        <text x="62" y="291" text-anchor="start" fill="#89BFD1" font-size="48" font-weight="700">538 млн</text>
+        <text x="62" y="323" text-anchor="start" fill="#EFEFEB" font-size="17" font-weight="500">строк в этих базах</text>
+        <text x="44" y="386" text-anchor="start" fill="#B8B8B2" font-size="16" font-weight="500"><tspan x="44">Данные одного человека могут повторяться</tspan> <tspan x="44" dy="22">в нескольких записях</tspan></text>
+      </g>
+      <g class="vis-node" data-show="4">
+        <text x="42" y="74" text-anchor="start" fill="#B8B8B2" font-size="16" font-weight="550">Дело в Уссурийске · ноябрь 2026</text>
+        <rect x="42" y="104" width="376" height="69" rx="10" fill="#FFD400" fill-opacity=".055" stroke="#FFD400" stroke-opacity=".42"/>
+        <text x="62" y="133" text-anchor="start" fill="#FFD400" font-size="22" font-weight="650">Уссурийск</text>
+        <text x="62" y="157" text-anchor="start" fill="#EFEFEB" font-size="16" font-weight="500">Оборудование для звонков</text>
+        <path d="M64 173v127m0-93h19m-19 45h19m-19 45h19" fill="none" stroke="#89BFD1" stroke-opacity=".7" stroke-width="2" />
+        <text x="96" y="213" text-anchor="start" fill="#EFEFEB" font-size="17" font-weight="500">Кемеровская область</text>
+        <text x="96" y="258" text-anchor="start" fill="#EFEFEB" font-size="17" font-weight="500">Челябинская область</text>
+        <text x="96" y="303" text-anchor="start" fill="#EFEFEB" font-size="17" font-weight="500">Московская область</text>
+        <text x="44" y="367" text-anchor="start" fill="#FFD400" font-size="35" font-weight="700">Более 2 млн ₽</text>
+        <text x="44" y="395" text-anchor="start" fill="#B8B8B2" font-size="16" font-weight="500">потеряли трое жителей этих областей</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<!-- ══════════ V. ДЕНЬГИ ══════════ -->
+<div class="chapter" id="ch-money">
+  <div class="chapter-num" style="color:var(--rkn-positive)">Глава V</div>
+  <h2 style="color:var(--rkn-positive)">Кому передают наличные</h2>
+  <p>В выписке видно, когда человек снял наличные. Что с ними случилось потом, следователям приходится выяснять отдельно.</p>
+</div>
+
+<div class="money-infographic">
+  <figure>
+    <div class="money-evidence">
+      <div>
+        <h3>Белгородская область. Деньги передали дальше</h3>
+        <p>По версии следствия, участники местной группы получали деньги потерпевших и меняли их на криптовалюту. К 18 июня 2026 года полиция установила 30 эпизодов с общим ущербом свыше 50 млн рублей. Обвинения предъявили 15 задержанным.</p>
+        <span class="source-tag"><a href="https://mvdmedia.ru/news/ofitsialnyy-predstavitel/v-belgorodskoy-oblasti-operativnikami-zaderzhany-predpolagaemye-uchastniki-mezhdunarodnogo-prestupno/" target="_blank" rel="noopener noreferrer">МВД России, 18 июня 2026</a></span>
+      </div>
+      <div>
+        <h3>Омская область. Банк успел вмешаться</h3>
+        <p>78-летняя женщина пришла в банк снять 8 млн рублей. Сотрудники сообщили в полицию. Сначала полицейские задержали одного курьера, а через неделю за деньгами приехал другой. Его тоже задержали. Женщина сохранила все 8 млн.</p>
+        <span class="source-tag"><a href="https://mvdmedia.ru/news/operativnye-novosti/omskie-politseyskie-spasli-babushku-ot-poteri-8-mln-rubley-kotorye-dvazhdy-pytalis-pokhitit-aferisty/" target="_blank" rel="noopener noreferrer">УМВД по Омской области, 15 сентября 2026</a></span>
+      </div>
+    </div>
+  </figure>
+  <aside class="money-action" aria-labelledby="money-action-title">
+    <h3 id="money-action-title">Уже перевели деньги или отдали наличные?</h3>
+    <p>Если сделали перевод, сразу свяжитесь со своим банком по номеру на карте или через приложение. Сообщите об операции и попросите выписку для заявления в полицию. Если уже отдали наличные, сообщите полиции, где и когда состоялась передача.</p>
+    <span class="source-tag"><a href="https://cbr.ru/Reception/TopicalMessage/Page/3402/" target="_blank" rel="noopener noreferrer">Памятка Банка России при списании с карты</a></span>
+  </aside>
+</div>
+
+</main>
+
+<div id="rkn-footer"><footer class="rkn-footer" role="contentinfo"><div class="rkn-footer-inner"><section class="rkn-see-also" aria-labelledby="rkn-see-also-heading"><a href="/razrezy/counterconveyor/" class="rkn-see-also-card" data-rkn-theme="light" data-rkn-section="razrezy" style="--rkn-section-color:#FFD400" data-rkn-event="related_material_open" data-rkn-placement="footer_related" data-rkn-target="razrezy/counterconveyor"><div class="rkn-see-also-copy"><h2 class="rkn-see-also-heading" id="rkn-see-also-heading">Почитать ещё</h2><div class="rkn-see-also-title">Плохая смена мошенника</div><p class="rkn-see-also-description">Перед ним четыре номера. Куда позвонить первым — решаете вы.</p></div><span class="rkn-see-also-arrow" aria-hidden="true">→</span></a></section><div class="rkn-share-block"><div class="rkn-share-heading" id="rkn-share-label">Поделиться</div><div class="rkn-share" role="group" aria-labelledby="rkn-share-label"><a class="rkn-share-btn" id="rkn-share-tg" href="https://t.me/share/url?url=https%3A%2F%2Froskartnadzor.ru%2Frazrezy%2Fkitchen-map%2F%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Dplatform_share%26utm_content%3Drazrezy%252Fkitchen-map" aria-label="Поделиться в Telegram" target="_blank" rel="noopener noreferrer">Telegram</a><a class="rkn-share-btn" id="rkn-share-vk" href="https://vk.com/share.php?url=https%3A%2F%2Froskartnadzor.ru%2Frazrezy%2Fkitchen-map%2F%3Futm_source%3Dvk%26utm_medium%3Dshare%26utm_campaign%3Dplatform_share%26utm_content%3Drazrezy%252Fkitchen-map" aria-label="Поделиться во ВКонтакте" target="_blank" rel="noopener noreferrer">ВКонтакте</a><button class="rkn-share-btn" id="rkn-copy-link" type="button" data-rkn-copy-url="https://roskartnadzor.ru/razrezy/kitchen-map/?utm_source=copy_link&amp;utm_medium=share&amp;utm_campaign=platform_share&amp;utm_content=razrezy%2Fkitchen-map" aria-label="Копировать ссылку на страницу" hidden>Копировать ссылку</button></div></div><div class="rkn-subscribe"><a class="rkn-subscribe-btn" href="https://t.me/rosmemsnadzor" aria-label="Подписаться на Telegram-канал Роскартнадзор" data-rkn-event="telegram_cta_click" data-rkn-placement="footer_subscribe" data-rkn-target="telegram_channel" target="_blank" rel="noopener noreferrer">Подписаться на канал в Telegram</a></div><nav class="rkn-footer-links" aria-label="Ссылки в подвале"><a href="/">Главная</a><a href="/editorial-standards/">Редакционные стандарты</a><a href="/corrections/" data-rkn-event="correction_channel_open" data-rkn-placement="footer" data-rkn-target="corrections">Роскартнадзор во ВКонтакте</a></nav></div></footer></div>
+
+<!-- ══════════ SCRIPT ══════════ -->
+<script src="/shared/generated/razrezy-kitchen-map.1.fc0f1f5ae647.js"></script>
+<script src="../../shared/navigation.js"></script>
+  <script src="/shared/measurement.js"></script>
+</body>
+</html>

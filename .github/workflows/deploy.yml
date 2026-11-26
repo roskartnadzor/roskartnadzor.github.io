@@ -1,0 +1,46 @@
+name: Publish reviewed website
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_id:
+        description: SHA-256 of the locally reviewed release
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout reviewed files
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, MIT
+        with:
+          persist-credentials: false
+      - name: Verify the release selected by the owner
+        env:
+          EXPECTED_RELEASE: ${{ inputs.release_id }}
+        run: node verify.mjs "$EXPECTED_RELEASE"
+      - name: Upload only public website files
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0, MIT
+        with:
+          path: site
+          retention-days: 1
+      - name: Publish GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1, MIT
