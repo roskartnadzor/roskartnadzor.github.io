@@ -1,5 +1,10 @@
 {
   "cards": {
+    "nahodki/koshki-na-karte-rossii": {
+      "title": "Кошки на карте России",
+      "section": "nahodki",
+      "description": "Курильские бобтейлы ловят рыбу, а у меконгских котят нянчит папа. Выберите одну из 11 пород и узнайте, откуда она родом."
+    },
     "nahodki/school-lost-and-found": {
       "title": "Бюро школьных находок",
       "section": "nahodki",
@@ -22,6 +27,9 @@
     }
   },
   "connections": {
+    "nahodki/koshki-na-karte-rossii": [
+      "nahodki/school-lost-and-found"
+    ],
     "nahodki/school-lost-and-found": [
       "razrezy/counterconveyor"
     ],

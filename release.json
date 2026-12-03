@@ -1,5 +1,5 @@
 {
-  "releaseId": "6545ce95fc837f66c683372a9323352a7c29df43718907eb2968aad04fa8c29c",
+  "releaseId": "94b5f407a1cc2a02dd36cdc64bebd3d0c873f5ab277116014c4e550cc30cb67f",
   "siteUrl": "https://roskartnadzor.ru",
   "files": [
     {
@@ -39,8 +39,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 20839,
-      "sha256": "9af10f7e61bb4da91aee67353ffc38daef8ef1f77450b916cf4e1ec238c45577",
+      "bytes": 21872,
+      "sha256": "72a4a610bb90e15856a838845a1a81d8af22d6f99b273fe3fa5ac94dbd717f18",
       "contentType": "text/html; charset=utf-8",
       "cacheControl": "public, max-age=0, must-revalidate"
     },
@@ -67,10 +67,570 @@
     },
     {
       "path": "nahodki/index.html",
-      "bytes": 5719,
-      "sha256": "d0629d6ce2caf8f4b188513fbd0f501533c7ed3c9fe12159bad6b26c4a1fcb97",
+      "bytes": 6431,
+      "sha256": "ce239481c4319b2b9e1bcf35eaa84429411d1b0acc68da2446df810e92cda525",
       "contentType": "text/html; charset=utf-8",
       "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/altai.webp",
+      "bytes": 38620,
+      "sha256": "e6d5adb458a4e3d8c69e6ca167e3e8206be9b9eb211ea8a8021c98770aa64e12",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/don-sphynx.webp",
+      "bytes": 37936,
+      "sha256": "8d9321f5e5ca0ce62960dc4da56229720249cfaa28c694a030306a905f084f71",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/karelian-bobtail.webp",
+      "bytes": 69228,
+      "sha256": "5a0c65650536c48972a70862ef1e4e9663dece138807b2dee07e66f89463ab15",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/kurilian-bobtail.webp",
+      "bytes": 57760,
+      "sha256": "51fa01e792966de59abf9e099959f996d665acede379149e3589aff1681934c0",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/mekong-bobtail.webp",
+      "bytes": 44982,
+      "sha256": "355dca430a546e533e1454f563c6b9326804cba32978e62a6cf994398ff1fa63",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/neva.webp",
+      "bytes": 54584,
+      "sha256": "e3f8a23c2c48732245392961a1552b281bbf3908a516e797084d27e6d01168b9",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/peterbald.webp",
+      "bytes": 42216,
+      "sha256": "41448d152e707eb742248f1d5f92894e3d73edb5980ce3486b95f747ed10c31e",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/russian-blue.webp",
+      "bytes": 43834,
+      "sha256": "824893fc1e3e89fcb860eca702338cf5d90ce6d424356116face5f9c317d2d09",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/siberian.webp",
+      "bytes": 65446,
+      "sha256": "199310d1ac8e49101e1689a2b1ea119e093d4becbe5d23f296e97f15a84b9cbc",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/toybob.webp",
+      "bytes": 35148,
+      "sha256": "5ddd7c7a4fdef97133fd2ab5ce408f9c355c521f14351e9a528415f7b432c87b",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/cats/ural-rex.webp",
+      "bytes": 52394,
+      "sha256": "ea9f23c7b6fd7470faf651a5e8532678acb9d48cb9675fe498fdc0db86000c2d",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/fonts/OFL.txt",
+      "bytes": 4378,
+      "sha256": "882744dae83bad00c87caaef7c7e0293460cf789a13ad33a23928d4bba72a242",
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/fonts/onest-cyrillic-wght-400-700.woff2",
+      "bytes": 15860,
+      "sha256": "68e5e01d6265bd68967746d4f5a9d18d0e6cbb5d15583c7082d6384ab1229b27",
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/fonts/onest-latin-wght-400-700.woff2",
+      "bytes": 33760,
+      "sha256": "052df74533250c2e0ca0c4bdd32de594e107d99c1648e63820ef9c6142067828",
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/panzoom-9.4.0.min.js",
+      "bytes": 32706,
+      "sha256": "d1dc01e4727734526981f6101210bf3b5e528e53d530affbaf74a153c6678cd5",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/panzoom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "0e2f2fc00ef371ee6bfd50bbdfe638c9f0825bef88045c21cc15c91b4f602707",
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/altai-1.webp",
+      "bytes": 46642,
+      "sha256": "0b48fdeb0f846e5763406c4e7966e81c71fb86ad2ae3d85bbe4ca8421a391250",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/altai-2.webp",
+      "bytes": 77432,
+      "sha256": "ba91bf841f5893df9340857114112d919b4badeed4dd0ac443f1a016515cf9ce",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/altai-3.webp",
+      "bytes": 60958,
+      "sha256": "cf87c46732b01ebdd4873816001a7d53f61ecfa66bc7888449d562ba881b7731",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/altai-4.webp",
+      "bytes": 190402,
+      "sha256": "5c84801d0c25a7715877dbd72a9dbcdc977a60396c56da586aa526177ea0dce8",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/altai-5.webp",
+      "bytes": 42884,
+      "sha256": "f6d4fa0d4ee325ed7799d52d823e6bdec1ff0a7b1b5480a5cf72c1f90747d03f",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/don-sphynx-1.webp",
+      "bytes": 25904,
+      "sha256": "556d0bea9be17428db2440febea54ff811fdb45cd21618020f6e99f5defed484",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/don-sphynx-2.webp",
+      "bytes": 89292,
+      "sha256": "cb299c13bc3ffaa1f6bfe042c3ee0c47397c38286e3c4ddd9c59c7551f875563",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/don-sphynx-3.webp",
+      "bytes": 123058,
+      "sha256": "9c9b76eec99a19296d9d0cc5ab08c7e0981581d3b70b109a31a347d846fd068c",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/don-sphynx-4.webp",
+      "bytes": 288198,
+      "sha256": "8fa27a3cfea71d035d72726b0c95b2e84d2b796d90b695debad6fc8437963fbf",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/don-sphynx-5.webp",
+      "bytes": 120956,
+      "sha256": "9e9af7620e4eaf2181982a1c6c41d97efaf9868e34e822b7f26425e391bae521",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/karelian-bobtail-1.webp",
+      "bytes": 396686,
+      "sha256": "4443712a4fd4cc9ac7a2bdc4ab6f4f64a4bf4f5cea2a08e0f49e2472528be0d2",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/karelian-bobtail-2.webp",
+      "bytes": 214700,
+      "sha256": "21c32ab1d8b8a16cc37b758f524994209543642d78fd3e66d56324d257fede0b",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/karelian-bobtail-3.webp",
+      "bytes": 90734,
+      "sha256": "1e53706436f1fb036f8ce984fd0bb4f998fb2a671bc2d029f2d98b03fd52080c",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/karelian-bobtail-4.webp",
+      "bytes": 221258,
+      "sha256": "7678ccd534f51106f054033bfd684190a8d4c929c519c3248c0a95561dabd029",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/karelian-bobtail-5.webp",
+      "bytes": 76528,
+      "sha256": "de5660eae3e74ea77b9c83d6453fb3ad2c040f83a17eb4658e1a306c2c069a8b",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/kurilian-bobtail-1.webp",
+      "bytes": 246536,
+      "sha256": "643c129ea755fedc251e2c13257d572aa982e6363a8944ca9140079c861c0993",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/kurilian-bobtail-2.webp",
+      "bytes": 192856,
+      "sha256": "bc19cff8ba77bd80a79562cc945455069d1df9e9905a87e9c06299f4425bd50d",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/kurilian-bobtail-3.webp",
+      "bytes": 288996,
+      "sha256": "b241478c7839eaa722c10b97848e387a71841045e4dca0a6fd68f0c0976a4aff",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/kurilian-bobtail-4.webp",
+      "bytes": 185352,
+      "sha256": "8b8bd38d23e799dacb8b1dfff1f83f779b825e091d8c9012348f53d0b492727d",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/kurilian-bobtail-5.webp",
+      "bytes": 78334,
+      "sha256": "20a9e39fd98f80b50c90c04328e04f99ce7c5f0b8ef99bdc96e37f92ca8b7b87",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/mekong-bobtail-1.webp",
+      "bytes": 91724,
+      "sha256": "5a8e10ede7c73641cbe88b35bc54b7f47763a08cbd549f1f180c7f78f852e105",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/mekong-bobtail-2.webp",
+      "bytes": 51694,
+      "sha256": "a792308873f6e08433a239e758d3991231fa40bdaf9d369c248c6b61d68af6d6",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/mekong-bobtail-3.webp",
+      "bytes": 180914,
+      "sha256": "f77e61ab3cbeef4a9bc7306e9e75fdd7469edb8d8d88424a591e058faaee5843",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/mekong-bobtail-4.webp",
+      "bytes": 289326,
+      "sha256": "851681776684c0354f69f137b47816c62510b67ab11a5df4e4b3ea709c72df2b",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/mekong-bobtail-5.webp",
+      "bytes": 207646,
+      "sha256": "af4328524cccb8b08bda2757e3509c06a31acc3f46f870c12ef8646c991c9b2a",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/neva-1.webp",
+      "bytes": 118348,
+      "sha256": "33f100304239c3b1ad3e50ce58a59235ac54e75ae3c4dbf6c0809a101cecb549",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/neva-2.webp",
+      "bytes": 245840,
+      "sha256": "6e90a79537e3864c4274305d7a8eea5b027c192f13c1a5fe2665c347f288f4a8",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/neva-3.webp",
+      "bytes": 188258,
+      "sha256": "4a6c3e330105177c249e7ce77a4ee49aa675ed750a9a2cb11de1979fca524efc",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/neva-4.webp",
+      "bytes": 178772,
+      "sha256": "fd498f24f7c3dddccbf5b4d4bc9c5b87c1a041e2c3bfb9743bb54b585ccdc0cc",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/neva-5.webp",
+      "bytes": 557724,
+      "sha256": "bb6b637e0ab85dde6143ae34200322d7188d2d4d3b9ec39a34c2c481fbfec110",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/peterbald-1.webp",
+      "bytes": 80922,
+      "sha256": "69c399b3831ea6e62b81d3a199b0190eae31a06b4b53dedbc043b9ef95df4075",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/peterbald-2.webp",
+      "bytes": 267972,
+      "sha256": "bfb32b0a5102bfba445cadf3586e0b3ccd449b44b852d73a77611b2a0c41324c",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/peterbald-3.webp",
+      "bytes": 230080,
+      "sha256": "e545098323db24d1ae2196d1ce820141d56e7dbfc695f777653e9523e6765bd5",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/peterbald-4.webp",
+      "bytes": 215424,
+      "sha256": "5f8be5285875a02ad764792adbdd797da644cf10416406a8daf27dec9f1499e6",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/peterbald-5.webp",
+      "bytes": 127870,
+      "sha256": "67c9818e435e45fde0a6503b298d2150ada2b0ece013fe2746663dec17738ed9",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/russian-blue-1.webp",
+      "bytes": 373086,
+      "sha256": "456ca47e9c659a854af1fccda5e3c07861384c0248872da387c80c8ac310b31f",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/russian-blue-2.webp",
+      "bytes": 144290,
+      "sha256": "a3ed2f655cc1aa11db1cbabc8dd54f0311ebe7a841d22e3288ec8dc8cada4446",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/russian-blue-3.webp",
+      "bytes": 121762,
+      "sha256": "6f278e8932d6eed085e3f0ffe5bdb3ee43b6d73b377cd8c9d1ff05fbed960e40",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/russian-blue-4.webp",
+      "bytes": 235780,
+      "sha256": "bc34c411a648f753b7ec3119912ce2e0531bb4f289fcb7fd4edbe2ad84b4d323",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/russian-blue-5.webp",
+      "bytes": 304272,
+      "sha256": "b333f33dff2224a9247a9a7391bb73bbac210e443ce33770ef519d14764730a1",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/siberian-1.webp",
+      "bytes": 90686,
+      "sha256": "a58781b25e614dcbecb1ad8109148e59b471259b48525152a921382fe23d621f",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/siberian-2.webp",
+      "bytes": 390864,
+      "sha256": "5db931028f09799cb7d71ea05d80c5a73eb5528f4cc67127d465cb9879fdac23",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/siberian-3.webp",
+      "bytes": 493868,
+      "sha256": "449d089accbc5748ee0415f87d48773a566df6bdffb42611860f055cc1ae8948",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/siberian-4.webp",
+      "bytes": 171494,
+      "sha256": "3e4accdf9431aefb8cd788f625af0223212fcb143314ef1d010eb5889fb04258",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/siberian-5.webp",
+      "bytes": 255998,
+      "sha256": "c26deb05f68a089c7998a98e400e402d7d908bde5e0e2d649030cbf1884c6f28",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/toybob-1.webp",
+      "bytes": 229618,
+      "sha256": "c4f17867dc69b77339648e0157255aa9c635b4fa15ebd604c054a8ea9b9007ed",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/toybob-2.webp",
+      "bytes": 221360,
+      "sha256": "87b5b1e07d49f5ec7d8b86bd38f8a49c1e7f77c9f62124b20e7a7a5a286f9a20",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/toybob-3.webp",
+      "bytes": 292368,
+      "sha256": "0268f4db9dc976325fb7cb6638aa55118946932619e16021b97fef923178c254",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/toybob-4.webp",
+      "bytes": 50624,
+      "sha256": "154fefa389093de20fe88355aa34961cb33111ad0e5b9a1f49fd53e636c7e81c",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/toybob-5.webp",
+      "bytes": 20066,
+      "sha256": "c655c80edccd4a959cb7e5dd4872ef901cbe5bb595cfa710251fb03c27599653",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/toybob-6.webp",
+      "bytes": 87224,
+      "sha256": "587d9c80522606139c2df579d7cdee209e7ada5522a5451335fbaa4daecda301",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/ural-rex-1.webp",
+      "bytes": 75898,
+      "sha256": "b36757fc8075e8a821c6935d24f9994b76fa46dc5b0af7c536cb1fa57aab1113",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/ural-rex-2.webp",
+      "bytes": 82206,
+      "sha256": "0911dd10bf4ff6cc448f9d6e2462685ac1cff164ca3ce81c2ecd17c2ba6dd5a5",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/ural-rex-3.webp",
+      "bytes": 101992,
+      "sha256": "20758fd5e78dfcee60da9236823b945717bba5b355ef3e8f7c282767bd10e961",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/ural-rex-4.webp",
+      "bytes": 95444,
+      "sha256": "4ad8da9f2d9cfa9a4daacb99f7966386fff192c2145c28b63d45b0d33c21de42",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/photos/ural-rex-5.webp",
+      "bytes": 59062,
+      "sha256": "692ff417e1b4fe1818c2358d4098deb40bb9bff9bb14ddfe1f113fa4bd7f12dc",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/assets/terrain.webp",
+      "bytes": 372944,
+      "sha256": "3f5cd0b6db59ff86e62a27311cfa36d27494220afeacd0e087e11a9dcd02b8b6",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/breeds.js",
+      "bytes": 25099,
+      "sha256": "ecc5b67df8220e3f9f2d806ad7f99e556f366313cee63c06db9221565925d6d7",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/cover.webp",
+      "bytes": 78652,
+      "sha256": "6667ffb0b0df88ab761008bfe6ed0a85715ca35cc8d5c900e057198519fc2273",
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/data.json",
+      "bytes": 13455,
+      "sha256": "9e9f9cef0cb798b88e17dbd19d0f1612ad2e448f86fb4231865bfe6528aafaff",
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/index.html",
+      "bytes": 11896,
+      "sha256": "67d7ed98dfae3d15a557a6a69720cba33c6685a6a68fb2faea37bc60ef3e6161",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/map.css",
+      "bytes": 16044,
+      "sha256": "9418cd0aaf0ab8ea86f35c44fbed042e4fb22446bdcf9bf79ee5fe4b6933d128",
+      "contentType": "text/css; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/map.js",
+      "bytes": 32498,
+      "sha256": "02643d27f033df8c595100149b030eb1a84dd3417682ae09551521f73472b49e",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
+    },
+    {
+      "path": "nahodki/koshki-na-karte-rossii/photos.js",
+      "bytes": 12949,
+      "sha256": "d2e1e3fce491a1333f66538475acc51b79b0d7421580cb84705d0ad6242ec762",
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=3600"
     },
     {
       "path": "nahodki/school-lost-and-found/app.js",
@@ -193,8 +753,8 @@
     },
     {
       "path": "nahodki/styles.css",
-      "bytes": 2054,
-      "sha256": "1445222e7ac54d6357047b55602ab757a54ed13c671da8d0cca96997e0a88411",
+      "bytes": 2282,
+      "sha256": "1ddbc306614d703b67d7413b20f101ee9ce32e748c58ad8285b5cbd6a86df100",
       "contentType": "text/css; charset=utf-8",
       "cacheControl": "public, max-age=3600"
     },
@@ -354,8 +914,8 @@
     },
     {
       "path": "shared/connections.json",
-      "bytes": 1652,
-      "sha256": "a89dc271a131bf69946c101850c92bfb844aa24c1d134358993ddc4815950cd1",
+      "bytes": 2109,
+      "sha256": "b2d7286c82d03d8ec83404437244a746e5a8469afeb1ee24b159859332688f46",
       "contentType": "application/json; charset=utf-8",
       "cacheControl": "public, max-age=0, must-revalidate"
     },
@@ -487,8 +1047,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 840,
-      "sha256": "807dec8428612639d8e21d6d69876bbd2462b58a957f190e21d2a281b40baeab",
+      "bytes": 963,
+      "sha256": "b03da161f82153d4fc7138dc3c026948b1ba125dc0d732907048a13bba003bd1",
       "contentType": "application/xml; charset=utf-8",
       "cacheControl": "public, max-age=0, must-revalidate"
     }

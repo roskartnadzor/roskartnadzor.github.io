@@ -1,0 +1,353 @@
+{
+  "slug": "nahodki/koshki-na-karte-rossii",
+  "title": "Кошки на карте России",
+  "description": "Курильские бобтейлы ловят рыбу, а у меконгских котят нянчит папа. Выберите одну из 11 пород и узнайте, откуда она родом.",
+  "status": "published",
+  "section": "nahodki",
+  "format": "geo",
+  "related": [],
+  "sourcesDisplay": "omit",
+  "ogImage": "https://roskartnadzor.ru/nahodki/koshki-na-karte-rossii/cover.webp",
+  "sources": [
+    {
+      "title": "TopCat. Алтайская голубоглазая короткошёрстная. История и стандарт",
+      "url": "https://ru.top-cat.org/breeds-articles/349",
+      "type": "other"
+    },
+    {
+      "title": "Different Founding Effects Underlie Dominant Blue Eyes in the Domestic Cat. Animals, 2024",
+      "url": "https://www.mdpi.com/2076-2615/14/13/1845",
+      "type": "other"
+    },
+    {
+      "title": "Питомник Nevaneko. Невская маскарадная порода",
+      "url": "https://www.nevaneko.ru/about-the-breed/",
+      "type": "other"
+    },
+    {
+      "title": "Ирина Садовникова. Сибирская кошка в окрасах группы колорпойнт. КэтЮнион",
+      "url": "https://catunion.ru/aboutcats/item/nevskaya-maskaradnaya-koska",
+      "type": "other"
+    },
+    {
+      "title": "Association of Feline Clubs. Neva Masquerade",
+      "url": "https://afclubs.ru/history/H-NEV-1-slh-.pdf",
+      "type": "other"
+    },
+    {
+      "title": "Ранние выставочные каталоги. Архив питомника «Русская забава»",
+      "url": "https://russkayazabava.wixsite.com/russkaya-zabava/articles2?lang=en",
+      "type": "other"
+    },
+    {
+      "title": "University of California, Davis, Veterinary Genetics Laboratory. Colorpoint Restriction",
+      "url": "https://vgl.vetmed.ucdavis.edu/test/colorpoint-restriction",
+      "type": "other"
+    },
+    {
+      "title": "АО «Марка». Каталог почтовых марок № 2611–2614",
+      "url": "https://rusmarka.ru/catalog/marki/position/36518.aspx",
+      "type": "other"
+    },
+    {
+      "title": "Uralshine. Наблюдения в питомнике",
+      "url": "https://uralshine.ru/faq",
+      "type": "other"
+    },
+    {
+      "title": "Елена Федоренко. Уральский рекс. КэтЮнион",
+      "url": "https://catunion.ru/aboutcats/item/uralskii-reks",
+      "type": "other"
+    },
+    {
+      "title": "The curly coat phenotype of the Ural Rex feline breed is associated with a mutation in the lipase H gene",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32463158/",
+      "type": "other"
+    },
+    {
+      "title": "История уральского рекса. Материал питомника «Шурави»",
+      "url": "https://www.catgallery.ru/breed/uralrex/uralskiy-reks-istoriya-porodyi.html",
+      "type": "other"
+    },
+    {
+      "title": "Mindat / GeoNames. Заречный",
+      "url": "https://www.mindat.org/feature-1485445.html",
+      "type": "other"
+    },
+    {
+      "title": "Донской сфинкс. История породы",
+      "url": "https://cat.mau.ru/dsx/?p=article2",
+      "type": "other"
+    },
+    {
+      "title": "FIFe. Don Sphynx",
+      "url": "https://fifeweb.org/cats/breeds/don-sphynx/",
+      "type": "other"
+    },
+    {
+      "title": "TICA. Donskoy",
+      "url": "https://tica.org/breed/donskoy/",
+      "type": "other"
+    },
+    {
+      "title": "CFA. Siberian",
+      "url": "https://cfa.org/breed/siberian/",
+      "type": "other"
+    },
+    {
+      "title": "The International Cat Association. Siberian",
+      "url": "https://tica.org/breed/siberian/",
+      "type": "other"
+    },
+    {
+      "title": "NZCF. Siberian",
+      "url": "https://nzcf.com/file_downloads/cat_health/2022-04-23-SIB-H%26CP-APPROVED.pdf",
+      "type": "other"
+    },
+    {
+      "title": "The International Cat Association. Siberian Breed Introduction",
+      "url": "https://tica.org/wp-content/uploads/2018/08/TICA-Siberian-Breed-Introduction.pdf",
+      "type": "other"
+    },
+    {
+      "title": "The International Cat Association. Стандарт сибирской кошки",
+      "url": "https://tica.org/wp-content/uploads/2026/05/SIBERIAN.pdf",
+      "type": "other"
+    },
+    {
+      "title": "История сибирской кошки. CATS-портал",
+      "url": "https://cat.mau.ru/sib/?p=history",
+      "type": "other"
+    },
+    {
+      "title": "TICA. Kurilian Bobtail",
+      "url": "https://tica.org/breed/kurilian-bobtail/",
+      "type": "other"
+    },
+    {
+      "title": "World of Cats. Standard, Kurilian Bobtail Shorthair",
+      "url": "https://en.woc.center/articles/standards-kbs/",
+      "type": "other"
+    },
+    {
+      "title": "Getty Thesaurus of Geographic Names. Sakhalin (island)",
+      "url": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=germany&place=country&subjectid=7019034",
+      "type": "other"
+    },
+    {
+      "title": "Людмила Оганесян и Светлана Пономарёва. Краткая история курильских бобтейлов в отечественной фелинологии",
+      "url": "https://www.kurbobclub.ru/article?slug=kak-ono-bylo",
+      "type": "other"
+    },
+    {
+      "title": "Ассоциация фелинологических клубов. Курильский бобтейл, история и стандарт, с. 2",
+      "url": "https://afclubs.ru/history/H-KBL-KBS-6-.pdf",
+      "type": "other"
+    },
+    {
+      "title": "FIFe. Kurilean Bobtail Longhair & Shorthair",
+      "url": "https://fifeweb.org/cats/breeds/kurilean-bobtail-longhair-shorthair/",
+      "type": "other"
+    },
+    {
+      "title": "Ежегодник CFA. Дневниковые свидетельства о первых британских русских голубых",
+      "url": "https://www.cat-o-pedia.org/breedarticles/1984_CFAYearbook_Urcia_RussianBlue.pdf",
+      "type": "other"
+    },
+    {
+      "title": "Governing Council of the Cat Fancy. Russian",
+      "url": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/russian/",
+      "type": "other"
+    },
+    {
+      "title": "CFA. Russian Blue",
+      "url": "https://cfa.org/breed/russian-blue/",
+      "type": "other"
+    },
+    {
+      "title": "Cat Fanciers’ Association. Russian Blue, исторический обзор 2001 года",
+      "url": "https://cfa.org/russian-blue-article-2001/",
+      "type": "other"
+    },
+    {
+      "title": "Frances Simpson, The Book of the Cat, 1903. Blue Russians, свидетельство госпожи Кэрью-Кокс",
+      "url": "https://chestofbooks.com/animals/cats/Book/Blue-Russians-Part-3.html",
+      "type": "other"
+    },
+    {
+      "title": "Ольга Миронова об имени породы. Деловой Петербург, 1 марта 2024 года",
+      "url": "https://www.dp.ru/api/v1.0/Issues/pdf/2024/03/01/21_5936_a1e02250-79f7-46aa-863a-41b5c49f250f.pdf",
+      "type": "other"
+    },
+    {
+      "title": "FIFe. Peterbald",
+      "url": "https://fifeweb.org/cats/breeds/peterbald/",
+      "type": "other"
+    },
+    {
+      "title": "TICA. Peterbald",
+      "url": "https://tica.org/breed/peterbald/",
+      "type": "other"
+    },
+    {
+      "title": "Международная фелинологическая ассоциация. Донской и петербургский сфинксы",
+      "url": "https://www.cats-club.ru/Articles/DSXandPBD.htm",
+      "type": "other"
+    },
+    {
+      "title": "Клуб «Коргоруши». История меконгского бобтейла",
+      "url": "https://www.korgorushi.com/stat-i/mekongskij-bobtejl-koshka-iz-legendy.html",
+      "type": "other"
+    },
+    {
+      "title": "КэтЮнион. Меконгский бобтейл",
+      "url": "https://www.catunion.ru/aboutcats/item/mekongskii-bobteil",
+      "type": "other"
+    },
+    {
+      "title": "AFC. История меконгского бобтейла со слов Людмилы Есиной",
+      "url": "https://afclubs.ru/history/H-MBT-1-6-.pdf",
+      "type": "other"
+    },
+    {
+      "title": "Людмила Есина. История меконгского бобтейла",
+      "url": "https://korgorushi.com/stat-i/mekongskij-bobtejl-istoriya-porody.html",
+      "type": "other"
+    },
+    {
+      "title": "WCF. Стандарт меконгского бобтейла",
+      "url": "https://wcf.de/pdf-en/breed/MBT_en_2010-01-01.pdf",
+      "type": "other"
+    },
+    {
+      "title": "CFA. Toybob",
+      "url": "https://cfa.org/breed/toybob/",
+      "type": "other"
+    },
+    {
+      "title": "TICA. Toybob",
+      "url": "https://tica.org/breed/toybob/",
+      "type": "other"
+    },
+    {
+      "title": "Питомник «КУЦ». Елена Красниченко",
+      "url": "https://toy-bob.com/",
+      "type": "other"
+    },
+    {
+      "title": "TICA. The First Breeders and the First Pedigrees",
+      "url": "https://tica.org/phocadownload/2017-winter_agenda.pdf",
+      "type": "other"
+    },
+    {
+      "title": "TICA. Toybob Breed History",
+      "url": "https://tica.org/wp-content/uploads/2024/03/TICA-2020-09-Annual-Meeting-Appendix.pdf",
+      "type": "other"
+    },
+    {
+      "title": "WFO. Карельский бобтейл длинношёрстный",
+      "url": "https://wforg.ru/organizatsiya/standarty/standarty-porod/karel-bob-lh.html",
+      "type": "other"
+    },
+    {
+      "title": "«Фонтанка». Репортаж о карельских бобтейлах, 22 марта 2025 года",
+      "url": "https://www.fontanka.ru/2025/03/22/75247580/",
+      "type": "other"
+    },
+    {
+      "title": "North-western Sky. История карельского бобтейла",
+      "url": "https://cocame.wixsite.com/north-western-sky/blank-k1aqq",
+      "type": "other"
+    },
+    {
+      "title": "World Cat Federation. Коды зарегистрированных пород",
+      "url": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+      "type": "other"
+    },
+    {
+      "title": "WCF. Karelian Bobtail Shorthair, стандарт от 1 января 2010 года",
+      "url": "https://wcf.de/pdf-en/breed/KAS_en_2010-01-01.pdf",
+      "type": "other"
+    }
+  ],
+  "sourcesCheckedAt": "2026-11-28",
+  "runtimeAssets": [
+    "assets/cats/altai.webp",
+    "assets/cats/don-sphynx.webp",
+    "assets/cats/karelian-bobtail.webp",
+    "assets/cats/kurilian-bobtail.webp",
+    "assets/cats/mekong-bobtail.webp",
+    "assets/cats/neva.webp",
+    "assets/cats/peterbald.webp",
+    "assets/cats/russian-blue.webp",
+    "assets/cats/siberian.webp",
+    "assets/cats/toybob.webp",
+    "assets/cats/ural-rex.webp",
+    "assets/fonts/OFL.txt",
+    "assets/panzoom-LICENSE.txt",
+    "assets/photos/altai-1.webp",
+    "assets/photos/altai-2.webp",
+    "assets/photos/altai-3.webp",
+    "assets/photos/altai-4.webp",
+    "assets/photos/altai-5.webp",
+    "assets/photos/don-sphynx-1.webp",
+    "assets/photos/don-sphynx-2.webp",
+    "assets/photos/don-sphynx-3.webp",
+    "assets/photos/don-sphynx-4.webp",
+    "assets/photos/don-sphynx-5.webp",
+    "assets/photos/karelian-bobtail-1.webp",
+    "assets/photos/karelian-bobtail-2.webp",
+    "assets/photos/karelian-bobtail-3.webp",
+    "assets/photos/karelian-bobtail-4.webp",
+    "assets/photos/karelian-bobtail-5.webp",
+    "assets/photos/kurilian-bobtail-1.webp",
+    "assets/photos/kurilian-bobtail-2.webp",
+    "assets/photos/kurilian-bobtail-3.webp",
+    "assets/photos/kurilian-bobtail-4.webp",
+    "assets/photos/kurilian-bobtail-5.webp",
+    "assets/photos/mekong-bobtail-1.webp",
+    "assets/photos/mekong-bobtail-2.webp",
+    "assets/photos/mekong-bobtail-3.webp",
+    "assets/photos/mekong-bobtail-4.webp",
+    "assets/photos/mekong-bobtail-5.webp",
+    "assets/photos/neva-1.webp",
+    "assets/photos/neva-2.webp",
+    "assets/photos/neva-3.webp",
+    "assets/photos/neva-4.webp",
+    "assets/photos/neva-5.webp",
+    "assets/photos/peterbald-1.webp",
+    "assets/photos/peterbald-2.webp",
+    "assets/photos/peterbald-3.webp",
+    "assets/photos/peterbald-4.webp",
+    "assets/photos/peterbald-5.webp",
+    "assets/photos/russian-blue-1.webp",
+    "assets/photos/russian-blue-2.webp",
+    "assets/photos/russian-blue-3.webp",
+    "assets/photos/russian-blue-4.webp",
+    "assets/photos/russian-blue-5.webp",
+    "assets/photos/siberian-1.webp",
+    "assets/photos/siberian-2.webp",
+    "assets/photos/siberian-3.webp",
+    "assets/photos/siberian-4.webp",
+    "assets/photos/siberian-5.webp",
+    "assets/photos/toybob-1.webp",
+    "assets/photos/toybob-2.webp",
+    "assets/photos/toybob-3.webp",
+    "assets/photos/toybob-4.webp",
+    "assets/photos/toybob-5.webp",
+    "assets/photos/toybob-6.webp",
+    "assets/photos/ural-rex-1.webp",
+    "assets/photos/ural-rex-2.webp",
+    "assets/photos/ural-rex-3.webp",
+    "assets/photos/ural-rex-4.webp",
+    "assets/photos/ural-rex-5.webp"
+  ],
+  "contentType": "flagship",
+  "estimatedDurationMinutes": 9,
+  "publishedAt": "2026-12-03",
+  "editorialReview": {
+    "status": "approve",
+    "approvedAt": "2026-12-03",
+    "policyVersion": "2026-11-25"
+  }
+}

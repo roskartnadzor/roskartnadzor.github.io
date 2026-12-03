@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' https://mc.yandex.ru; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://mc.yandex.ru; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Курильские бобтейлы ловят рыбу, а у меконгских котят нянчит папа. Выберите одну из 11 пород и узнайте, откуда она родом.">
+  <meta name="robots" content="index,follow">
+  <title>Кошки на карте России</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/shared/styles.css?v=4edc864acb64">
+  <link rel="stylesheet" href="map.css?v=20261203-2">
+  <script defer src="assets/panzoom-9.4.0.min.js"></script>
+  <script defer src="breeds.js?v=20261203"></script>
+  <script defer src="photos.js?v=landscape-covers"></script>
+  <script defer src="map.js?v=20261203-2"></script>
+  <meta property="og:title" content="Кошки на карте России">
+  <meta property="og:description" content="Курильские бобтейлы ловят рыбу, а у меконгских котят нянчит папа. Выберите одну из 11 пород и узнайте, откуда она родом.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://roskartnadzor.ru/nahodki/koshki-na-karte-rossii/">
+  <meta property="og:image" content="https://roskartnadzor.ru/nahodki/koshki-na-karte-rossii/cover.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Кошки на карте России">
+  <meta name="twitter:description" content="Курильские бобтейлы ловят рыбу, а у меконгских котят нянчит папа. Выберите одну из 11 пород и узнайте, откуда она родом.">
+  <meta name="twitter:image" content="https://roskartnadzor.ru/nahodki/koshki-na-karte-rossii/cover.webp">
+  <meta property="article:published_time" content="2026-12-03">
+  <link rel="canonical" href="https://roskartnadzor.ru/nahodki/koshki-na-karte-rossii/">
+  <script type="application/ld+json" data-rkn-generated>{"@context":"https://schema.org","@type":"Article","headline":"Кошки на карте России","description":"Курильские бобтейлы ловят рыбу, а у меконгских котят нянчит папа. Выберите одну из 11 пород и узнайте, откуда она родом.","inLanguage":"ru","datePublished":"2026-12-03","dateModified":"2026-12-03","mainEntityOfPage":"https://roskartnadzor.ru/nahodki/koshki-na-karte-rossii/","image":"https://roskartnadzor.ru/nahodki/koshki-na-karte-rossii/cover.webp","publisher":{"@type":"Organization","name":"Роскартнадзор"}}</script>
+  <meta name="rkn:yandex-counter" content="106830683">
+</head>
+<body data-rkn-theme="light" data-rkn-page="nahodki/koshki-na-karte-rossii" data-rkn-section="nahodki" data-rkn-format="geo" data-rkn-content-type="flagship" data-rkn-status="published" data-rkn-shell="built" data-rkn-seo="static">
+  <svg aria-hidden="true" class="icon-defs" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="list-icon" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="minus-icon" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="plus-icon" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="fit-icon" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="close-icon" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="search-icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="back-icon" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></symbol>
+  </svg>
+  <div class="app">
+    <header class="brandbar"><a class="wordmark" href="../../index.html" aria-label="Роскартнадзор — на главную">РОС<span>КАРТ</span>НАДЗОР</a><a class="section-name" href="../index.html">Находки</a></header>
+    <main class="atlas">
+      <div class="mast">
+        <div><h1>Кошки на карте России</h1><p>Одиннадцать пород и места, где началась их история</p></div>
+        <button id="all-breeds" class="list-button" aria-controls="panel" aria-expanded="false" aria-label="Все породы"><span class="desktop-list-label">Все породы</span><span class="mobile-list-label" aria-hidden="true">Породы</span> <svg class="icon"><use href="#list-icon"/></svg></button>
+      </div>
+      <section class="mapblock" aria-label="Интерактивная карта пород кошек">
+        <div id="viewport" tabindex="0" aria-label="Карта. Стрелки перемещают карту, плюс и минус меняют масштаб, Home показывает всю карту.">
+          <div id="world" aria-hidden="true">
+            <img class="terrain" src="assets/terrain.webp" width="1600" height="1010" draggable="false" alt="">
+            <svg class="place-labels" viewBox="0 0 1600 1010" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g class="ocean"><text x="938" y="306">СЕВЕРНЫЙ ЛЕДОВИТЫЙ ОКЕАН</text><text x="1445" y="565">ОХОТСКОЕ МОРЕ</text></g>
+              <g class="region"><text x="862" y="552">СИБИРЬ</text><text x="1223" y="537" transform="rotate(-6 1223 537)">ДАЛЬНИЙ ВОСТОК</text><text x="562" y="488" transform="rotate(-59 562 488)">УРАЛ</text></g>
+              <g class="water"><text x="976" y="857" transform="rotate(-20 976 857)">Байкал</text><text x="336" y="582" transform="rotate(35 336 582)">Волга</text><text x="615" y="644" transform="rotate(-58 615 644)">Обь</text><text x="1084" y="606" transform="rotate(-62 1084 606)">Лена</text></g>
+            </svg>
+          </div>
+          <svg id="leaders" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 1.5 6.5 4 2 6.5"/></marker>
+            </defs>
+          </svg>
+          <div id="markers"></div>
+        </div>
+        <div class="map-tools" aria-label="Управление картой">
+          <div class="zoom-pair">
+            <button id="zoom-in" aria-label="Приблизить" title="Приблизить"><svg class="icon"><use href="#plus-icon"/></svg></button>
+            <button id="zoom-out" aria-label="Отдалить" title="Отдалить"><svg class="icon"><use href="#minus-icon"/></svg></button>
+          </div>
+          <button id="reset-view" aria-label="Вся карта" title="Вся карта"><svg class="icon"><use href="#fit-icon"/></svg></button>
+        </div>
+        <div id="tip" class="tip" role="tooltip" hidden></div>
+      </section>
+      <aside id="panel" class="panel" role="dialog" aria-labelledby="panel-title" hidden>
+        <div class="mobile-grip" aria-hidden="true"></div>
+        <button id="panel-back" class="panel-back" aria-label="Вернуться к списку" hidden><svg class="icon"><use href="#back-icon"/></svg></button>
+        <button id="panel-close" class="panel-close" aria-label="Закрыть"><svg class="icon"><use href="#close-icon"/></svg></button>
+        <p id="card-city" class="card-city"></p>
+        <div id="panel-content"></div>
+      </aside>
+    </main>
+  </div>
+  <dialog id="photo-viewer" aria-labelledby="viewer-title">
+    <header class="viewer-header">
+      <h2 id="viewer-title"></h2>
+      <button id="viewer-close" type="button" aria-label="Закрыть галерею" autofocus><svg class="icon" aria-hidden="true"><use href="#close-icon"/></svg></button>
+    </header>
+    <div id="viewer-content"></div>
+  </dialog>
+  <div id="rkn-footer"><footer class="rkn-footer" role="contentinfo"><div class="rkn-footer-inner"><section class="rkn-see-also" aria-labelledby="rkn-see-also-heading"><a href="/nahodki/school-lost-and-found/" class="rkn-see-also-card" data-rkn-theme="light" data-rkn-section="nahodki" style="--rkn-section-color:#6757E8" data-rkn-event="related_material_open" data-rkn-placement="footer_related" data-rkn-target="nahodki/school-lost-and-found"><div class="rkn-see-also-copy"><h2 class="rkn-see-also-heading" id="rkn-see-also-heading">Почитать ещё</h2><div class="rkn-see-also-title">Бюро школьных находок</div><p class="rkn-see-also-description">12 школьных вещей: записки, анкеты, дневники, Tamagotchi, кэпсы и флешки. У каждой — своя небольшая неприятность.</p></div><span class="rkn-see-also-arrow" aria-hidden="true">→</span></a></section><div class="rkn-share-block"><div class="rkn-share-heading" id="rkn-share-label">Поделиться</div><div class="rkn-share" role="group" aria-labelledby="rkn-share-label"><a class="rkn-share-btn" id="rkn-share-tg" href="https://t.me/share/url?url=https%3A%2F%2Froskartnadzor.ru%2Fnahodki%2Fkoshki-na-karte-rossii%2F%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Dplatform_share%26utm_content%3Dnahodki%252Fkoshki-na-karte-rossii" aria-label="Поделиться в Telegram" target="_blank" rel="noopener noreferrer">Telegram</a><a class="rkn-share-btn" id="rkn-share-vk" href="https://vk.com/share.php?url=https%3A%2F%2Froskartnadzor.ru%2Fnahodki%2Fkoshki-na-karte-rossii%2F%3Futm_source%3Dvk%26utm_medium%3Dshare%26utm_campaign%3Dplatform_share%26utm_content%3Dnahodki%252Fkoshki-na-karte-rossii" aria-label="Поделиться во ВКонтакте" target="_blank" rel="noopener noreferrer">ВКонтакте</a><button class="rkn-share-btn" id="rkn-copy-link" type="button" data-rkn-copy-url="https://roskartnadzor.ru/nahodki/koshki-na-karte-rossii/?utm_source=copy_link&amp;utm_medium=share&amp;utm_campaign=platform_share&amp;utm_content=nahodki%2Fkoshki-na-karte-rossii" aria-label="Копировать ссылку на страницу" hidden>Копировать ссылку</button></div></div><div class="rkn-subscribe"><a class="rkn-subscribe-btn" href="https://t.me/rosmemsnadzor" aria-label="Подписаться на Telegram-канал Роскартнадзор" data-rkn-event="telegram_cta_click" data-rkn-placement="footer_subscribe" data-rkn-target="telegram_channel" target="_blank" rel="noopener noreferrer">Подписаться на канал в Telegram</a></div><nav class="rkn-footer-links" aria-label="Ссылки в подвале"><a href="/">Главная</a><a href="/editorial-standards/">Редакционные стандарты</a><a href="/corrections/" data-rkn-event="correction_channel_open" data-rkn-placement="footer" data-rkn-target="corrections">Роскартнадзор во ВКонтакте</a></nav></div></footer></div>
+  <script defer src="../../shared/navigation.js"></script>
+  <noscript><p class="no-js">Для перемещения карты и открытия карточек включите JavaScript в браузере.</p></noscript>
+  <script src="/shared/measurement.js"></script>
+</body>
+</html>
